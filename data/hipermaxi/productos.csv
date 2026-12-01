@@ -11182,6 +11182,7 @@ id_producto,producto,categoria,subcategoria
 312113,Mani Entero Nutrifoods Bolsa 250 gr,Abarrotes,Condimentos y Legumbres
 312114,Nuez Pelada Nutrifood 100 gr,Abarrotes,Snack
 312115,Champiñon Entero La Viña Lata 425 gr,Abarrotes,Verduras en Conserva
+312116,VINO VILTE OPORTO BLANCO 750ML,Bebidas,Vinos y Champagne
 312117,Api Morado Nutrifoods 450 gr,Abarrotes,Café y Sucedáneos
 312119,Frutos Secos Nutrifood Surtido 130 gr,Abarrotes,Snack
 312120,Mani Tostado Nutrifoods 170 gr,Abarrotes,Snack
@@ -12946,8 +12947,8 @@ id_producto,producto,categoria,subcategoria
 373815,Desodorante Roll On Gillette Antitraspirante Cool Wave 60 gr,Cuidado Personal,Cuidado de la Piel
 373823,Desodorante Gel Gillette Power Beads Cool Wave 82 gr,Cuidado Personal,Cuidado de la Piel
 373824,Desodorante Gel Gillette Power Beads Rush 82 gr,Cuidado Personal,Cuidado de la Piel
-373827,Papel Higienico Clasico Celeste 12 un,Cuidado Personal,Cuidado Familiar
-373828,Papel Higienico Clasico Celeste 6 un,Cuidado Personal,Cuidado Familiar
+373827,Papel Higienico Nacional Clasico Celeste 12 un,Cuidado Personal,Cuidado Familiar
+373828,Papel Higienico Nacional Clasico Celeste 6 un,Cuidado Personal,Cuidado Familiar
 373860,Vasos Desechable Dispack 150 ml 100 un,Bazar,Cotillón
 373894,TER POSA OLLA DE MADERA 20,Bazar,Articulos de Cocina
 373917,DA BANDEJA DE MADERA 49,Bazar,Menaje Mimbre/Madera/Bambhu
@@ -16700,7 +16701,7 @@ id_producto,producto,categoria,subcategoria
 552704,Semilla de Chia Salutary 250 gr,Abarrotes,Nutrición Infantil
 552705,Vape Waka Icy Coconut Water 16000 Puffs,Bebidas,Cigarrillos
 552706,Vape Waka Nova Raspberry Ice 5 % 16000 Puffs,Bebidas,Cigarrillos
-552707,PIPOCA GUADIA MANTEQUILLA 90 GR,Abarrotes,Snack
+552707,Pipoca Guardia Mantequilla 90 gr,Abarrotes,Snack
 552708,PIPOCA GUADIA DULCE MIX SABORES 90 GR,Abarrotes,Snack
 552710,Chicle Trident Yerba Buena 8.5 gr,Abarrotes,Golosinas - Varias
 552711,GINEBRA INSURGENTE 700 ML,Bebidas,Licores
@@ -17931,6 +17932,8 @@ id_producto,producto,categoria,subcategoria
 554319,GOMITA GRISSLY TORTUGA ACIDA 72 GR,Abarrotes,Golosinas - Varias
 554326,PACK COCA COLA ORIG Y ZERO 3LT,Bebidas,Gaseosas
 554333,Cerveza Paceña Lata Roja 473 Cc,Bebidas,Cervezas
+554338,PACK APEROL 750ML ALTOSAMA BRUT 750ML,Bebidas,Licores
+554343,CAFE MOLIDO ALTURA NEGRA DP 500 GR,Abarrotes,Café y Sucedáneos
 554344,SARDINA SAN LUCAS AL TOMATE 425G,Abarrotes,Comidas en Conserva
 554345,DURAZNOS BON PROVECHO MITADES LTA 820 GR,Abarrotes,Frutas en Conserva
 554353,PREBIOTIC SODA LUNISH MANGO 330 ML,Bebidas,Bebidas Usa
@@ -20240,6 +20243,7 @@ id_producto,producto,categoria,subcategoria
 656309,Limpiador de Piso Bristar Cedron Cremoso 1.8 L,Cuidado del Hogar,Limpieza de Baños
 656314,Filtro Para Extractor de Cocina Limppano 1 un,Cuidado del Hogar,Accesorios del Hogar
 656333,Detergente Liquido Omo Matic Poder Acelerador 3 L,Cuidado del Hogar,Limpieza de la Ropa
+656356,Basurero Pequeño 6.6 L,Cuidado del Hogar,Accesorios del Hogar
 656357,Tartaletas Mamina Bocaditos 50 un,Pastelería y Masas Típicas,Pastelería Externa
 656371,Shampoo Sedal Ceramidas 650 ml,Cuidado Personal,Cuidado del Cabello
 656373,Acondicionador Sedal Ceramidas 650 ml,Cuidado Personal,Cuidado del Cabello
@@ -21212,6 +21216,7 @@ id_producto,producto,categoria,subcategoria
 660646,PANAL BS SPCTOTALHIPOAL PAKET XXXG 54,Cuidado del Bebé,Pañales
 660647,GUANTES DE GOMA INSTITUCIONAL TOTES XL,Cuidado del Hogar,Accesorios del Hogar
 660648,LIMPIA PISOS BANDA PULPIN 900 ML,Cuidado del Hogar,Limpieza de Baños
+660649,LIMPIA PISOS BANDA PULPIN 5000 ML,Cuidado del Hogar,Limpieza de Baños
 660651,LIMPIA PISOS FLORAL PULPIN 5000 ML,Cuidado del Hogar,Limpieza de Baños
 660652,SERVILLETA FINESSE 6X500 UNID,Cuidado Personal,Cuidado Familiar
 660653,TOALLA HUMEDA MULTIUSO FINESSE 12X96 UNI,Cuidado del Bebé,Cuidado del Bebé
@@ -24850,7 +24855,7 @@ id_producto,producto,categoria,subcategoria
 675025,CHORIZO CERVECERO SOFIA VACIO 5 UNIDADES,Fiambres,Fiambres Externos
 675026,YOGURT TIPO GRIEGO O AZUCAR VAINILLA GALAKTOS 500GRS,Lácteos y Derivados,Yogures
 675027,YOGURT TIPO GRIEGO O AZCAR MANZANA VERDE GALAKTOS 500GR,Lácteos y Derivados,Yogures
-675028,SANDWICH HELADO DUO VAINILLA Y FRUTILLA DELIZIA 100ML,Congelados,"Helados, Cassattas y Picoleses"
+675028,SANDWICH HELADO DUO VAINILLA Y FRUTILLA,Congelados,"Helados, Cassattas y Picoleses"
 675031,LECHE SBELT UHT X 800ML (BOLSA),Lácteos y Derivados,Leches
 675033,YOGURT LIGHT SBELT SABOR FRUTILLA 1000GR,Lácteos y Derivados,Yogures
 675034,YOGURT LIGHT SBELT SABOR DURAZNO 1000GR,Lácteos y Derivados,Yogures
@@ -25932,6 +25937,7 @@ id_producto,producto,categoria,subcategoria
 762784,HUEVOS CAISY NATURA X 12 UND.,Lácteos y Derivados,Huevos
 762813,Queso Muzzarella Laminado Mallon 150 gr,Lácteos y Derivados,Quesos
 762857,Cuñape con Chia San Javier 100 gr,Pastelería y Masas Típicas,Masas Típicas Externas
+762871,CREMA VEGETAL DELIZIA 1 KG.,Lácteos y Derivados,Crema de Leche
 762927,Queso Muzzarella Laminado Mallon 250 gr,Lácteos y Derivados,Quesos
 762972,QUESO SARDO PALQUEN SANTA ROSA KG.HORMA,Lácteos y Derivados,Quesos
 763058,SALSA PARA CARNES EL TAPEQUE 500 GRS.,Fiambres,Fiambres Externos
@@ -31354,7 +31360,7 @@ id_producto,producto,categoria,subcategoria
 876069,Juguete Camion Dino,Juguetería,Juguetería Niño/Bebé
 876092,Vela Cumpleaño Niño Surtido,Bazar,Cotillón
 876098,Vasos Desechables Cumpleañero,Bazar,Cotillón
-876099,MA ABANICO DECORTIVO .28,Bazar,Cotillón
+876099,MA ABANICO DECORTIVO,Bazar,Cotillón
 876174,Mascara Faciales,Bazar,Bioseguridad
 876184,Leche Light Delizia Larga Vida 800 ml,Lácteos y Derivados,Leches
 876234,Lapices de Colores Faber Castell 24 Colores + 2 Lapices,Bazar,Librería
@@ -32058,7 +32064,9 @@ id_producto,producto,categoria,subcategoria
 917686,MAR SOLERA E MASCOTAS DE BS 35,Bazar,Mascotas General
 917731,Portaretrato,Bazar,Living y Dormitorio
 917750,CA SET AGARRAPELOS NINAS MALETA .13,Bazar,Bijouteria/Cuidado Personal
+917928,PROTECTOR DE ESQUINA PLAST.JOY91300,Bazar,Living y Dormitorio
 917931,TRAVA PARA PORTA VIDRIO JOY 92400,Bazar,Living y Dormitorio
+917934,PROTECTOR DE ESQUINAS Y ESTANTERIAJOY,Bazar,Living y Dormitorio
 918221,Manilla de Dama,Bazar,Bijouteria/Cuidado Personal
 918833,Porta Salsas 600 ml,Bazar,Menaje Plástico
 919316,Siliconao Mascota Avena Procao 500 ml,Bazar,Automotriz
