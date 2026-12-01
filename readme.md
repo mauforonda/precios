@@ -28,7 +28,7 @@ Qué no hay en los datos:
 ### Cobertura
 
 <!-- cobertura:inicio -->
-Datos al **2026-11-30**. Se genera con `update/cobertura.py` y también está en [cobertura.json](cobertura.json).
+Datos al **2026-12-01**. Se genera con `update/cobertura.py` y también está en [cobertura.json](cobertura.json).
 
 | Tienda | Ciudad | Desde | Hasta | Días con datos | Días sin datos | Productos en el último día | Productos en total |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -37,7 +37,7 @@ Datos al **2026-11-30**. Se genera con `update/cobertura.py` y también está en
 | [Hipermaxi](data/hipermaxi/) | Santa Cruz | 2024-07-28 | 2026-11-30 | 846 | 10 | 13,520 | 22,915 |
 | [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-11-30 | 536 | 0 | 879 | 1,128 |
 | [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-11-30 | 536 | 0 | 16,573 | 24,273 |
-| [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-11-30 | 534 | 0 | 10,830 | 23,695 |
+| [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-01 | 535 | 0 | 10,717 | 23,695 |
 | [IC Norte](data/icnorte/) | Nacional | 2025-06-15 | 2026-09-24 (sin actualizar) | 467 | 0 | 1,771 | 1,775 |
 | [Ketal](data/ketal/) | Nacional | 2021-11-15 | 2022-10-31 (cerrada) | 346 | 5 | n/d | 10,011 |
 
@@ -48,7 +48,7 @@ Días sin datos:
 Categorías principales entre los productos del último día:
 
 - Hipermaxi en La Paz: Abarrotes (4,955), Cuidado Personal (2,427), Bebidas (1,529), Cuidado del Hogar (1,291), Bazar Importación (878), Bazar (703)
-- Multicenter: Herramientas (2,273), Hogar (1,643), Juguetería (1,077), navidad (645), Dormitorio y Baño (600), Oficina (528)
+- Multicenter: Herramientas (2,264), Hogar (1,629), Juguetería (1,070), navidad (635), Dormitorio y Baño (594), Oficina (528)
 - IC Norte: CUIDADO PERSONAL (1,102), ABARROTES Y DESPENSA (920), LIMPIEZA Y DETERGENTES (434), Panadería y Repostería (172), CARNES, MARISCOS Y PESCADO (162), FRUTAS Y VERDURAS (162)
 - Fidalga y Farmacorp: sin categoría principal (ver más abajo).
 <!-- cobertura:fin -->
