@@ -35,8 +35,8 @@ Datos al **2026-12-01**. Se genera con `update/cobertura.py` y también está en
 | [Hipermaxi](data/hipermaxi/) | La Paz | 2024-07-28 | 2026-11-30 | 846 | 10 | 14,027 | 23,319 |
 | [Hipermaxi](data/hipermaxi/) | Cochabamba | 2024-07-28 | 2026-11-30 | 846 | 10 | 13,332 | 23,018 |
 | [Hipermaxi](data/hipermaxi/) | Santa Cruz | 2024-07-28 | 2026-11-30 | 846 | 10 | 13,520 | 22,915 |
-| [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-11-30 | 536 | 0 | 879 | 1,128 |
-| [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-11-30 | 536 | 0 | 16,573 | 24,273 |
+| [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-12-01 | 537 | 0 | 879 | 1,128 |
+| [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-12-01 | 537 | 0 | 16,569 | 24,274 |
 | [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-01 | 535 | 0 | 10,717 | 23,695 |
 | [IC Norte](data/icnorte/) | Nacional | 2025-06-15 | 2026-09-24 (sin actualizar) | 467 | 0 | 1,771 | 1,775 |
 | [Ketal](data/ketal/) | Nacional | 2021-11-15 | 2022-10-31 (cerrada) | 346 | 5 | n/d | 10,011 |
