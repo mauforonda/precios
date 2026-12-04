@@ -32,9 +32,9 @@ Datos al **2026-12-04**. Se genera con `update/cobertura.py` y también está en
 
 | Tienda | Ciudad | Desde | Hasta | Días con datos | Días sin datos | Productos en el último día | Productos en total |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| [Hipermaxi](data/hipermaxi/) | La Paz | 2024-07-28 | 2026-12-03 | 849 | 10 | 13,855 | 23,330 |
-| [Hipermaxi](data/hipermaxi/) | Cochabamba | 2024-07-28 | 2026-12-03 | 849 | 10 | 13,146 | 23,040 |
-| [Hipermaxi](data/hipermaxi/) | Santa Cruz | 2024-07-28 | 2026-12-03 | 849 | 10 | 13,356 | 22,924 |
+| [Hipermaxi](data/hipermaxi/) | La Paz | 2024-07-28 | 2026-12-04 | 850 | 10 | 13,781 | 23,332 |
+| [Hipermaxi](data/hipermaxi/) | Cochabamba | 2024-07-28 | 2026-12-04 | 850 | 10 | 13,044 | 23,041 |
+| [Hipermaxi](data/hipermaxi/) | Santa Cruz | 2024-07-28 | 2026-12-04 | 850 | 10 | 13,293 | 22,927 |
 | [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-12-04 | 540 | 0 | 879 | 1,128 |
 | [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-12-04 | 540 | 0 | 16,591 | 24,289 |
 | [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-04 | 538 | 0 | 10,716 | 23,712 |
@@ -47,7 +47,7 @@ Días sin datos:
 
 Categorías principales entre los productos del último día:
 
-- Hipermaxi en La Paz: Abarrotes (4,914), Cuidado Personal (2,407), Bebidas (1,494), Cuidado del Hogar (1,272), Bazar Importación (876), Bazar (693)
+- Hipermaxi en La Paz: Abarrotes (4,899), Cuidado Personal (2,395), Bebidas (1,485), Cuidado del Hogar (1,267), Bazar Importación (875), Bazar (690)
 - Multicenter: Herramientas (2,258), Hogar (1,637), Juguetería (1,121), navidad (608), Dormitorio y Baño (574), Oficina (521)
 - IC Norte: CUIDADO PERSONAL (1,102), ABARROTES Y DESPENSA (920), LIMPIEZA Y DETERGENTES (434), Panadería y Repostería (172), CARNES, MARISCOS Y PESCADO (162), FRUTAS Y VERDURAS (162)
 - Fidalga y Farmacorp: sin categoría principal (ver más abajo).
