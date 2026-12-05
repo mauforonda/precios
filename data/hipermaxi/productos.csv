@@ -2182,7 +2182,7 @@ id_producto,producto,categoria,subcategoria
 26066,Pepinillo Greens Agridulce 580 gr,Abarrotes,Verduras en Conserva
 26067,Pepinillo Greens Agridulce 350 gr,Abarrotes,Verduras en Conserva
 26068,Jalapeño Greens Cowboy Candy 580 gr,Abarrotes,Verduras en Conserva
-26069,JALAPENO GREENS COWBOY CANDY 350G,Abarrotes,Verduras en Conserva
+26069,Jalapeño Greens Cowboy Candy 350 gr,Abarrotes,Verduras en Conserva
 26070,Galleta Gullon Desayuno Integral Zero,Abarrotes,Dietéticos y Saludables
 26071,Galleta Gullon Desayuno Avena Chips 220 gr,Abarrotes,Dietéticos y Saludables
 26072,Galleta Gullon Sandwich Avena Sin Gluten,Abarrotes,Dietéticos y Saludables
@@ -7534,6 +7534,9 @@ id_producto,producto,categoria,subcategoria
 204212,PERF TELA SAPHIRUS GLITTER BOT 250ML,Cuidado del Hogar,Limpieza de Living y Ropero
 204213,PANAL TENA PANTS COMFORT GEG 4X16,Cuidado Personal,Cuidado del Adulto
 204214,TP NOVA CLASICA DH 17M 12X1,Cuidado del Hogar,Limpieza de Cocina
+204242,ESPIRAL MATAMOSQUITO MORFEO 180GR,Cuidado del Hogar,Insecticidas
+204243,CREMA SKALA DIVINO POTAO 1KG,Cuidado Personal,Cuidado del Cabello
+204244,FIJADOR ALBERTO VO5 392 ML,Cuidado del Hogar,Productos Americanos
 204251,Salsa Soya Sakura 250 ml,Abarrotes,Condimentos y Legumbres
 204279,Chocolate Para Ti Naranja 140 gr,Abarrotes,Chocolates y Caramelos
 204310,Salsa Jerez Verde 240 gr,Abarrotes,Salsas y Extracto de Tomate
@@ -9947,6 +9950,7 @@ id_producto,producto,categoria,subcategoria
 240466,Galleta Divella Ottimini Integral 400 gr,Abarrotes,Galletas
 240521,AROMATIZ  SAPHIRUS TEXTIL ERBA 250ML,Cuidado del Hogar,Limpieza de Living y Ropero
 240522,AROMATIZ SAPHIRUS TEXTIL PISTACHO 250ML,Cuidado del Hogar,Limpieza de Living y Ropero
+240529,AROMATIZ TEXTIL SAPHIRUS NIGHT 250 ML,Cuidado del Hogar,Limpieza de Living y Ropero
 240533,Shampoo Elvive Micelar Pure 300 ml,Cuidado Personal,Cuidado del Cabello
 240535,Reparador Revive Aceite de Coco 70 ml,Cuidado Personal,Cuidado del Cabello
 240537,RODO PARA PIA ALKLIN 20CM,Cuidado del Hogar,Accesorios del Hogar
@@ -10694,6 +10698,7 @@ id_producto,producto,categoria,subcategoria
 280475,GUANTES DE GOMA DOMESTICOS TOTES  XL,Cuidado del Hogar,Accesorios del Hogar
 280476,PACK NOSOTRAS DIARIO NORM 100 2X1,Cuidado Personal,Cuidado Familiar
 280477,PROTECTORE DIARIO PRECIS 15 UNDS,Cuidado Personal,Cuidado Familiar
+280478,TOALLA HIG PRECIS CLASIC ABSORB 10 UNDS,Cuidado Personal,Cuidado Familiar
 280479,TOALLA HIG PRECIS FINA ANSORBENTE 10 UND,Cuidado Personal,Cuidado Familiar
 280480,TOALLA HIG PRECIS NOCTURNA ULTRA 8UNDS,Cuidado Personal,Cuidado Familiar
 280488,PANAL PLUSEC ADULTO G 8X10 UNDS,Cuidado Personal,Cuidado del Adulto
@@ -11137,7 +11142,7 @@ id_producto,producto,categoria,subcategoria
 310385,MAYONESA CLASICA PREDILECTA PET 660G,Abarrotes,Aderezos
 310386,Ketchup Tradicional Predilecta 675 gr,Abarrotes,Aderezos
 310388,Cafe En Grano La Gregoria Doypack 250 gr,Abarrotes,Café y Sucedáneos
-310389,CAFE LA GREGORIA MOLIDO DP 250G,Abarrotes,Café y Sucedáneos
+310389,Cafe Molido La Gregoria Doypack 250 gr,Abarrotes,Café y Sucedáneos
 310390,Licor De Cafe Buen Amigo Botella 1 L,Bebidas,Licores
 310394,Pack Galleta Wafer Mundial Set  6 un Con Vaso,Abarrotes,Galletas
 310396,Chipilos Dulce Coronado Bolsa 200 gr,Abarrotes,Snack
@@ -14996,6 +15001,7 @@ id_producto,producto,categoria,subcategoria
 516287,Hielo Hipermaxi 2 kg,Bebidas,Hielos
 516720,BON O BON LECHE 112 GR,Abarrotes,Chocolates y Caramelos
 516807,Paño Esponja Esfrebom Bettanin 1 un,Cuidado del Hogar,Accesorios del Hogar
+517112,TE PURA VIDA LIMON CANELA LIGHT 2LT,Bebidas,Bebidas Varias
 517113,MAYONESA ARTESANO DP 225ML,Abarrotes,Aderezos
 517114,MAYONESA ARTESANO DP 980ML,Abarrotes,Aderezos
 517115,KETCHUP ARTESANO DP 985G,Abarrotes,Aderezos
@@ -15028,6 +15034,14 @@ id_producto,producto,categoria,subcategoria
 517173,CHOCOL TABOADA FELIZ NAVIDAD TAB 100G,Abarrotes,Temporada
 517174,BEBIDA FLOW X ZALZER ACHACHAIRU LTA 355M,Bebidas,Licores
 517175,CREMA D COCO YARA TETRA 1LT,Abarrotes,Dietéticos y Saludables
+517179,RON ZAFRA DORADA ANEJO 12A 750ML,Bebidas,Licores
+517180,RON ZAFRA DORADA ANEJO 8A 750ML,Bebidas,Licores
+517181,RON ZAFRA DORADA ANEJO 5A 750ML,Bebidas,Licores
+517182,RON TEPUY MONUMENTO C ESTUCHE 700G,Bebidas,Licores
+517183,RON TEPUY MONUMENTO BOT 700ML,Bebidas,Licores
+517184,RON TEPUY DESTINO BOT 700 ML,Bebidas,Licores
+517200,SODAWATER D MARIA POMELO S AZUC LTA 473M,Bebidas,Gaseosas
+517203,SODAWATER D MARIA LIMON SIN AZUC 473ML,Bebidas,Gaseosas
 517313,Vinagre Favinco de Vino 500 ml,Abarrotes,Básicos
 517321,Vinagre Favinco de Manzana 500 ml,Abarrotes,Básicos
 517330,Vinagre Favinco de Alcohol 500 ml,Abarrotes,Básicos
@@ -17674,7 +17688,7 @@ id_producto,producto,categoria,subcategoria
 553878,Bebida Aloe Vera Zero Frutilla Savia 500 ml,Bebidas,Bebidas Varias
 553879,Bebida Aloe Vera Zero Mango Savia 500 ml,Bebidas,Bebidas Varias
 553880,Te Paris Gold Clasico Set 20 saquitos,Abarrotes,Café y Sucedáneos
-553881,TE PARIS GOLD CLASICO 50SAQ,Abarrotes,Café y Sucedáneos
+553881,Te Paris Gold Clasico Set 50 saquitos,Abarrotes,Café y Sucedáneos
 553882,Cerveza Burguesa 47 Lata 473 ml,Bebidas,Cervezas
 553884,Galleta Tortitas Bon O Bon 90 gr,Abarrotes,Galletas
 553885,Galleta Bon O Bon Obleas 105 gr,Abarrotes,Galletas
@@ -19384,6 +19398,7 @@ id_producto,producto,categoria,subcategoria
 642357,Calamar Tubo Pelado de Mar 500 gr,Congelados,Carnes Congeladas
 642362,Pulpo Crudo de Mar 500 gr,Congelados,Carnes Congeladas
 642377,Ostiones Crudos de Mar 300 gr,Congelados,Carnes Congeladas
+642397,Salmon Ahumado Al Vacio 100 gr,Congelados,Carnes Congeladas
 642446,Shampoo Pantene Pro V Control de Caida 400 ml,Cuidado Personal,Cuidado del Cabello
 642451,Acondicionador Pantene Contra Caida 400 ml,Cuidado Personal,Cuidado del Cabello
 642598,Palta 1 kg,Frutas y Verduras,Frutas
@@ -24866,6 +24881,7 @@ id_producto,producto,categoria,subcategoria
 675031,LECHE SBELT UHT X 800ML (BOLSA),Lácteos y Derivados,Leches
 675033,YOGURT LIGHT SBELT SABOR FRUTILLA 1000GR,Lácteos y Derivados,Yogures
 675034,YOGURT LIGHT SBELT SABOR DURAZNO 1000GR,Lácteos y Derivados,Yogures
+675035,LECHE CON CAFE DESLACTOSADA 1L TETRA MONACO,Lácteos y Derivados,Leches
 675036,LECHE CON CAFE CAPUCHINO 330ML TETRA MONACO,Lácteos y Derivados,Leches
 675037,HAMBURGUESA DE POLLO STEGE 2 UNID PZA,Congelados,Carnes Congeladas
 675038,YOGURT GRIEGO 0 AZUCAR DELIZIA 800GRS,Lácteos y Derivados,Yogures
@@ -24993,6 +25009,7 @@ id_producto,producto,categoria,subcategoria
 677432,Yogurt Ilva Bebible Varios Sabores 2 L,Lácteos y Derivados,Yogures
 677473,Pre Pizza Mediana Hipermaxi,Panadería,Panadería Hipermaxi
 677527,Cola de Langostino U 15 D Mar 500 gr,Congelados,Carnes Congeladas
+677528,Carpaccio de Atun Congelado 100 gr,Congelados,Carnes Congeladas
 677530,Filete de Pescado Tilapia de Mar kg,Congelados,Carnes Congeladas
 677563,Vino San Rafael Fino Tinto 700 ml,Bebidas,Vinos y Champagne
 677566,Te Paris Canela 20 Sobres,Abarrotes,Café y Sucedáneos
@@ -31461,6 +31478,8 @@ id_producto,producto,categoria,subcategoria
 878875,PAT PLATO DOBLE MASCOTAS 25,Bazar,Mascotas General
 878884,PAT BEBEDERO PORTATIL 48,Bazar,Mascotas General
 878894,PAT JUGUETE MASCOTAS ARANADOR 22,Bazar,Mascotas General
+878902,Pulpo Dani al Ajillo 111 gr,Abarrotes,Comidas en Conserva
+878917,Calamar Dani en su Tinta 111 gr,Abarrotes,Comidas en Conserva
 878957,Quinua Pop 100  Natural 100 gr,Abarrotes,Nutrición Infantil
 879074,Papa Chippitas Onduladas Picante 185 gr,Abarrotes,Snack
 879148,Platillos Cumpleañero,Bazar,Cotillón
