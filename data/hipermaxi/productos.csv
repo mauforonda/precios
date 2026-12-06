@@ -14504,6 +14504,7 @@ id_producto,producto,categoria,subcategoria
 477656,Salsa La Costeña Verde 450 gr,Abarrotes,Aderezos
 477664,Salsa La Costeña Ranchera 450 gr,Abarrotes,Aderezos
 477672,Salsa La Costeña Taquera Botella 475 gr,Abarrotes,Aderezos
+477680,Salsa La Costeña Casera Mexicana 475 gr,Abarrotes,Aderezos
 478113,Jamon Linea Caliente Dillman kg,Fiambres,Fiambres Externos
 478296,Toallas Higienicas Nosotras Buenas Noches 10 un,Cuidado Personal,Cuidado Familiar
 478687,Leche de Soya Frutilla 900 ml,Lácteos y Derivados,Leches
@@ -15023,6 +15024,7 @@ id_producto,producto,categoria,subcategoria
 517145,ALIMENTO PRIMOCAO CARNE VEGET DP 100G,Abarrotes,Mascotas
 517146,"MASTICAB MENTOS ROLLS HIERBABUENA 29,5G",Abarrotes,Golosinas - Varias
 517147,MASTICAB FRUIT TELLA SANDIA 40G,Abarrotes,Golosinas - Varias
+517149,EDULCORANTE MORITA C STEVIA PET 100G,Abarrotes,Dietéticos y Saludables
 517150,SALSA BARBACOA ARTESANO DP 200G,Abarrotes,Aderezos
 517152,MANTEQ MANI SKURZTH CLASICA PET 260G,Abarrotes,Repostería
 517153,MANTEQ MANI SKURZTH CHOCOLATE 260G,Abarrotes,Repostería
@@ -16178,7 +16180,7 @@ id_producto,producto,categoria,subcategoria
 551753,Aceituna La Despensa Verde con Pimiento 330 gr,Abarrotes,Verduras en Conserva
 551754,Aceituna La Despensa Negra Sin Corazon 330 gr,Abarrotes,Verduras en Conserva
 551756,Gaseosa Schweppes Gingel Ale 1.5 L,Bebidas,Gaseosas
-551757,VINO LA CONCEP SAUV SAUV BLANC SALVAJE 7,Bebidas,Vinos y Champagne
+551757,Vino La Concepcion Sauvignon Blanc Salvaje 750 ml,Bebidas,Vinos y Champagne
 551758,Yerba Mate Selecta Limon Cedron 500 gr,Abarrotes,Snack
 551761,Te Negro Helado Tai Frutos Rojos 500 ml,Bebidas,Bebidas Varias
 551762,Te Negro Helado Tai Limon 500 ml,Bebidas,Bebidas Varias
@@ -17910,6 +17912,8 @@ id_producto,producto,categoria,subcategoria
 554249,SOPA DE RES CHEMSITOS BSA 100 GR,Abarrotes,Mascotas
 554250,ISPIS CHEMSITOS BSA 100 GR,Abarrotes,Mascotas
 554251,EDULCORANTE HONNY STEVIA SOBRES 100 UNID,Abarrotes,Dietéticos y Saludables
+554252,AZUCAR BLANCA STICK 200 UNID,Abarrotes,Básicos
+554253,AZUCAR MORENA SACHET 200 UNID,Abarrotes,Básicos
 554254,AVENA IRUPANA INSTANTANEA CJA 300 GR,Abarrotes,Nutrición Infantil
 554258,AVENA INSTANT KRIS DP 450G,Abarrotes,Nutrición Infantil
 554259,HARINA D TRIGO KRIOLLA 000 1KG,Abarrotes,Básicos
@@ -17952,8 +17956,12 @@ id_producto,producto,categoria,subcategoria
 554343,CAFE MOLIDO ALTURA NEGRA DP 500 GR,Abarrotes,Café y Sucedáneos
 554344,SARDINA SAN LUCAS AL TOMATE 425G,Abarrotes,Comidas en Conserva
 554345,DURAZNOS BON PROVECHO MITADES LTA 820 GR,Abarrotes,Frutas en Conserva
+554346,CHILI BEANS BUSHS BEST LTA 454 GR,Abarrotes,Productos Americanos
 554353,PREBIOTIC SODA LUNISH MANGO 330 ML,Bebidas,Bebidas Usa
 554354,PREBIOTIC SODA LUNISH STRAWBERRY 330 ML,Bebidas,Bebidas Usa
+554355,PREBIOTIC SODA LUNISH PASION FRUIT 330 ML,Bebidas,Bebidas Usa
+554360,SODA WATER D MARIA HIBISCUS SIN AZUCAR 4,Bebidas,Gaseosas
+554361,SODAWATER D MARIA JENGIBRE SIN AZUCAR LT,Bebidas,Gaseosas
 554466,Detergente Liquido Ola Futuro Limpieza Completa 5 L,Cuidado del Hogar,Limpieza de la Ropa
 554468,Suavizante Ropa Ola Suavecito Original 5 L,Cuidado del Hogar,Limpieza de la Ropa
 554469,Suavizante Ropa Ola Futuro Sueños de Bebe 5 L,Cuidado del Hogar,Limpieza de la Ropa
@@ -21229,6 +21237,7 @@ id_producto,producto,categoria,subcategoria
 660572,PONDS CR CLARANT B3 FPS30 100G,Cuidado Personal,Cuidado de la Piel
 660573,AXE BS INDIGO HAZE 12X96G/150ML,Cuidado Personal,Cuidado de la Piel
 660639,GUANTES DE GOMA INDUSTRAIL,Cuidado del Hogar,Accesorios del Hogar
+660641,DESINFECTANTE CREMOSO ARCHER LAVANDA SIL,Cuidado del Hogar,Limpieza de Baños
 660643,DESINFECTANTE CREMOSO ARCHER CEDRÓN 5 LT,Cuidado del Hogar,Limpieza de Baños
 660644,SEDAL SH ZERO CASPA 2EN1 190ML,Cuidado Personal,Cuidado del Cabello
 660645,PL PANAL BS PREMIUM HIPOAL PAKT XXXG 68,Cuidado del Bebé,Pañales
@@ -23415,7 +23424,7 @@ id_producto,producto,categoria,subcategoria
 672345,Yogurt Griego Iogo Sin Azucar 1000 gr,Lácteos y Derivados,Yogures
 672346,Yogurt Griego Iogo Natural 1000 gr,Lácteos y Derivados,Yogures
 672348,PANETON NOVA DELI PAN 650GRS,Panadería,Panadería Externa
-672349,PANETON DELI CHISPAS DE CHOCOLATE DELI PAN 450GRS,Panadería,Panadería Externa
+672349,PANETON DELI CHISPAS DE CHOCOLATE DELI PAN 500GRS,Panadería,Panadería Externa
 672350,Queque Ovoplus Vainilla Chocolate Naranja 12 un,Pastelería y Masas Típicas,Pastelería Externa
 672351,Queque Ovoplus Surtido 6 un,Pastelería y Masas Típicas,Pastelería Externa
 672352,Pre Pizza Ovoplus 1 un,Panadería,Panadería Externa
@@ -24894,6 +24903,9 @@ id_producto,producto,categoria,subcategoria
 675051,MINI SALCHICHA TIPO VIENA SOFIA 10 UNIDADES,Fiambres,Fiambres Externos
 675052,LECHE DE COCO YARA LETRA 1LT,Abarrotes,Repostería
 675053,LECHE D COCO YARA TETRA 200ML,Abarrotes,Repostería
+675059,ALFAJOR NEVACHOC 1 UUNIDAD,Pastelería y Masas Típicas,Pastelería Externa
+675060,ALFAJOR TANTATON 1 UNIDAD,Pastelería y Masas Típicas,Pastelería Externa
+675061,MICRO NAVIDENO DE ALFAJORES,Pastelería y Masas Típicas,Pastelería Externa
 675245,Miel de Abeja Eva Promiel 250 gr,Abarrotes,"Mermel, Mieles"
 675948,SALCHICHA VIENA DON PIOTR 500GRS VACIO,Fiambres,Fiambres Externos
 675949,SALCHICHA BOCK DON PIOTR 500GRS VACIO,Fiambres,Fiambres Externos
