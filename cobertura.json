@@ -1,5 +1,5 @@
 {
-  "datos_al": "2026-12-07",
+  "datos_al": "2026-12-08",
   "moneda": "BOB",
   "series": [
     {
@@ -167,11 +167,11 @@
           "productos": 210
         },
         {
-          "categoria": "Pastelería y Masas Típicas",
+          "categoria": "Panadería",
           "productos": 166
         },
         {
-          "categoria": "Panadería",
+          "categoria": "Pastelería y Masas Típicas",
           "productos": 166
         },
         {
@@ -319,15 +319,15 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2026-12-07",
-      "dias_con_datos": 543,
+      "hasta": "2026-12-08",
+      "dias_con_datos": 544,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 1128,
       "productos_ultimo_dia": 879,
       "productos_por_dia_min": 493,
       "productos_por_dia_max": 879,
-      "filas": 400529,
+      "filas": 401408,
       "filas_repetidas": 0,
       "filas_precio_cero": 169,
       "categorias_ultimo_dia": []
@@ -338,17 +338,17 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2026-12-07",
-      "dias_con_datos": 543,
+      "hasta": "2026-12-08",
+      "dias_con_datos": 544,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
-      "productos_historicos": 24301,
-      "productos_ultimo_dia": 16708,
+      "productos_historicos": 24308,
+      "productos_ultimo_dia": 16772,
       "productos_por_dia_min": 12459,
       "productos_por_dia_max": 16972,
-      "filas": 8444833,
+      "filas": 8461605,
       "filas_repetidas": 1638,
-      "filas_precio_cero": 998,
+      "filas_precio_cero": 1002,
       "categorias_ultimo_dia": []
     },
     {
