@@ -37,7 +37,7 @@ Datos al **2026-12-09**. Se genera con `update/cobertura.py` y también está en
 | [Hipermaxi](data/hipermaxi/) | Santa Cruz | 2024-07-28 | 2026-12-08 | 854 | 10 | 13,572 | 22,984 |
 | [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-12-09 | 545 | 0 | 879 | 1,128 |
 | [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-12-09 | 545 | 0 | 16,575 | 24,308 |
-| [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-08 | 542 | 0 | 10,763 | 23,813 |
+| [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-09 | 543 | 0 | 10,763 | 23,814 |
 | [IC Norte](data/icnorte/) | Nacional | 2025-06-15 | 2026-09-24 (sin actualizar) | 467 | 0 | 1,771 | 1,775 |
 | [Ketal](data/ketal/) | Nacional | 2021-11-15 | 2022-10-31 (cerrada) | 346 | 5 | n/d | 10,011 |
 
@@ -48,7 +48,7 @@ Días sin datos:
 Categorías principales entre los productos del último día:
 
 - Hipermaxi en La Paz: Abarrotes (4,949), Cuidado Personal (2,407), Bebidas (1,541), Cuidado del Hogar (1,272), Bazar Importación (865), Bazar (692)
-- Multicenter: Herramientas (2,243), Hogar (1,628), Juguetería (1,193), navidad (575), Dormitorio y Baño (571), Oficina (544)
+- Multicenter: Herramientas (2,233), Hogar (1,644), Juguetería (1,190), navidad (569), Dormitorio y Baño (568), Oficina (541)
 - IC Norte: CUIDADO PERSONAL (1,102), ABARROTES Y DESPENSA (920), LIMPIEZA Y DETERGENTES (434), Panadería y Repostería (172), CARNES, MARISCOS Y PESCADO (162), FRUTAS Y VERDURAS (162)
 - Fidalga y Farmacorp: sin categoría principal (ver más abajo).
 <!-- cobertura:fin -->
