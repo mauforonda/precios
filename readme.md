@@ -28,15 +28,15 @@ Qué no hay en los datos:
 ### Cobertura
 
 <!-- cobertura:inicio -->
-Datos al **2026-12-10**. Se genera con `update/cobertura.py` y también está en [cobertura.json](cobertura.json).
+Datos al **2026-12-11**. Se genera con `update/cobertura.py` y también está en [cobertura.json](cobertura.json).
 
 | Tienda | Ciudad | Desde | Hasta | Días con datos | Días sin datos | Productos en el último día | Productos en total |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
 | [Hipermaxi](data/hipermaxi/) | La Paz | 2024-07-28 | 2026-12-10 | 856 | 10 | 14,007 | 23,401 |
 | [Hipermaxi](data/hipermaxi/) | Cochabamba | 2024-07-28 | 2026-12-10 | 856 | 10 | 13,564 | 23,110 |
 | [Hipermaxi](data/hipermaxi/) | Santa Cruz | 2024-07-28 | 2026-12-10 | 856 | 10 | 13,633 | 23,002 |
-| [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-12-10 | 546 | 0 | 879 | 1,128 |
-| [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-12-10 | 546 | 0 | 16,777 | 24,323 |
+| [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-12-11 | 547 | 0 | 879 | 1,128 |
+| [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-12-11 | 547 | 0 | 16,783 | 24,326 |
 | [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-10 | 544 | 0 | 10,761 | 23,824 |
 | [IC Norte](data/icnorte/) | Nacional | 2025-06-15 | 2026-09-24 (sin actualizar) | 467 | 0 | 1,771 | 1,775 |
 | [Ketal](data/ketal/) | Nacional | 2021-11-15 | 2022-10-31 (cerrada) | 346 | 5 | n/d | 10,011 |
