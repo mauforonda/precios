@@ -2953,7 +2953,7 @@ id_producto,producto,categoria,subcategoria
 30825,Te Negro Tai con Canela 500 ml,Bebidas,Bebidas Varias
 30826,Hojuela de Avena Instantanea Provecho 400 gr,Abarrotes,Nutrición Infantil
 30827,Te Negro Tai Con Limon Sin Azucar 500 ml,Bebidas,Bebidas Varias
-30828,Cereal Foodnes Quinua Chocolate Stevia,Abarrotes,Dietéticos y Saludables
+30828,Cereal Foodnes Quinua Chocolate Stevia,Abarrotes,Nutrición Infantil
 30829,Doritos Frito Lays Dinamita Hot 200 gr,Abarrotes,Snack
 30830,Masticable Mogul Lenguas Max Tutti 15 gr,Abarrotes,Golosinas - Varias
 30831,Masticable Mogul Tubitos Max Tutti 25 gr,Abarrotes,Golosinas - Varias
@@ -4067,6 +4067,7 @@ id_producto,producto,categoria,subcategoria
 69196,Bebida Cocktail Spritz Mambo Lata 355 ml,Bebidas,Licores
 69197,Sopa Instantanea Nissin Ramen Sabor Carne Picante 85 gr,Abarrotes,Básicos
 69198,Te Pura Vida Limon Canela 2 L,Bebidas,Bebidas Varias
+69200,PASTA LARGA HONESTY QUINUA OREGANO 250G,Abarrotes,Dietéticos y Saludables
 69201,Bebida Urbano Mojito Lata 550 ml,Bebidas,Licores
 69202,Bebida Urbana Blue Lata 550 ml,Bebidas,Licores
 69203,Pack Salsa Salsaretti Pizza Aceituna Choclo,Abarrotes,Salsas y Extracto de Tomate
@@ -4811,11 +4812,11 @@ id_producto,producto,categoria,subcategoria
 102109,Escoba Hude Lava Todo 1 un,Cuidado del Hogar,Accesorios del Hogar
 102111,Cereal Natuser Aritos de Quinua 270 gr,Abarrotes,Nutrición Infantil
 102118,Cereal Aritos de Quinua Dulce Natuser 270 gr,Abarrotes,Nutrición Infantil
-102124,Cereal Natuser Sweet Ring Sin Gluten 270 gr,Abarrotes,Nutrición Infantil
+102124,Cereal Natuser Sweet Ring Sin Gluten 270 gr,Abarrotes,Dietéticos y Saludables
 102125,Chicle Topline Xplosive Mint 14 gr,Abarrotes,Golosinas - Varias
 102126,Chicle Topline Blowing Mandarina 14 gr,Abarrotes,Golosinas - Varias
 102133,Cereal Cornballs Sin Gluten Natuser 270 gr,Abarrotes,Dietéticos y Saludables
-102134,Cereal Natuser Chocoballs Sin Gluten 270 gr,Abarrotes,Nutrición Infantil
+102134,Cereal Natuser Chocoballs Sin Gluten 270 gr,Abarrotes,Dietéticos y Saludables
 102135,Cheetos Frito Lay 200 gr,Abarrotes,Snack
 102153,Colageno Nutrinat Hidrolizado 50 gr,Abarrotes,Dietéticos y Saludables
 102154,Edulcorante  Dulzero con Stevia 600 ml,Abarrotes,Dietéticos y Saludables
@@ -9690,7 +9691,7 @@ id_producto,producto,categoria,subcategoria
 231743,LIMPIA PISO TODO BRILLO PLUS MASCOTA 5 L,Cuidado del Hogar,Limpieza de Baños
 231744,LIMPIAPISO TODOBRILLO PLUS LANANDA CREMA,Cuidado del Hogar,Limpieza de Baños
 231745,CREMA NIVEA ANTIARRUGA 100 GR,Cuidado del Hogar,Productos Americanos
-231747,CREMA NIVEA PIEL X SECA 100 ML,Cuidado del Hogar,Productos Americanos
+231747,CREMA NIVEA PIEL X SECA 100 ML,Cuidado Personal,Cuidado de la Piel
 231748,Papel Higienico Finesse Ultra Pack 6 un,Cuidado Personal,Cuidado Familiar
 231749,Papel Higienico Finesse Ultra Pack 12 un,Cuidado Personal,Cuidado Familiar
 231750,Balsamo Labial Nivea Lip Care Blackberry 4.8 gr,Cuidado Personal,Cuidado de la Piel
@@ -15058,6 +15059,8 @@ id_producto,producto,categoria,subcategoria
 517200,SODAWATER D MARIA POMELO S AZUC LTA 473M,Bebidas,Gaseosas
 517202,SNACK CRUNCHY NAP C QUESO DP 110G,Abarrotes,Snack
 517203,SODAWATER D MARIA LIMON SIN AZUC 473ML,Bebidas,Gaseosas
+517214,ENERGIZANTE SIRIUS LTA 269ML,Bebidas,Energizantes
+517215,ENERGIZNATE SIRIUS LTA 473ML,Bebidas,Energizantes
 517313,Vinagre Favinco de Vino 500 ml,Abarrotes,Básicos
 517321,Vinagre Favinco de Manzana 500 ml,Abarrotes,Básicos
 517330,Vinagre Favinco de Alcohol 500 ml,Abarrotes,Básicos
@@ -17985,6 +17988,7 @@ id_producto,producto,categoria,subcategoria
 554359,SNACK POPS QUESO CHEDDAR BLANCO 110 GR,Abarrotes,Snack
 554360,SODA WATER D MARIA HIBISCUS SIN AZUCAR 4,Bebidas,Gaseosas
 554361,SODAWATER D MARIA JENGIBRE SIN AZUCAR LT,Bebidas,Gaseosas
+554362,MOSTAZA REAL DOYPACK 200 G,Abarrotes,Aderezos
 554466,Detergente Liquido Ola Futuro Limpieza Completa 5 L,Cuidado del Hogar,Limpieza de la Ropa
 554468,Suavizante Ropa Ola Suavecito Original 5 L,Cuidado del Hogar,Limpieza de la Ropa
 554469,Suavizante Ropa Ola Futuro Sueños de Bebe 5 L,Cuidado del Hogar,Limpieza de la Ropa
@@ -24924,6 +24928,7 @@ id_producto,producto,categoria,subcategoria
 675027,YOGURT TIPO GRIEGO O AZCAR MANZANA VERDE GALAKTOS 500GR,Lácteos y Derivados,Yogures
 675028,SANDWICH HELADO DUO VAINILLA Y FRUTILLA,Congelados,"Helados, Cassattas y Picoleses"
 675031,LECHE SBELT UHT X 800ML (BOLSA),Lácteos y Derivados,Leches
+675032,LECHE SBELT UHT X 1L (TETRA),Lácteos y Derivados,Leches
 675033,YOGURT LIGHT SBELT SABOR FRUTILLA 1000GR,Lácteos y Derivados,Yogures
 675034,YOGURT LIGHT SBELT SABOR DURAZNO 1000GR,Lácteos y Derivados,Yogures
 675035,LECHE CON CAFE DESLACTOSADA 1L TETRA MONACO,Lácteos y Derivados,Leches
@@ -24941,6 +24946,8 @@ id_producto,producto,categoria,subcategoria
 675052,LECHE DE COCO YARA LETRA 1LT,Abarrotes,Repostería
 675053,LECHE D COCO YARA TETRA 200ML,Abarrotes,Repostería
 675056,PACK TENTACION NAVIDAD 4U DELIZIA,Congelados,"Helados, Cassattas y Picoleses"
+675057,SUPERBITE DULCE DE LECHE SI AZUCAR NI GLUTEN 30GRS,Congelados,"Helados, Cassattas y Picoleses"
+675058,SUPERBITE PIE DE LIMON SIN AZUCAR 30GRS,Congelados,"Helados, Cassattas y Picoleses"
 675059,ALFAJOR NEVACHOC 1 UUNIDAD,Pastelería y Masas Típicas,Pastelería Externa
 675060,ALFAJOR TANTATON 1 UNIDAD,Pastelería y Masas Típicas,Pastelería Externa
 675061,MICRO NAVIDENO DE ALFAJORES,Pastelería y Masas Típicas,Pastelería Externa
@@ -31347,7 +31354,7 @@ id_producto,producto,categoria,subcategoria
 872693,JAN FUNDAS COJIN NAVIDAD 20,Bazar,Living y Dormitorio
 872701,Tapetes Absorvente Didi Para Mascotas 10 un,Bazar,Mascotas General
 872740,Bolsa de Regalo,Bazar,Regalos/Adornos
-872848,CH L4 2 CINTAS NAVIDENAS 2 7MX5 8CM PATRONES CUADRADOS ROJO,Bazar Importación,Temporada Navidad
+872848,8728482 CINTAS NAVIDENAS 2 7MX5 8CM PATRONES CUADRADOS ROJO,Bazar Importación,Temporada Navidad
 872849,CH L4 3 CINTAS NAVIDENAS 2 7MX5 8CM DISENOS SURTIDOS,Bazar Importación,Temporada Navidad
 872882,JAN ANTIFAS CRAQUELADO CARANAVAL 8,Bazar,Temporada Carnaval
 872889,Globos Carnavaleros con Cargador,Bazar,Temporada Carnaval
@@ -31475,7 +31482,7 @@ id_producto,producto,categoria,subcategoria
 876654,CARACOL DIDACTICO ARTI GOMA EVA,Bazar,Librería
 876670,EELS PORTA RETRATO DE BS 33,Bazar,Living y Dormitorio
 876694,CH X2 3 BOLAS NAVIDENAS SET X9PZAS COLOR NEGRO DISENO SURTID,Bazar Importación,Temporada Navidad
-876695,CH X2 4 BOLAS NAVIDENAS SET X9PZAS COLOR BLANCO DISENO SURTI,Bazar Importación,Temporada Navidad
+876695,8766954 BOLAS NAVIDENAS SET X9PZAS COLOR BLANCO DISENO SURTI,Bazar Importación,Temporada Navidad
 876701,CH X2 7 BOLAS NAVIDENAS SET X42 PZAS SURTIDO ROJO DORADO,Bazar Importación,Temporada Navidad
 876702,Cuaderno Lider Espiral Carta 100 Hojas,Bazar,Librería
 876703,Cuaderno Espiral Lider 1/2 Oficio Araña 100 Hojas,Bazar,Librería
