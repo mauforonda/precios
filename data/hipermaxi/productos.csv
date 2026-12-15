@@ -11254,7 +11254,7 @@ id_producto,producto,categoria,subcategoria
 312178,Gomita Regaliz Bulldog Acida Frambuesa 75 gr,Abarrotes,Golosinas - Varias
 312179,Pack 2 Vinos Campos De Solana Innovante Tannat,Bebidas,Vinos y Champagne
 312180,Pack 2 Vinos Campos De Solana Innovante Cabernet,Bebidas,Vinos y Champagne
-312181,HABA TOSTADA NUTRIFOODS 130G,Abarrotes,Snack
+312181,Haba Tostada Nutrifoods 130 gr,Abarrotes,Snack
 312182,Miel De Abeja Terbol Colmena Frasco 450 gr,Abarrotes,"Mermel, Mieles"
 312183,Miel De Abeja Terbol Colmena Frasco 230 gr,Abarrotes,"Mermel, Mieles"
 312184,Vape Waka Go Strawberry Kiwi 10k,Bebidas,Cigarrillos
@@ -15065,6 +15065,7 @@ id_producto,producto,categoria,subcategoria
 517203,SODAWATER D MARIA LIMON SIN AZUC 473ML,Bebidas,Gaseosas
 517214,ENERGIZANTE SIRIUS LTA 269ML,Bebidas,Energizantes
 517215,ENERGIZNATE SIRIUS LTA 473ML,Bebidas,Energizantes
+517230,"JUGO ALOE VERA SALUTE PINA 1,5LT",Bebidas,Bebidas Varias
 517313,Vinagre Favinco de Vino 500 ml,Abarrotes,Básicos
 517321,Vinagre Favinco de Manzana 500 ml,Abarrotes,Básicos
 517330,Vinagre Favinco de Alcohol 500 ml,Abarrotes,Básicos
@@ -16379,6 +16380,7 @@ id_producto,producto,categoria,subcategoria
 552103,Ginger Ale Schweppes 350 ml,Bebidas,Gaseosas
 552104,CHOCOLATE EL CEIBO PAPA NOEL 80 GR,Abarrotes,Temporada
 552105,CHOCOLATE EL CEIBO ARBOLITO NAVID 50 GR,Abarrotes,Temporada
+552106,CHOC EL CEIBO ESTRELLA  NAVID 120 GR,Abarrotes,Temporada
 552111,VAGON BREICK NAVIDENO 150 GR,Abarrotes,Temporada
 552112,LOCOMOTORA BREICK NAVIDENA108 GR,Abarrotes,Temporada
 552113,CHOC BREICK ANGELITO BLANCO 75 GR,Abarrotes,Temporada
@@ -16833,7 +16835,7 @@ id_producto,producto,categoria,subcategoria
 552800,Vino Piedra Negra Cabernet Sauvignon 750 ml,Bebidas,Vinos y Champagne
 552801,VINO PIEDRA NEGRA PINOT GRIS BLANCO 750,Bebidas,Vinos y Champagne
 552802,VINO PIEDRA NEGRA PINOT GRIS ROSADO 750,Bebidas,Vinos y Champagne
-552803,PACK PAULANER 2OCT FEST 1RADLER,Bebidas,Cervezas
+552803,PACK 2PAULANER OKTOBERF 1LEMON POSA VAS,Bebidas,Cervezas
 552804,PACK PAULANER 6 SABORES 6 POSAVASOS,Bebidas,Cervezas
 552805,PACK PAULANER 2 OKTOBERF VASO 1L 3POSAV,Bebidas,Cervezas
 552806,PACK 3X2 HUEVO ROLON X 10 UNID,Lácteos y Derivados,Huevos
@@ -17971,6 +17973,7 @@ id_producto,producto,categoria,subcategoria
 554310,CIGARRILLO WINSTON YELLOW MIX 20 UNID,Bebidas,Cigarrillos
 554311,CIGARR BOHEM DOUBLE WINE XL 20UND,Bebidas,Cigarrillos
 554312,GALLETA OREO LATA NAVIDENA 324 GR,Abarrotes,Temporada
+554315,VINO BARBACANA SUMMUN CABERNET SAUV 750M,Bebidas,Vinos y Champagne
 554316,FIDEO INSTANT KMAX POLLO PIC BSA 123G,Abarrotes,Básicos
 554317,FIDEO INSTANT KMAX PICANTE BSA 123G,Abarrotes,Básicos
 554318,FIDEO INSTANT KMAX QUESO PIC BSA 132G,Abarrotes,Básicos
@@ -17995,6 +17998,7 @@ id_producto,producto,categoria,subcategoria
 554360,SODA WATER D MARIA HIBISCUS SIN AZUCAR 4,Bebidas,Gaseosas
 554361,SODAWATER D MARIA JENGIBRE SIN AZUCAR LT,Bebidas,Gaseosas
 554362,MOSTAZA REAL DOYPACK 200 G,Abarrotes,Aderezos
+554363,CHIPILOS PIKPAK QUESO CHEDDAR 220 GR,Abarrotes,Snack
 554371,SALSA BARBACOA KRIS DOYPACK 200 GR,Abarrotes,Aderezos
 554372,KETCHUP TIPO AMERICANO KRIS DOYPACK 200,Abarrotes,Aderezos
 554466,Detergente Liquido Ola Futuro Limpieza Completa 5 L,Cuidado del Hogar,Limpieza de la Ropa
@@ -19077,6 +19081,7 @@ id_producto,producto,categoria,subcategoria
 624573,Gaseosa Cascada Fresa 2 L,Bebidas,Gaseosas
 624574,Gaseosa Cascada Mandarina 2 L,Bebidas,Gaseosas
 624576,Gaseosa Cascada Papaya Neus 2 L,Bebidas,Gaseosas
+624577,PETT 2 LITROS GUARANA,Bebidas,Gaseosas
 624589,Gaseosa Coka Quina 2 L,Bebidas,Gaseosas
 624602,Agua Viscachani Mineral Sin Gas 500 ml,Bebidas,Aguas
 624610,Agua Sport Limon 600 ml,Bebidas,Aguas
@@ -26980,6 +26985,18 @@ id_producto,producto,categoria,subcategoria
 789872,Acai con Granola Polpanorte Banana 1020 gr,Congelados,Pulpas y Frutas Congeladas
 789913,Lomo de Surubi Pez y Mar kg,Congelados,Carnes Congeladas
 789922,Salmon Filete South Wind Congelado kg,Congelados,Carnes Congeladas
+790022,SET DE CUENTAS PARTY,Juguetería,Juguetería Niña/Bebé
+790023,SET DE CUENTAS DESIGN,Juguetería,Juguetería Niña/Bebé
+790024,SET DE CUENTAS STUDIO,Juguetería,Juguetería Niña/Bebé
+790029,MI MALETIN DE POSTRES,Juguetería,Juguetería Niña/Bebé
+790035,EQUIPO MEDICO PORTATIL ROSA,Juguetería,Juguetería Niña/Bebé
+790039,100 JUEGOS CLASICOS,Juguetería,Juguetería Didáctica/Temporada
+790041,DIAMANTINY QUADRO PANORAMAS AVES,Juguetería,Juguetería Didáctica/Temporada
+790042,DIAMANTINY QUADRO PANORAMAS AVES,Juguetería,Juguetería Didáctica/Temporada
+790047,DIAMANTINY QUADRO PANORAMAS AUTOS,Juguetería,Juguetería Didáctica/Temporada
+790048,DIAMANTINY QUADRO PANORAMAS AUTOS,Juguetería,Juguetería Didáctica/Temporada
+790053,BRB SET ROPA CASUAL 20PZS,Juguetería,Juguetería Niña/Bebé
+790054,BRB SET DISENO ROPA BRILLOS 130PZS,Juguetería,Juguetería Niña/Bebé
 790121,Pan Molde Blanco Grande Victoria 560 gr,Panadería,Panadería Externa
 790211,Pan Molde Victoria Blanco Chico 280 gr,Panadería,Panadería Externa
 790222,Pan Molde Integral Grande Victoria 580 gr,Panadería,Panadería Externa
@@ -27903,6 +27920,7 @@ id_producto,producto,categoria,subcategoria
 817083,Bloques Armar Camión De Bomberos,Juguetería Importación,Juguetería Didáctica/Temporada
 817084,CH 3089 JUGUETE BLOQUES PARA ARMAR MOTO 251PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
 817085,Bloques Armar Avión Militar Set Por 248 piezas,Juguetería Importación,Juguetería Didáctica/Temporada
+817087,CH 3272 JUGUETE BLOQUES PARA ARMAR CASTILLO 178 PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
 817088,Bloques Armar Castillo Set Por 346 piezas,Juguetería Importación,Juguetería Didáctica/Temporada
 817089,CH 3401 JUGUETE BLOQUES PARA ARMAR COCHE DE CARRERAS 218PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
 817092,CH 3430 JUGUETE BLOQUES PARA ARMAR COCHE DE CARRERAS NEGRO,Juguetería Importación,Juguetería Didáctica/Temporada
@@ -27918,6 +27936,7 @@ id_producto,producto,categoria,subcategoria
 817291,CH 4421 JUGUETE BLOQUES PARA ARMAR NAVE ESPACIAL 404 PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
 817292,CH 4511 JUGUETE BLOQUES PARA ARMAR CENTRO COMERCIAL 810PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
 817293,CH 4549 JUGUETE BLOQUES PARA ARMAR VEHICULO TIPO JEEP CON AC,Juguetería Importación,Juguetería Didáctica/Temporada
+817294,CH 4550 JUGUETE BLOQUES PARA ARMAR CASA CON BALCONES DE DOS,Juguetería Importación,Juguetería Didáctica/Temporada
 817301,CH 4588 JUGUETE BLOQUES PARA ARMAR ESCENARIO DE ACTUACION 32,Juguetería Importación,Juguetería Didáctica/Temporada
 817302,Bloques Armar Robot Set Por 407 piezas,Juguetería Importación,Juguetería Didáctica/Temporada
 817303,Bloques Armar Robot Vehículo Set Por 383 piezas,Juguetería Importación,Juguetería Didáctica/Temporada
@@ -29632,6 +29651,7 @@ id_producto,producto,categoria,subcategoria
 853010,METRALLETA NEFR ELITE TETRAD QS4,Juguetería,Juguetería Marcas
 853012,Caramelo Menthoplus Miel 30.6 gr,Abarrotes,Golosinas - Varias
 853017,Muñeca Barbie Basica,Juguetería,Juguetería Niña/Bebé
+853018,HOT WHEELS AUTITOS PULLBACK,Juguetería,Juguetería Niño/Bebé
 853022,VEHICULO DE CARRERA RC HOT WHEELS,Juguetería,Juguetería Niño/Bebé
 853032,Caramelo Menthoplus Strong 30.6 gr,Abarrotes,Golosinas - Varias
 853038,Matchbox Auto Pullback,Juguetería,Juguetería Niño/Bebé
@@ -29639,6 +29659,7 @@ id_producto,producto,categoria,subcategoria
 853043,Set Diseño De Brazaletes Barbie,Juguetería,Juguetería Niña/Bebé
 853052,Caramelo Arcor Rodajas Crazy 465 gr,Abarrotes,Chocolates y Caramelos
 853054,Pistola X Shot Dino Attack Hunter,Juguetería,Juguetería Niño/Bebé
+853056,METAL MACHINES-PISTA TIBURON,Juguetería,Juguetería Niño/Bebé
 853096,Hervidor Briara 1.7 L,Bazar,Electrodoméstico/Línea Blanca-Hogar
 853106,BATIDORA DE MANO PREMIER  ED 7737-2,Bazar,Electrodoméstico/Línea Blanca-Hogar
 853125,COPOBRAS PLATO DE 15 CM,Bazar,Cotillón
@@ -30520,6 +30541,7 @@ id_producto,producto,categoria,subcategoria
 858669,MUNECA NENUCO CON SONAJERO ROSADO 700014920,Juguetería,Juguetería Marcas
 858674,Coche De Construcción,Juguetería,Juguetería Niño/Bebé
 858676,Bebe Maggi,Juguetería,Juguetería Niña/Bebé
+858679,BEBE HORA DE DORMIR,Juguetería,Juguetería Niña/Bebé
 858699,BARBIE SET HORA DEL TE,Juguetería,Juguetería Niña/Bebé
 858713,Juego de Mesa Ajedrez,Juguetería,Juguetería Didáctica/Temporada
 858715,Vinagre Castelo de Alcohol 750 ml,Abarrotes,Básicos
@@ -30761,6 +30783,7 @@ id_producto,producto,categoria,subcategoria
 863031,ESPONJA DE MAQUILLAJE BETER 22031,Bazar,Bijouteria/Cuidado Personal
 863093,PALITOS MONDADIENTES BAMBU FIAT LUX,Bazar,Churrasquería
 863142,TIDY CATS CONVENCIONAL 6X 1.8KG AR,Bazar,Mascotas General
+863149,JAN JUGUETE HUEVO  35,Juguetería,Juguetería Didáctica/Temporada
 863244,LI VASO DESECHABLE 500ML ZERINHO,Bazar,Cotillón
 863245,LI PLATILLO REDONDO 25UND ZERINHO,Bazar,Cotillón
 863258,BOLSA DE LAVADO  P CONDOR 1633,Bazar,Baño General
@@ -31021,6 +31044,7 @@ id_producto,producto,categoria,subcategoria
 867546,CEPILLO DETANGLING BETER,Bazar,Bijouteria/Cuidado Personal
 867547,CEPILLO TRAVEL MINI  BETER,Bazar,Bijouteria/Cuidado Personal
 867548,CEPILLO PLEGABLE C/ESPEJO BETER,Bazar,Bijouteria/Cuidado Personal
+867554,JAN AUTO METALICOS  55,Juguetería,Juguetería Niño/Bebé
 867557,Bandeja Arenera con Tapa,Bazar,Mascotas General
 867558,Juguete Raton para Mascota,Bazar,Mascotas General
 867570,CORTA PELO JAMAKY JPC90056,Bazar,Electrodoméstico Cuidado Personal
@@ -31084,6 +31108,7 @@ id_producto,producto,categoria,subcategoria
 868299,Pack Shampoo Pantene Cuidado 2en1 400 ml + Acondicionador Fuerza,Cuidado Personal,Cuidado del Cabello
 868300,Gel Fijador Capilar Fixer Super Extra Fuerte Pack 12 x 50 gr,Cuidado Personal,Cuidado del Cabello
 868301,PACK LYSOFORM 285 X 2,Cuidado del Hogar,Limpieza de Baños
+868305,MALETIN CAR CASE,Juguetería,Juguetería Niño/Bebé
 868324,X SHOT SKINS JURASSIC FLUX,Juguetería,Juguetería Niño/Bebé
 868345,RAINBOCORNS PUPPYCORN,Juguetería,Juguetería Didáctica/Temporada
 868351,BR WOK  24 CM 2 65 L C L  RAINBOW VD,Bazar Importación,Cocina General
@@ -31396,6 +31421,8 @@ id_producto,producto,categoria,subcategoria
 873767,Sarten Brinox para Freir 2.65 L,Bazar,Articulos de Cocina
 873804,FOCO LUMINAR 3U 27 LUZ BLANCA,Bazar,Ferretería
 873828,DUO RECTANGU 1.4 LTS PLASUTIL,Bazar,Menaje Plástico
+873836,CH 25 103 JUGUETE CAMION MEZCLADORA 44X19X27CM,Juguetería Importación,Juguetería Niño/Bebé
+873837,CH 25 107 JUGUETE CAMION GRUA 50X20X27CM,Juguetería Importación,Juguetería Niño/Bebé
 873841,CH V4 15 JARRA DE VIDRIO 1 35L,Bazar Importación,Menaje Vidrio/Cristal
 873842,CH V4 36 VASO DE VIDRIO DISENO ONDAS 470ML,Bazar Importación,Menaje Vidrio/Cristal
 873848,SET LAPICES 9000 FABER CASTELL,Bazar,Librería
@@ -31504,6 +31531,7 @@ id_producto,producto,categoria,subcategoria
 876734,CH X2 13 BOLAS NAVIDENAS SET X16PZAS VERDE ROJO BLANCO DISE,Bazar Importación,Temporada Navidad
 876735,CH X2 14 BOLAS NAVIDENAS SET X16PZAS DORADO Y BLANCO DISENOS,Bazar Importación,Temporada Navidad
 876736,CH X2 15 BOLAS NAVIDENAS SET X24 PZAS COLORES Y DISENOS SURT,Bazar Importación,Temporada Navidad
+876903,"JEAN MUNECAS BABY CRY,14",Juguetería,Juguetería Niña/Bebé
 876918,Lentes Año Nuevo Sombrero,Bazar,Temporadas Restantes
 876919,JAN VINCHAS METALICO 12,Bazar,Bijouteria/Cuidado Personal
 876920,Lentes Para Año Nuevo,Bazar,Temporadas Restantes
@@ -31521,19 +31549,27 @@ id_producto,producto,categoria,subcategoria
 877711,PAT CEPILLO DE MASCOTAS  26,Bazar,Mascotas General
 877730,Collar para Mascota de Cuerina 2,Bazar,Mascotas General
 877830,Set 6 Copas Windsor Agua,Bazar,Menaje Vidrio/Cristal
+877839,CH 25 43 JUGUETE BLOQUES X322 PZAS P/ARMAR COCHE DEPORTIVO,Juguetería Importación,Juguetería Didáctica/Temporada
 877840,CH 25 50 JUGUETE BLOQUES DE CONSTRUCCION AEROESPACIALES 4 MO,Juguetería Importación,Juguetería Didáctica/Temporada
 877841,CH 25 51 JUGUETE BLOQUES DE CONSTRUCCION MILITAR 4 MODELOS,Juguetería Importación,Juguetería Didáctica/Temporada
 877843,CH 25 63 JUGUETE COCHE TODDOTERRENO C CONTROL REMOTO A PILAS,Juguetería Importación,Juguetería Niño/Bebé
 877844,CH 25 64 JUGUETE COCHE TODOTERRENO CONTROL REMOTO A PILAS,Juguetería Importación,Juguetería Niño/Bebé
+877848,CH 25 129 JUEGO DE COCINA X25 PZAS ESTUCHE DISNOSAURIO ROSA,Juguetería Importación,Juguetería Niña/Bebé
+877859,CH 25 170 KIT X300PZAS PARA MANUALIDADES PULSERAS COLLARES,Juguetería Importación,Juguetería Niña/Bebé
+877887,CH 25 88 JUEGO KIT MEDICO X8PZAS 43X33 5X15CM,Juguetería Importación,Juguetería Didáctica/Temporada
+877889,CH 25 116 JUGUETE YATE P MUNECAS INC MUNECA 31 5X18X22CM,Juguetería Importación,Juguetería Niña/Bebé
+877891,CH 25 117 JUGUETE AUTO DEPORTIVO P MUNECAS C LUCES Y MUSICA,Juguetería Importación,Juguetería Niña/Bebé
 877892,CH 121 JUGUETE AUTO A CONTROL REMOTO CON LUCES,Juguetería Importación,Juguetería Niño/Bebé
 877893,CH 122 JUGUETE AUTO A CONTROL REMOTO CON LUCES 43X19X15 5CM,Juguetería Importación,Juguetería Niño/Bebé
 877894,CH 134 MUNECA DE 30 48CM CON 12 SONIDOS BEBE AGUA Y HACE PIP,Juguetería Importación,Juguetería Niña/Bebé
 877895,CH 136 MUNECA DE 30 48CM 12 SONIDOS BEBE AGUA Y HACE PIPI,Juguetería Importación,Juguetería Niña/Bebé
+877896,CH 25 137 MUNECO 30 48CM 12 SONIDOS BEBE AGUA Y HACE PIPI C,Juguetería Importación,Juguetería Niña/Bebé
 877899,CH 25 160 JUGUETE CAMION VOLQUETA A PILAS AG13 INCLUIDAS,Juguetería Importación,Juguetería Niño/Bebé
 877911,CH 161 JUGUETE CAMION EXCAVADORA A PILAS AG13 INCLUIDAS,Juguetería Importación,Juguetería Niño/Bebé
 877933,CH 194 JUGUETE COCHE DE CARRERAS C LUCES Y SISTEMA DE PULVER,Juguetería Importación,Juguetería Niño/Bebé
 877936,CH 195 JUGUETE COCHE DE CARRERAS C LUCES Y SISTEMA DE PULVER,Juguetería Importación,Juguetería Niño/Bebé
 877939,Ponchillos Impermeable,Bazar,Camping General
+877957,CH P4 28 JUEGO BLOQUES X330 PZAS HELICOPTERO,Juguetería Importación,Juguetería Didáctica/Temporada
 878011,ESPATULAS MANTEQUILLERAS 6 PZAS COLOR,Bazar,Articulos de Cocina
 878018,Pulverizador,Bazar,Bijouteria/Cuidado Personal
 878068,Vasos Termico 240 ml 25 u,Bazar,Cotillón
@@ -31882,7 +31918,13 @@ id_producto,producto,categoria,subcategoria
 891856,Alcaparra Carbonell 60 gr,Abarrotes,Verduras en Conserva
 891950,Chocolate Cofler Block 110 gr,Abarrotes,Chocolates y Caramelos
 891966,SNACK DENTIBOX NAVIDENO X12 UNID.,Bazar,Mascotas General
+891986,MUNECA MI 1RA BEBE,Juguetería,Juguetería Niña/Bebé
+891988,MUNECA BEBE ADORABLE,Juguetería,Juguetería Niña/Bebé
+891989,GIRABRILLA BOLSO LENTEJUELAS REVERSE,Juguetería,Juguetería Niña/Bebé
 891990,Refresco Milk Shake Kris Vainilla 120 gr,Abarrotes,Repostería
+891992,GIRABRILLA RINONERA UNICORNIO,Juguetería,Juguetería Niña/Bebé
+891994,GIRABRILLA CARTERA LENTEJUELAS REVERSE,Juguetería,Juguetería Niña/Bebé
+891995,BEBE SUAVECITA CLASICA,Juguetería,Juguetería Niña/Bebé
 892000,Juguete Maleta con Accesorios,Juguetería,Juguetería Niño/Bebé
 892017,Refresco Milk Shake Kris Coco 120 gr,Abarrotes,Repostería
 892022,Refresco Milk Shake Kris Chocolate 120 gr,Abarrotes,Repostería
@@ -32186,6 +32228,7 @@ id_producto,producto,categoria,subcategoria
 919316,Siliconao Mascota Avena Procao 500 ml,Bazar,Automotriz
 919317,Siliconao Mascota Avena Procao 500 ml,Bazar,Automotriz
 919384,Batidora Black Decker con Bowl,Bazar,Electrodoméstico/Línea Blanca-Hogar
+919716,CB.JUGUETE DIDACTICO - 30,Juguetería,Juguetería Didáctica/Temporada
 920081,Pyrex Redondo con Tapa,Bazar,Menaje Vidrio/Cristal
 920086,Pyrex Rectangular Grande con Tapa,Bazar,Menaje Vidrio/Cristal
 920093,Basurero Rey Cosmos No.20 con Tapa,Cuidado del Hogar,Accesorios del Hogar
