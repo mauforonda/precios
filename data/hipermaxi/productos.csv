@@ -629,6 +629,7 @@ id_producto,producto,categoria,subcategoria
 14225,Vodka 360 Double Chocolate 750 ml,Bebidas,Licores
 14226,Tequila Rose Strawberry Cream 750 ml,Bebidas,Licores
 14230,Chia Benexia Omega 3 700 gr,Abarrotes,Nutrición Infantil
+14231,Sal Rosada Badia Himalaya 226.8 gr,Abarrotes,Básicos
 14233,Nuez Cocinero Pelada 100 gr,Abarrotes,Snack
 14234,Durazno al Jugo Isamar 820 gr,Abarrotes,Frutas en Conserva
 14235,Piña al Jugo Isamar 820 gr,Abarrotes,Frutas en Conserva
@@ -7546,7 +7547,11 @@ id_producto,producto,categoria,subcategoria
 204242,ESPIRAL MATAMOSQUITO MORFEO 180GR,Cuidado del Hogar,Insecticidas
 204243,CREMA SKALA DIVINO POTAO 1KG,Cuidado Personal,Cuidado del Cabello
 204244,FIJADOR ALBERTO VO5 392 ML,Cuidado del Hogar,Productos Americanos
+204249,PONDS BRIGHT MIRACLE CREMA NOCHE 50G,Cuidado Personal,Cuidado de la Piel
 204251,Salsa Soya Sakura 250 ml,Abarrotes,Condimentos y Legumbres
+204252,PONDS BRIGHT MIRACLE LIMP FACIAL 100G,Cuidado Personal,Cuidado de la Piel
+204253,PONDS BRIGHT MIRACLE SERUM DIA 30ML,Cuidado Personal,Cuidado de la Piel
+204261,PONDS BRIGHT MIRACLE CREMA DIA 50G,Cuidado Personal,Cuidado de la Piel
 204262,JABONCILLO HARMONY FRUTILLA 70GR,Cuidado Personal,Cuidado de la Piel
 204263,JABONCILLO HARMONY UVA 70GR,Cuidado Personal,Cuidado de la Piel
 204279,Chocolate Para Ti Naranja 140 gr,Abarrotes,Chocolates y Caramelos
@@ -10247,6 +10252,7 @@ id_producto,producto,categoria,subcategoria
 244373,Yeba Mate Kurupi Con Anis 500 gr,Abarrotes,Café y Sucedáneos
 244376,Letrero Cumpleañero Inflable,Bazar,Cotillón
 244523,Te Badia Verde 10 un,Abarrotes,Café y Sucedáneos
+244525,Sal Fina Marina Badia 10 oz,Abarrotes,Básicos
 244597,Peluches Surtidos,Juguetería,Juguetería Didáctica/Temporada
 244775,Agua Naturagua Sin Gas 600 ml,Bebidas,Aguas
 244791,Vino Norton Malbec Doc 750 ml,Bebidas,Vinos y Champagne
@@ -13821,6 +13827,7 @@ id_producto,producto,categoria,subcategoria
 433373,Ajo Badia Polvo 3 oz,Abarrotes,Productos Americanos
 433381,Comino Molido Badia 2 oz,Abarrotes,Condimentos y Legumbres
 433390,Sazon Completa Badia 3.5 oz,Abarrotes,Productos Americanos
+433403,Estragon Badia 0.5 oz,Abarrotes,Productos Americanos
 433411,Ablandador de Carne Badia 4.5 oz,Abarrotes,Productos Americanos
 433438,Ajo en Polvo Badia 10.5 oz,Abarrotes,Condimentos y Legumbres
 433446,Chile Badia Polvo 255 gr,Abarrotes,Condimentos y Legumbres
@@ -14373,6 +14380,7 @@ id_producto,producto,categoria,subcategoria
 462493,Tonico Vita Sabor Cafeina Fco. X 200 ml,Cuidados Otc,OCT SALAS
 462522,Insecticida Killer Mosca Mosquito Azul 360 cm,Cuidado del Hogar,Insecticidas
 462721,Bitter Amargo Centenario 1 L,Bebidas,Bebidas Varias
+462780,Pimienta Roja Molida Badia 2 oz,Abarrotes,Condimentos y Legumbres
 462799,Cebolla Badia en Polvo 2.75 oz,Abarrotes,Condimentos y Legumbres
 462810,CLAVO DE OLOR ENTERO BADIA 35 GR,Abarrotes,Productos Americanos
 462845,Nuez Moscada Molida Badia 2 oz,Abarrotes,Productos Americanos
@@ -14425,6 +14433,7 @@ id_producto,producto,categoria,subcategoria
 465423,Miel de Abeja Villamontes 500 gr,Abarrotes,"Mermel, Mieles"
 465526,Mix Frutos Secos Maya 147 gr,Abarrotes,Snack
 465542,Almendra Maya Entera 147 gr,Abarrotes,Snack
+465615,Jarabe Hersheys Strawberry 22 oz,Abarrotes,Productos Americanos
 465712,Aperitivo Dubonnet France 750 ml,Bebidas,Licores
 466365,Bloqueador Solar Lebron Sport Fps50 X 90 gr,Cuidado Personal,Cuidado de la Piel
 466474,Shampoo Anticaspa X 700 ml Carla Lorena,Cuidado Personal,Cuidado del Cabello
@@ -14676,6 +14685,7 @@ id_producto,producto,categoria,subcategoria
 480608,Chake Pim de Trigo 150 gr,Abarrotes,Condimentos y Legumbres
 480610,Api Pim 150 gr,Abarrotes,Condimentos y Legumbres
 480754,Curry Badia Polvo 16 oz,Abarrotes,Condimentos y Legumbres
+480762,Oimienta Roja Badia 16 oz,Abarrotes,Productos Americanos
 481150,Miel de Caña Bloch 900 ml,Abarrotes,"Mermel, Mieles"
 481151,Miel de Caña Bloch 450 ml,Abarrotes,"Mermel, Mieles"
 481153,Sazonador Bloch Picante 110 gr,Abarrotes,Condimentos y Legumbres
@@ -15045,7 +15055,7 @@ id_producto,producto,categoria,subcategoria
 517152,MANTEQ MANI SKURZTH CLASICA PET 260G,Abarrotes,Repostería
 517153,MANTEQ MANI SKURZTH CHOCOLATE 260G,Abarrotes,Repostería
 517154,MANTEQ MANI SKURZTH S CANELA 260G,Abarrotes,Repostería
-517155,PACK 3X2 ENERGIZ SIRIUS PET 350ML,Bebidas,Energizantes
+517155,Pack Energizante Sirius 350 ml,Bebidas,Energizantes
 517170,LECHE SBELT LIGHT POLVO BSA 760G,Abarrotes,Dietéticos y Saludables
 517171,CHOCOL TABOADA C LICOR NAVID DP 200G,Abarrotes,Chocolates y Caramelos
 517172,CHOCOL SURTIDO TABOADA NAVID DP 200G,Abarrotes,Temporada
@@ -15063,8 +15073,13 @@ id_producto,producto,categoria,subcategoria
 517200,SODAWATER D MARIA POMELO S AZUC LTA 473M,Bebidas,Gaseosas
 517202,SNACK CRUNCHY NAP C QUESO DP 110G,Abarrotes,Snack
 517203,SODAWATER D MARIA LIMON SIN AZUC 473ML,Bebidas,Gaseosas
+517210,ARROZ RAMPINELLI PARBOLIZADO BSA 1KG,Abarrotes,Básicos
+517211,ARROZ RAMPINELLI INTEGRAL BSA 1KG,Abarrotes,Dietéticos y Saludables
+517212,ARROZ RAMPINELLI TIPO1 BLANCO 1KG,Abarrotes,Básicos
+517213,ARROZ RAMPINELLI TIPO1 BLANCO 5KG,Abarrotes,Básicos
 517214,ENERGIZANTE SIRIUS LTA 269ML,Bebidas,Energizantes
 517215,ENERGIZNATE SIRIUS LTA 473ML,Bebidas,Energizantes
+517219,VODKA ALTURIA BOT 1LT,Bebidas,Licores
 517230,"JUGO ALOE VERA SALUTE PINA 1,5LT",Bebidas,Bebidas Varias
 517313,Vinagre Favinco de Vino 500 ml,Abarrotes,Básicos
 517321,Vinagre Favinco de Manzana 500 ml,Abarrotes,Básicos
@@ -17980,6 +17995,7 @@ id_producto,producto,categoria,subcategoria
 554319,GOMITA GRISSLY TORTUGA ACIDA 72 GR,Abarrotes,Golosinas - Varias
 554326,PACK COCA COLA ORIG Y ZERO 3LT,Bebidas,Gaseosas
 554333,Cerveza Paceña Lata Roja 473 Cc,Bebidas,Cervezas
+554334,MINI MARSHMALLOWS NESTLE 193.6 GR,Abarrotes,Productos Americanos
 554337,PACK 2 SINGANI VIUDA DESCALZA,Bebidas,Licores
 554338,PACK APEROL 750ML ALTOSAMA BRUT 750ML,Bebidas,Licores
 554339,GALLETA LA SUPREMA MARIA BONITA 1 KG,Abarrotes,Galletas
@@ -17993,6 +18009,7 @@ id_producto,producto,categoria,subcategoria
 554354,PREBIOTIC SODA LUNISH STRAWBERRY 330 ML,Bebidas,Bebidas Usa
 554355,PREBIOTIC SODA LUNISH PASION FRUIT 330 ML,Bebidas,Bebidas Usa
 554356,PREBIOTIC SODA LUNISH WATERMELON 330 ML,Bebidas,Bebidas Usa
+554357,LIFE SAVERS GUMMIES COLLISIONS 119 GR,Abarrotes,Productos Americanos
 554358,SNACK POPS DULCE DE LECHE 110 GR,Abarrotes,Snack
 554359,SNACK POPS QUESO CHEDDAR BLANCO 110 GR,Abarrotes,Snack
 554360,SODA WATER D MARIA HIBISCUS SIN AZUCAR 4,Bebidas,Gaseosas
@@ -26989,6 +27006,7 @@ id_producto,producto,categoria,subcategoria
 790023,SET DE CUENTAS DESIGN,Juguetería,Juguetería Niña/Bebé
 790024,SET DE CUENTAS STUDIO,Juguetería,Juguetería Niña/Bebé
 790029,MI MALETIN DE POSTRES,Juguetería,Juguetería Niña/Bebé
+790033,SET PASTELES DE CUMPLEA¥OS,Juguetería,Juguetería Niña/Bebé
 790035,EQUIPO MEDICO PORTATIL ROSA,Juguetería,Juguetería Niña/Bebé
 790039,100 JUEGOS CLASICOS,Juguetería,Juguetería Didáctica/Temporada
 790041,DIAMANTINY QUADRO PANORAMAS AVES,Juguetería,Juguetería Didáctica/Temporada
@@ -27110,6 +27128,7 @@ id_producto,producto,categoria,subcategoria
 795164,SNCK MASCT DENTITOY VACUNO CAMOTE 6UND,Bazar,Mascotas General
 795192,PLATILLO PLASTOFORM 25UND BELEN,Bazar,Cotillón
 795209,JAN BURBUJAS CHILLON 39,Juguetería,Juguetería Didáctica/Temporada
+795249,LIMPIADOR INYECTORES TECBRIL,Bazar,Automotriz
 795349,CI LICUADORA  SILVER CRISTER,Bazar,Electrodoméstico/Línea Blanca-Hogar
 795359,LICUADORA MALLORY 220V,Bazar,Electrodoméstico/Línea Blanca-Hogar
 795376,HERVIDOR DE AGUA MARADO X2,Bazar,Electrodoméstico/Línea Blanca-Hogar
@@ -28889,7 +28908,7 @@ id_producto,producto,categoria,subcategoria
 843375,Cucharon Betty Crocker para Sopa,Bazar Importación,Cocina General
 843407,"PAN.8123 CUCHILLOS 8PZAS 8"", 8"", 8"", 5"", 3.5""",Bazar Importación,Cocina General
 843444,PAN 5124 BOTELLA 1200ML TRANSPARENTE NEGRO VIDRIO SODALIME,Bazar Importación,Menaje Vidrio/Cristal
-843457,"PAN.8612 INFLADOR - POMPA D/AIRE 11.1/2""",Bazar Importación,Ferretería
+843457,PAN 8612 INFLADOR   POMPA D AIRE 11 1 2PULG,Bazar Importación,Ferretería
 843460,PAN FLOTADOR INFLABLE CHALECO,Bazar Importación,Temporada Verano
 843466,Cooler 4 QT,Bazar Importación,Camping General
 843469,Raqueta Mata Mosquito a Bateria,Bazar Importación,Camping General
@@ -30817,6 +30836,7 @@ id_producto,producto,categoria,subcategoria
 863725,HAV CHINELA DE VARON URBAN BASIC 2,TEXTILES Y ZAPATOS,ZAPATO P/VARONES Y NINOS
 863728,HAV CHINELA DE VARON URBAN TESH,TEXTILES Y ZAPATOS,ZAPATO P/VARONES Y NINOS
 863793,BOWL PLASTICO DURAMAS COLORES,Bazar,Menaje Plástico
+863799,TAPETE ABSORBENTE PROCAO 80X60 30UND,Bazar,Mascotas General
 863812,Hervidor de Agua 2 Lts,Bazar,Electrodoméstico/Línea Blanca-Hogar
 863820,Caja de Herramientas Tramontina Master 11 Piezas Incluidas,Bazar,Ferretería
 863829,CEPILLO CABELLO BETER NATURAL FIBER,Bazar,Bijouteria/Cuidado Personal
@@ -31546,8 +31566,22 @@ id_producto,producto,categoria,subcategoria
 877449,Molde Pizza Tramontina,Bazar,Articulos de Cocina
 877459,CONSERVADORA MOR 18LT 160,Bazar,Camping General
 877461,CONSERVADORA MOR 6LT 110,Bazar,Camping General
+877635,CH S5 1 JUEGO DENTISTA X18PZAS CON ACCESORIOS Y PLASTILINA,Juguetería Importación,Juguetería Didáctica/Temporada
+877646,CH S5 12 JUEGO PARA MOLDEAR CON PLASTILINA X15PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
+877648,CH S5 13 SET DE PLASTILINAS X8 PZAS COLORES SURTIDOS,Juguetería Importación,Juguetería Didáctica/Temporada
+877653,CH S5 17 JUEGO DE PLASTILINA CON MOLDES X26 PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
+877654,CH S5 18 JUEGO DE PELUQUERIA CON ACCESORIOS Y PLASTILINA X16,Juguetería Importación,Juguetería Didáctica/Temporada
+877656,CH S5 20 JUEGO PARA MOLDEAR FIGURAS DE REPOSTERIA X15PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
+877657,CH S5 21 JUEGO PARA MOLDEAR FIGURAS DE FRUTAS CON PLASTILINA,Juguetería Importación,Juguetería Didáctica/Temporada
+877658,CH S5 22 JUEGO DE PLASTILINA CON MOLDES SURTIDOS X17PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
+877663,CH S5 27 JUEGO MAQUINA P REPOSTERIA CON PLASTILINA X20PZAS 3,Juguetería Importación,Juguetería Didáctica/Temporada
+877664,CH S5 28 JUEGO DE PLASTILINA CON COCINA Y ACCESORIOS X19PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
+877673,CH S5 34 JUEGO PARA MOLDEAR FIGURAS C PLASTILINA X9PZAS,Juguetería Importación,Juguetería Didáctica/Temporada
+877674,CH S5 35 JUEGO PARA MOLDEAR ALIMENTOS P PARRILLA CON PLASTIL,Juguetería Importación,Juguetería Didáctica/Temporada
+877677,CH S5 37 JUEGO PARA MOLDEAR FIGURAS DE HELADOS CON CONOS Y C,Juguetería Importación,Juguetería Didáctica/Temporada
 877711,PAT CEPILLO DE MASCOTAS  26,Bazar,Mascotas General
 877730,Collar para Mascota de Cuerina 2,Bazar,Mascotas General
+877791,CH 25 48 JUEGO VEHICULO PARA ARMAR Y COLOREAR X24 PZAS,Juguetería Importación,Juguetería Niño/Bebé
 877830,Set 6 Copas Windsor Agua,Bazar,Menaje Vidrio/Cristal
 877839,CH 25 43 JUGUETE BLOQUES X322 PZAS P/ARMAR COCHE DEPORTIVO,Juguetería Importación,Juguetería Didáctica/Temporada
 877840,CH 25 50 JUGUETE BLOQUES DE CONSTRUCCION AEROESPACIALES 4 MO,Juguetería Importación,Juguetería Didáctica/Temporada
