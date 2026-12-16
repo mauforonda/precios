@@ -8,8 +8,8 @@
       "ciudad": "la_paz",
       "ciudad_nombre": "La Paz",
       "desde": "2024-07-28",
-      "hasta": "2026-12-15",
-      "dias_con_datos": 861,
+      "hasta": "2026-12-16",
+      "dias_con_datos": 862,
       "dias_sin_datos": 10,
       "rangos_sin_datos": [
         "2025-06-04 a 2025-06-10",
@@ -17,29 +17,29 @@
         "2026-01-11",
         "2026-03-12"
       ],
-      "productos_historicos": 23470,
-      "productos_ultimo_dia": 14020,
+      "productos_historicos": 23476,
+      "productos_ultimo_dia": 14022,
       "productos_por_dia_min": 10714,
       "productos_por_dia_max": 14088,
-      "filas": 10387967,
+      "filas": 10401989,
       "filas_repetidas": 9,
       "filas_precio_cero": 0,
       "categorias_ultimo_dia": [
         {
           "categoria": "Abarrotes",
-          "productos": 4984
+          "productos": 4975
         },
         {
           "categoria": "Cuidado Personal",
-          "productos": 2413
+          "productos": 2420
         },
         {
           "categoria": "Bebidas",
-          "productos": 1531
+          "productos": 1527
         },
         {
           "categoria": "Cuidado del Hogar",
-          "productos": 1284
+          "productos": 1286
         },
         {
           "categoria": "Bazar Importación",
@@ -47,11 +47,11 @@
         },
         {
           "categoria": "Bazar",
-          "productos": 694
+          "productos": 696
         },
         {
           "categoria": "Lácteos y Derivados",
-          "productos": 543
+          "productos": 539
         },
         {
           "categoria": "Congelados",
@@ -63,11 +63,11 @@
         },
         {
           "categoria": "Fiambres",
-          "productos": 215
+          "productos": 218
         },
         {
           "categoria": "Panadería",
-          "productos": 194
+          "productos": 192
         },
         {
           "categoria": "Pastelería y Masas Típicas",
@@ -75,11 +75,11 @@
         },
         {
           "categoria": "Frutas y Verduras",
-          "productos": 96
+          "productos": 104
         },
         {
           "categoria": "Juguetería Importación",
-          "productos": 86
+          "productos": 85
         },
         {
           "categoria": "Carnes",
@@ -109,8 +109,8 @@
       "ciudad": "cochabamba",
       "ciudad_nombre": "Cochabamba",
       "desde": "2024-07-28",
-      "hasta": "2026-12-15",
-      "dias_con_datos": 861,
+      "hasta": "2026-12-16",
+      "dias_con_datos": 862,
       "dias_sin_datos": 10,
       "rangos_sin_datos": [
         "2025-06-04 a 2025-06-10",
@@ -118,41 +118,41 @@
         "2026-01-11",
         "2026-03-12"
       ],
-      "productos_historicos": 23191,
-      "productos_ultimo_dia": 13547,
+      "productos_historicos": 23221,
+      "productos_ultimo_dia": 13564,
       "productos_por_dia_min": 10333,
       "productos_por_dia_max": 13622,
-      "filas": 10275751,
+      "filas": 10289315,
       "filas_repetidas": 55,
       "filas_precio_cero": 0,
       "categorias_ultimo_dia": [
         {
           "categoria": "Abarrotes",
-          "productos": 4585
+          "productos": 4596
         },
         {
           "categoria": "Cuidado Personal",
-          "productos": 2466
+          "productos": 2457
         },
         {
           "categoria": "Bebidas",
-          "productos": 1378
+          "productos": 1382
         },
         {
           "categoria": "Cuidado del Hogar",
-          "productos": 1283
+          "productos": 1280
         },
         {
           "categoria": "Bazar Importación",
-          "productos": 878
+          "productos": 872
         },
         {
           "categoria": "Bazar",
-          "productos": 790
+          "productos": 787
         },
         {
           "categoria": "Lácteos y Derivados",
-          "productos": 486
+          "productos": 487
         },
         {
           "categoria": "Congelados",
@@ -164,27 +164,27 @@
         },
         {
           "categoria": "Fiambres",
-          "productos": 223
+          "productos": 225
         },
         {
           "categoria": "Panadería",
-          "productos": 181
+          "productos": 185
         },
         {
           "categoria": "Pastelería y Masas Típicas",
-          "productos": 155
+          "productos": 156
         },
         {
           "categoria": "Carnes",
           "productos": 89
         },
         {
-          "categoria": "Juguetería",
-          "productos": 84
+          "categoria": "Juguetería Importación",
+          "productos": 89
         },
         {
-          "categoria": "Juguetería Importación",
-          "productos": 75
+          "categoria": "Juguetería",
+          "productos": 85
         },
         {
           "categoria": "Frutas y Verduras",
@@ -210,8 +210,8 @@
       "ciudad": "santa_cruz",
       "ciudad_nombre": "Santa Cruz",
       "desde": "2024-07-28",
-      "hasta": "2026-12-15",
-      "dias_con_datos": 861,
+      "hasta": "2026-12-16",
+      "dias_con_datos": 862,
       "dias_sin_datos": 10,
       "rangos_sin_datos": [
         "2025-06-04 a 2025-06-10",
@@ -219,37 +219,37 @@
         "2026-01-11",
         "2026-03-12"
       ],
-      "productos_historicos": 23045,
-      "productos_ultimo_dia": 13599,
+      "productos_historicos": 23067,
+      "productos_ultimo_dia": 13605,
       "productos_por_dia_min": 10362,
       "productos_por_dia_max": 13692,
-      "filas": 10192561,
+      "filas": 10206166,
       "filas_repetidas": 36,
       "filas_precio_cero": 0,
       "categorias_ultimo_dia": [
         {
           "categoria": "Abarrotes",
-          "productos": 4049
+          "productos": 4069
         },
         {
           "categoria": "Cuidado Personal",
-          "productos": 2061
+          "productos": 2059
         },
         {
           "categoria": "Cuidado del Hogar",
-          "productos": 1622
+          "productos": 1616
         },
         {
           "categoria": "Bebidas",
-          "productos": 1470
+          "productos": 1479
         },
         {
           "categoria": "Bazar Importación",
-          "productos": 1076
+          "productos": 1074
         },
         {
           "categoria": "Bazar",
-          "productos": 859
+          "productos": 861
         },
         {
           "categoria": "Congelados",
@@ -257,19 +257,19 @@
         },
         {
           "categoria": "Lácteos y Derivados",
-          "productos": 497
+          "productos": 491
         },
         {
           "categoria": "Cuidado del Bebé",
-          "productos": 352
+          "productos": 351
         },
         {
           "categoria": "Fiambres",
-          "productos": 234
+          "productos": 235
         },
         {
           "categoria": "Panadería",
-          "productos": 211
+          "productos": 202
         },
         {
           "categoria": "Frutas y Verduras",
@@ -285,7 +285,7 @@
         },
         {
           "categoria": "Juguetería Importación",
-          "productos": 79
+          "productos": 80
         },
         {
           "categoria": "Cuidados Otc",
@@ -297,7 +297,7 @@
         },
         {
           "categoria": "Granos y Hortalizas",
-          "productos": 32
+          "productos": 31
         },
         {
           "categoria": "TEXTILES Y ZAPATOS",
@@ -414,11 +414,11 @@
           "productos": 381
         },
         {
-          "categoria": "Viaje y regalos",
+          "categoria": "Alimentos y Bebidas",
           "productos": 286
         },
         {
-          "categoria": "Alimentos y Bebidas",
+          "categoria": "Viaje y regalos",
           "productos": 286
         },
         {
