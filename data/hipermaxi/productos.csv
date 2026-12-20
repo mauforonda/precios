@@ -11086,7 +11086,7 @@ id_producto,producto,categoria,subcategoria
 305106,Durazno al Jugo Pil 820 gr,Abarrotes,Frutas en Conserva
 305110,Picante de Aji Colorado B&R Foods 400 gr,Abarrotes,Aderezos
 305146,Milanesa Sofia de Pollo 4 un,Congelados,Carnes Congeladas
-305151,Paprika Brixy 370 gr,Abarrotes,Verduras en Conserva
+305151,Paprika Brixy 370 gr,Abarrotes,Condimentos y Legumbres
 305152,Mermelada Del Valle Guayaba 350 gr,Abarrotes,"Mermel, Mieles"
 305159,Lavavajilla Sapolio Naranja 500 ml,Cuidado del Hogar,Limpieza de Cocina
 305179,Cafe Iguazu Gourmet 50 gr,Abarrotes,Café y Sucedáneos
@@ -15126,6 +15126,7 @@ id_producto,producto,categoria,subcategoria
 517236,LICOR DOS SOLES TRIPLE SEC 750ML,Bebidas,Licores
 517238,JUGO ALOE VERA FRUTILLA PET 500ML,Bebidas,Bebidas Varias
 517244,ISOTONICO SANTE FRAMBUESA ZERO 1LT,Bebidas,Isotónicos
+517247,CERVEZA MICHELOB ULTRA LTA 269ML,Bebidas,Cervezas
 517313,Vinagre Favinco de Vino 500 ml,Abarrotes,Básicos
 517321,Vinagre Favinco de Manzana 500 ml,Abarrotes,Básicos
 517330,Vinagre Favinco de Alcohol 500 ml,Abarrotes,Básicos
@@ -17229,6 +17230,7 @@ id_producto,producto,categoria,subcategoria
 553165,Isotonico Sante Sport Fresa Wilsterman,Bebidas,Isotónicos
 553166,CEREAL MALT-O-MEAL TOOTIE FRUITIES 30OZ,Abarrotes,Productos Americanos
 553167,Galleta Carsa Super Doradita Clasica,Abarrotes,Galletas
+553168,Galleta Carsa Super Doradita Mantequilla 110 gr,Abarrotes,Galletas
 553169,Galleta Carsa Super Doradita Saladita,Abarrotes,Galletas
 553170,Galleta Carsa Mega Chip o Chip Vainilla,Abarrotes,Galletas
 553171,Vino Tinto Semidulce Finca Atamisque 750 ml,Bebidas,Vinos y Champagne
@@ -18073,6 +18075,7 @@ id_producto,producto,categoria,subcategoria
 554372,KETCHUP TIPO AMERICANO KRIS DOYPACK 200,Abarrotes,Aderezos
 554375,BOMBON BREICK M CHRISMAS SURT LTA 200G,Abarrotes,Temporada
 554380,SRIRACHA HOT CHILI SAUCE 255 GR,Abarrotes,Productos Americanos
+554381,NUTELLA BISCUITS 276 GR,Abarrotes,Productos Americanos
 554466,Detergente Liquido Ola Futuro Limpieza Completa 5 L,Cuidado del Hogar,Limpieza de la Ropa
 554468,Suavizante Ropa Ola Suavecito Original 5 L,Cuidado del Hogar,Limpieza de la Ropa
 554469,Suavizante Ropa Ola Futuro Sueños de Bebe 5 L,Cuidado del Hogar,Limpieza de la Ropa
@@ -19128,6 +19131,7 @@ id_producto,producto,categoria,subcategoria
 620163,CH TAZA CERAMICA,Bazar Importación,Menaje Porcelana/Cerámica
 620225,CH TAZA CERAMICA,Bazar Importación,Menaje Porcelana/Cerámica
 620344,Cinta Navideña Verde 52x9 m,Bazar Importación,Temporada Navidad
+620345,Cinta Navideña Azul 52x9 m,Bazar Importación,Temporada Navidad
 620610,Refresco Sprim Melon 25 gr,Bebidas,Refrescos en Polvo
 621425,Cereal Oreo 311 gr,Abarrotes,Productos Americanos
 621761,Brocoli kg,Frutas y Verduras,Verduras
@@ -21389,6 +21393,8 @@ id_producto,producto,categoria,subcategoria
 660665,CLEAR MEN SH ANTIC ICE COOL MTL 200ML,Cuidado Personal,Cuidado del Cabello
 660666,DOVE DEO AER AP ROMA GRANAD 150ML,Cuidado Personal,Cuidado de la Piel
 660668,DOVE DEO AER AP POMELO 72H 150ML,Cuidado Personal,Cuidado de la Piel
+660689,PASTILLA P/INODORO FRECURA MARINA TRIPAC,Cuidado del Hogar,Limpieza de Baños
+660690,PASTILLA P/INODORO LABANDA TRIPACK 40 G,Cuidado del Hogar,Limpieza de Baños
 660691,PAPEL TOALLA NOBBY NATUREZA X2R,Cuidado del Hogar,Limpieza de Cocina
 660693,PAPEL TOALLA NOBBY NATUREZA X6R,Cuidado del Hogar,Limpieza de Cocina
 660711,Galleta Noel Octagonal Surtida 260 gr,Abarrotes,Temporada
@@ -22374,6 +22380,7 @@ id_producto,producto,categoria,subcategoria
 668737,Tinte Excellence Tono 9U Rubio Claro Cenizo,Cuidado Personal,Cuidado del Cabello
 668738,Shampoo Selfy Cebolla 1000 gr,Cuidado Personal,Cuidado del Cabello
 668739,Servilleta Hogar Navideña,Cuidado Personal,Cuidado Familiar
+668740,Servilleta Hogar Exclusive Navideña,Cuidado Personal,Cuidado Familiar
 668741,Desodorante Santiago Spray 80 ml,Cuidado del Hogar,Limpieza de Zapatos
 668742,Crema Santiago Cuero Mate 100 ml,Cuidado del Hogar,Limpieza de Zapatos
 668743,Esponja Santiago Limpieza de Zapato 7 ml,Cuidado del Hogar,Limpieza de Zapatos
@@ -26715,15 +26722,15 @@ id_producto,producto,categoria,subcategoria
 785026,Pacu Partido Congelado El Super Tambaqui kg,Congelados,Carnes Congeladas
 785033,Shampoo Selfy Anticaspa 1000 ml,Cuidado Personal,Cuidado del Cabello
 785126,Queso Colinas del Sol de Un tar 200 gr,Lácteos y Derivados,Quesos
-785137,"BOTELLA P/ AGUA SAN REMO 2,50 L 767/40E",Bazar Importación,Menaje Plástico
-785142,"BR BOTELLA RECTANG PLASTICO SANREMO 3,5L",Bazar Importación,Menaje Plástico
+785137,Botella Para Agua San Remo 2.5 L,Bazar Importación,Menaje Plástico
+785142,Botella Rectangular De Plastico San Remo 3.5 L,Bazar Importación,Menaje Plástico
 785156,Queque Marmolado Kositas 1100 gr,Pastelería y Masas Típicas,Pastelería Externa
 785157,Resaltador Faber Castell Amarillo,Bazar,Librería
 785162,Resaltador Faber Castell Verde,Bazar,Librería
 785177,Resaltador Faber Castell Celeste,Bazar,Librería
 785182,Resaltador Faber Castell Rosado,Bazar,Librería
 785186,Queque Marmolado Kositas 600 gr,Pastelería y Masas Típicas,Pastelería Externa
-785211,"BR BOTELLA RECTANG PLASTICO SANREMO 1,75L",Bazar Importación,Menaje Plástico
+785211,Botella Rectangular De Plastico San Remo 1.75 L,Bazar Importación,Menaje Plástico
 785214,Pato Entero Congelado Don Jose kg,Congelados,Carnes Congeladas
 785218,Salami Chico Stege al Peso,Fiambres,Fiambres Externos
 785220,Cuñape San Javier Abizcochado Picante 200 gr,Pastelería y Masas Típicas,Masas Típicas Externas
@@ -26954,7 +26961,7 @@ id_producto,producto,categoria,subcategoria
 788572,Chocolate Cofler Block Mani 38 gr,Abarrotes,Golosinas - Varias
 788592,Chicle Topline Sin Azucar Fruta 11 gr,Abarrotes,Golosinas - Varias
 788676,Chicle Topline Sin Azucar Strong 11 gr,Abarrotes,Golosinas - Varias
-788790,"BR BOTELLA RED PLASTICO SANREMO 1,6L",Bazar Importación,Menaje Plástico
+788790,Botella Redonda De Plastico San Remo 1.6 L,Bazar Importación,Menaje Plástico
 788809,POTE HERMETICO TAPA ROSCA SAN REMO 1 LT,Bazar Importación,Menaje Plástico
 788874,Tomatodo San Remo 500 ml,Bazar Importación,Menaje Plástico
 789020,Resaltador Faber Castell Naranja,Bazar,Librería
@@ -27375,7 +27382,7 @@ id_producto,producto,categoria,subcategoria
 802938,CH 1 83 RECIPIENTE ALTO 11X7CM,Bazar Importación,Menaje Porcelana/Cerámica
 802961,CH 51 3 RELOJ DESPERTADOR BICOLOR SURTIDO 10X5X15CM,Bazar Importación,Living y Dormitorio
 802992,CH 51 9 RELOJ DESPERTADOR REDONDO CON PATITAS 10 5X5CM,Bazar Importación,Living y Dormitorio
-803051,PORTA TOSTADA SAN REMO 683,Bazar Importación,Menaje Plástico
+803051,Porta Tostada Sanremo,Bazar Importación,Menaje Plástico
 803053,Porta Huevo San Remo,Bazar Importación,Menaje Plástico
 803054,Porta Sandwichera San Remo,Bazar Importación,Menaje Plástico
 803063,CH 51 22 RELOJ DESPERTADOR RECTANGULAR A PILAS AAA 15X6X3CM,Bazar Importación,Living y Dormitorio
@@ -27737,39 +27744,39 @@ id_producto,producto,categoria,subcategoria
 809929,CH 29 13 VAJILLA MAPACHE PARA NINOS SET X5PZAS,Bazar Importación,Artículos para Bebé
 809930,Vajilla de Bambu Princesa Para Niñas Set 5 un,Bazar Importación,Artículos para Bebé
 809931,Timbre Halloween con Luces y Sonido 19x11 cm,Bazar Importación,OTROS
-809949,BR AZUCARERO PLASTICO SANREMO 350ML,Bazar Importación,Cocina General
+809949,Azucarero De Plastico San Remo 350 ml,Bazar Importación,Cocina General
 809956,ACONDIC TRALAL KIDS HIDRA 480 ML,Cuidado del Bebé,Kids
 809976,CREMA DE PEINAR TRALALA KIDS 300 ML,Cuidado del Bebé,Kids
-809978,BR PORTA DETERGENTE PLASTICO SANREMO,Bazar Importación,Menaje Plástico
-809980,BR JUEGO TAZA MEDIDORA PLASTICO SANREMO,Bazar Importación,Menaje Plástico
+809978,Porta Detergente De Plástico San Remo,Bazar Importación,Menaje Plástico
+809980,Juego Taza Medidora De Plastico San Remo,Bazar Importación,Menaje Plástico
 809984,BR ORGANIZADOR PIA PLASTICO SANREMO,Bazar Importación,Menaje Plástico
-809985,BR SERVILLETERO PLASTICO SANREMO,Bazar Importación,Cocina General
-809988,BR JUEGO HERMETICO PLASTICO SANREMO 3 UN,Bazar Importación,Menaje Plástico
+809985,Servilletero De Plastico Sanremo,Bazar Importación,Cocina General
+809988,Juego Hermetico De Plastico San Remo 3 un,Bazar Importación,Menaje Plástico
 809990,BR HERMETICO PLASTICO SANREMO 400ML,Bazar Importación,Menaje Plástico
-809992,BR HERMETICO RED PLASTICO SANREMO 620ML,Bazar Importación,Menaje Plástico
-809993,BR HERMETICO RED PLASTICO SANREMO 1 3L,Bazar Importación,Menaje Plástico
-809994,BR HERMETICO CUAD PLASTICO SANREMO 800ML,Bazar Importación,Menaje Plástico
-809995,BR HERMETICO CUAD PLASTICO SANREMO 1 9L,Bazar Importación,Menaje Plástico
+809992,Hermetico Redondo De Plastico Sanremo 620 ml,Bazar Importación,Menaje Plástico
+809993,Hermetico Redondo De Plastico Sanremo 1.3 L,Bazar Importación,Menaje Plástico
+809994,Hermetico Cuadrado De Plastico Sanremo 800 ml,Bazar Importación,Menaje Plástico
+809995,Hermetico Cuadrado De Plastico Sanremo 1.9 L,Bazar Importación,Menaje Plástico
 810053,Crema Ponds Clarante Piel Seca 100 gr,Cuidado Personal,Cuidado de la Piel
 810060,Locion Ponds Dual Biohidratacion 200 ml,Cuidado Personal,Cuidado de la Piel
 810075,CREMA PONDS REJUVENES 50 GR.,Cuidado Personal,Cuidado de la Piel
-810173,BR HERMETICO PLASTICO SANREMO 7L,Bazar Importación,Menaje Plástico
-810174,BR SET TAPER  PLASTICO SANREMO 4 UN 280MLML,Bazar Importación,Menaje Plástico
-810175,BR SET TAPER  PLASTICO SANREMO 4 UN 360ML,Bazar Importación,Menaje Plástico
+810173,Hermetico De Plastico Sanremo 7 L,Bazar Importación,Menaje Plástico
+810174,Set De Tapers De Plastico San Remo 280 ml,Bazar Importación,Menaje Plástico
+810175,Set De Tapers De Plastico San Remo 360 ml,Bazar Importación,Menaje Plástico
 810178,BR PASTILLERO DIA Y NOCHE PLASTICO SANREMO,Bazar Importación,Bijouteria/Cuidado Personal
-810182,BR HERMETICO RECTANG PLASTICO SANREMO 430ML,Bazar Importación,Menaje Plástico
-810183,BR HERMETICO RECTANG PLASTICO SANREMO 700ML,Bazar Importación,Menaje Plástico
+810182,Hermetico Rectangular De Plastico San Remo 430 ml,Bazar Importación,Menaje Plástico
+810183,Hermetico Rectangular De Plastico San Remo 700 ml,Bazar Importación,Menaje Plástico
 810185,BR HERMETICO RECTA PLASTICO SANREMO 1.26L,Bazar Importación,Menaje Plástico
-810242,BR HERMETICOS PLASTICO SANREMO 72 UN,Bazar Importación,Menaje Plástico
-810243,BR JUEGO JARRA 2L 4 VASOS PLASTICO SANREMO,Bazar Importación,Menaje Plástico
-810244,BR JUEGO HERMETICO PLAST SANREMO 3 UN 1 1L,Bazar Importación,Menaje Plástico
-810245,BR JUEGO HERMETICO PLAST SANREMO 3 UN 1 3L,Bazar Importación,Menaje Plástico
-810246,BR JUEGO HERMET PLASTICO SANREMO 3UN 480ML,Bazar Importación,Menaje Plástico
-810249,BR PORTA TAPAS PLASTICO SANREMO,Bazar Importación,Menaje Plástico
-810250,BR JARRA PLASTICO SANREMO 2000ML,Bazar Importación,Menaje Plástico
-810251,BR JUEGO HERMET PLAST SANREMO 280ML 10UN,Bazar Importación,Menaje Plástico
-810255,BR HERMETICO PS SANREMO 1 5L,Bazar Importación,Menaje Plástico
-810258,BR BOTELLA GOLE GUT PLASTICO SANREMO 500ML,Bazar Importación,Menaje Plástico
+810242,Hermeticos De Plastico San Remo,Bazar Importación,Menaje Plástico
+810243,Juego De Jarra Con 4 Vasos De Plástico San Remo 2 L,Bazar Importación,Menaje Plástico
+810244,Juego Hermetico De Plastico Sanremo 1.1 L,Bazar Importación,Menaje Plástico
+810245,Juego Hermetico De Plastico Sanremo,Bazar Importación,Menaje Plástico
+810246,Juego Hermetico De Plastico San Remo 3 un 480 ml,Bazar Importación,Menaje Plástico
+810249,Porta Tapas De Plástico San Remo,Bazar Importación,Menaje Plástico
+810250,Jarra De Plastico San Remo 2000 ml,Bazar Importación,Menaje Plástico
+810251,Juego Hermetico De Plastico San Remo 280 ml,Bazar Importación,Menaje Plástico
+810255,Hermetico Plastico San Remo 1.5 L,Bazar Importación,Menaje Plástico
+810258,Botella Gole Gut De Plastico San Remo 500 ml,Bazar Importación,Menaje Plástico
 810262,CH 219 8 SALERO Y PIMENTERO MUNECO DE NIEVE,Bazar Importación,Temporada Navidad
 810265,Lechera Papá Noel 450 ml,Bazar Importación,Temporada Navidad
 810266,CH 216 1 BANDEJA NAVIDENA MUNECO DE NIEVE 24X17CM,Bazar Importación,Temporada Navidad
@@ -28082,8 +28089,8 @@ id_producto,producto,categoria,subcategoria
 817423,BR OX VAJILLA 20 PIEZAS GRAY 136453,Bazar Importación,Menaje Porcelana/Cerámica
 817426,BR OX SET DE VAJILLA X20 PZAS LLANO MONET 141434,Bazar Importación,Menaje Porcelana/Cerámica
 817438,BR OX VAJILLA 20 PIEZAS TIE DYE 136294,Bazar Importación,Menaje Porcelana/Cerámica
-817448,BR HERMETICO PS SANREMO 500ML,Bazar Importación,Menaje Plástico
-817460,BR HERMETICO RECTANG PLASTICO SANREMO 3 2L,Bazar Importación,Menaje Plástico
+817448,Hermetico Plastico San Remo 500 ml,Bazar Importación,Menaje Plástico
+817460,Hermetico Rectangular De Plastico Sanremo 3.2 L,Bazar Importación,Menaje Plástico
 817463,BR PORTA CEPILLO DIENTES PLASTICO SANREMO,Bazar Importación,Baño General
 817465,Guantes Agarradores de Olla Diseño a Rayas 2 Piezas,Bazar Importación,Cocina General
 817466,Guantes Agarradores de Olla Diseño de Cocina 2 Piezas,Bazar Importación,Cocina General
@@ -28731,6 +28738,7 @@ id_producto,producto,categoria,subcategoria
 838763,CH S 55 AURICULARES INALAMBRICOS,Bazar Importación,Computadoras/Camaras/Filma y  Accesorio
 838767,Alfombra para Exterior 35x58 cm Surtido,Bazar Importación,Living y Dormitorio
 838772,CH 25 10 ALFOMBRA WELCOME DE COLORES 38X58CM,Bazar Importación,Living y Dormitorio
+838776,Kit Decorativo Año Nuevo,Bazar,Cotillón
 838781,JAN FLORES DE NAVIDAD DE BS 12,Bazar,Temporada Navidad
 838785,JAN FLORES DE ARBOL NAVIDAD BS 14,Bazar,Temporada Navidad
 838802,CH 33 91 SET DE BANO X4PZAS BLANCO,Bazar Importación,Baño General
@@ -31596,7 +31604,7 @@ id_producto,producto,categoria,subcategoria
 876174,Mascara Faciales,Bazar,Bioseguridad
 876184,Leche Light Delizia Larga Vida 800 ml,Lácteos y Derivados,Leches
 876234,Lapices de Colores Faber Castell 24 Colores + 2 Lapices,Bazar,Librería
-876236,FRI CANDADO N60.BS 35,Bazar,Ferretería
+876236,Candado N60,Bazar,Ferretería
 876240,FORRRO PRECORTADO A4 VINIFAN,Bazar,Librería
 876243,Folder Vinifan Oficio Doble Tapa Surtido,Bazar,Librería
 876265,Crayones Vinifan 12 Colores,Bazar,Librería
@@ -31641,7 +31649,7 @@ id_producto,producto,categoria,subcategoria
 876919,JAN VINCHAS METALICO 12,Bazar,Bijouteria/Cuidado Personal
 876920,Lentes Para Año Nuevo,Bazar,Temporadas Restantes
 877000,JAN VELAS ARTIFICIAL 12,Bazar,Temporada Navidad
-877300,JARRA SAN REMO 3.8LT,Bazar Importación,Menaje Plástico
+877300,Jarra Sanremo 3.8 L,Bazar Importación,Menaje Plástico
 877316,Espuma Carnavalera Fiesta 1000 ml,Bazar,Temporada Carnaval
 877362,Espuma Carnavalera Fiesta 360 ml,Bazar,Temporada Carnaval
 877402,Antifas Carnavalero,Bazar,Temporada Carnaval
@@ -31708,15 +31716,15 @@ id_producto,producto,categoria,subcategoria
 878591,Fideo Colavita Gemelli 500 gr,Abarrotes,Básicos
 878629,FOCO LUNIMAR LED 8WLUZ CALIDA G45,Bazar,Ferretería
 878630,FOCO LUNIMAR LED 8W LUZ BLANCA G45,Bazar,Ferretería
-878645,"BR 72 10 HERMETICO FIAMBR PLASTICO SANREMO 1,4L",Bazar Importación,Menaje Plástico
-878659,BR 124 10 HERMETICO CUAD PLASTICO SANREMO 530ML,Bazar Importación,Menaje Plástico
-878662,BR BOTELLA TERMICA PLASTICO AMAR 1L,Bazar Importación,Menaje Plástico
+878645,Fiambrera Hermetica De Plastico Sanremo,Bazar Importación,Menaje Plástico
+878659,Hermetico Cuadrado De Plastico Sanremo 530 ml,Bazar Importación,Menaje Plástico
+878662,Botella Termica De Plastico Amarilla 1 L,Bazar Importación,Menaje Plástico
 878668,FOCO LED DEGA LUZ BLANCA 30WATTS,Bazar,Ferretería
 878672,PLESCO JUEGO HERMETICO DECORADO,Bazar,Menaje Plástico
-878674,BR 1018 1 BOTELLA TERMICA PLASTICO AMAR 1L,Bazar Importación,Menaje Plástico
+878674,Botella Termica De Plastico Amarilla 1 L,Bazar Importación,Menaje Plástico
 878693,Juego Didactico Niños Carton,Juguetería,Juguetería Didáctica/Temporada
 878696,Juego Mesa Didactica Niños,Juguetería,Juguetería Didáctica/Temporada
-878732,BR 480 2 HERMETICO PLASTICO  SANREMO 3200ML,Bazar Importación,Menaje Plástico
+878732,Hermetico De Plastico Sanremo 3200 ml,Bazar Importación,Menaje Plástico
 878740,Bolsa de Regalo 2,Bazar,Regalos/Adornos
 878748,Vaporizador,Bazar,Bioseguridad
 878772,SMARTLIFE EXPRIMIDOR INOX 0.8L,Bazar,Electrodoméstico/Línea Blanca-Hogar
@@ -31740,7 +31748,7 @@ id_producto,producto,categoria,subcategoria
 879232,Miel de Abeja Del Bosque Tropical 500 gr,Abarrotes,"Mermel, Mieles"
 879247,Miel de Abeja Del Bosque Tropical 300 gr,Abarrotes,"Mermel, Mieles"
 879250,PORTA PAN MOLDE SAN REMO  338,Bazar Importación,Menaje Plástico
-879253,PORTA TORTA MEDIANO 335/3 SAN REMO,Bazar Importación,Menaje Plástico
+879253,Porta Torta Mediano San Remo,Bazar Importación,Menaje Plástico
 879269,Juguete Arco Y Flecha,Juguetería,Juguetería Niño/Bebé
 879274,CA JUG.SET BIJITERIA DIDACTICA.62,Juguetería,Juguetería Niña/Bebé
 879280,POTE PLASTICO C/TAPA 140ML X25 COPOBRAS,Bazar,Cotillón
@@ -31824,7 +31832,7 @@ id_producto,producto,categoria,subcategoria
 883296,LIMPIADOR DE INYECTORES STP 236ML,Bazar,Automotriz
 883318,Cuaderno Foroni Racing Espiral Carta 200 Hojas,Bazar,Librería
 883327,Adorno Mister Pasto,Bazar,Jardinería General
-883386,JARRA MEDIDORA SAN REMO,Bazar Importación,Menaje Plástico
+883386,Jarra Medidora Sanremo,Bazar Importación,Menaje Plástico
 883415,Tapetes Procao Para Mascotas 30 un,Bazar,Mascotas General
 883416,Tapetaso Mascota Mascotas PrecuentreM,Bazar,Mascotas General
 883455,Boligrafo Monami Rayadito 6 un,Bazar,Librería
@@ -31847,9 +31855,9 @@ id_producto,producto,categoria,subcategoria
 883756,VASOS 4 PIEZAS SAN REMO 0.27L 787/2C,Bazar Importación,Menaje Plástico
 883761,TAPERS SAN REMO 360/2,Bazar Importación,Menaje Plástico
 883776,TAPER MEDIANO SAN REMO 365/2,Bazar Importación,Menaje Plástico
-883796,TAPER PEQUENO SAN REMO 450/2,Bazar Importación,Menaje Plástico
-883805,TAPER MEDIANO SAN REMO 455/2,Bazar Importación,Menaje Plástico
-883865,BR TAPER HERMET CUAD PLASTICO SANREMO 450ML,Bazar Importación,Menaje Plástico
+883796,Taper Pequeño Sanremo,Bazar Importación,Menaje Plástico
+883805,Taper Mediano Sanremo,Bazar Importación,Menaje Plástico
+883865,Taper Hermetico Cuadrado De Plastico San Remo 450 ml,Bazar Importación,Menaje Plástico
 883903,Hervidor Premier de Agua,Bazar,Electrodoméstico/Línea Blanca-Hogar
 883905,Batidora Premier Ed 3307,Bazar,Electrodoméstico/Línea Blanca-Hogar
 883908,Juguete de Mesa Bingo,Juguetería,Juguetería Didáctica/Temporada
@@ -31879,7 +31887,7 @@ id_producto,producto,categoria,subcategoria
 884938,Shampoo 1 Visto Shampoo 1recuentre3,Bazar,Automotriz
 884945,Envase de Salsa Basa 400 ml,Bazar,Menaje Plástico
 884959,Juguete Pista de Auto,Juguetería,Juguetería Niño/Bebé
-884968,PORTA GALLETA SAN REMO 696,Bazar Importación,Menaje Plástico
+884968,Porta Galleta Sanremo,Bazar Importación,Menaje Plástico
 885331,TR 1427 BOTELLA ACEITERA 750 CC,Bazar Importación,Cocina General
 885332,TR 5332 BOTELLA ACEITERA 500 CC,Bazar Importación,Cocina General
 885410,Porta Cubiertos Rey,Bazar,Articulos de Cocina
@@ -32192,7 +32200,7 @@ id_producto,producto,categoria,subcategoria
 903520,Panquequera Tramontina Loreton 22 cm,Bazar,Articulos de Cocina
 903906,Vela Roja,Bazar,Living y Dormitorio
 904083,Pastilla de Baño Arom Lavanda 40 gr,Cuidado del Hogar,Limpieza de Baños
-905021,JARRAS SAN REMO 1.5 LTR 793/2,Bazar Importación,Menaje Plástico
+905021,Jarras Sanremo 1.5 L,Bazar Importación,Menaje Plástico
 905057,JAN BANDANA CARNAVALERA,Bazar,Temporada Carnaval
 905451,Set 6 Vasos Vega Whisky,Bazar,Menaje Vidrio/Cristal
 905453,Set 6 Copas Windsor Vino Tinto,Bazar,Menaje Vidrio/Cristal
@@ -32477,7 +32485,7 @@ id_producto,producto,categoria,subcategoria
 927439,Cuaderno Top Espiral Carta 100 Hojas,Bazar,Librería
 927442,Hoja de Carpeta Lider Color 500 Hojas,Bazar,Librería
 927587,Licuadora Arno Opimix + Vaso,Bazar,Electrodoméstico/Línea Blanca-Hogar
-927609,BR FRASCO HERMETICO RED PLASTICO SANREMO 480ML,Bazar Importación,Menaje Plástico
+927609,Frasco Hermetico Redondo De Plastico San Remo BR 480 ml,Bazar Importación,Menaje Plástico
 928001,Juego de Cubiertos Tramontina New,Bazar,Articulos de Cocina
 928029,JAN MANTELES TELA NAVIDAD  68,Bazar,Temporada Navidad
 928346,FRI ESTUCHES ESCOLAR 39,Bazar,Librería
@@ -32682,7 +32690,7 @@ id_producto,producto,categoria,subcategoria
 954998,Taper Good y Good Cuadrado 3.7 L,Bazar,Menaje Plástico
 956514,Biberon Nuby 7 oz 2M Con Agarrador,Bazar,Articulos de Bebé
 956809,Film Plastico Pvc Alpfilm 28 cm 100 m,Bazar,Articulos de Cocina
-957048,BR SET TAPER 5PCS  PLASTICO SANREMO 580ML,Bazar Importación,Menaje Plástico
+957048,Set De Tapers De Plastico San Remo 5 piezas 580 ml,Bazar Importación,Menaje Plástico
 957049,BR SET TAPER 5PCS PLASTICO SANREMO 530ML,Bazar Importación,Menaje Plástico
 957074,Alcancia Hipermaxi Chanchito,Bazar,Regalos/Adornos
 957284,Agenda 2026,Bazar,Librería
@@ -32751,17 +32759,17 @@ id_producto,producto,categoria,subcategoria
 971492,PLATO P/MASCOTA CHICO DENUCIO,Bazar,Mascotas General
 971495,PIEDRA P/GATO DENUCIO 2KG.,Bazar,Mascotas General
 971501,Vela Catedral Yander Super 4 un,Bazar,Cotillón
-972679,BR SET TAPER PLASTICO SANREMO 2UN 800ML,Bazar Importación,Menaje Plástico
-972680,TAPERS X 3PZS FACIL 130/6CE,Bazar Importación,Menaje Plástico
+972679,Set De Tapers De Plastico Sanremo 800 ml,Bazar Importación,Menaje Plástico
+972680,Tapers Facil Set Por 3 piezas,Bazar Importación,Menaje Plástico
 972689,CONTENEDOR P CAFE FACIL 435 3E,Bazar Importación,Menaje Plástico
 974249,BR TAPPER HERMETICO RED PLASTICO SANREMO 230ML,Bazar Importación,Menaje Plástico
-974250,BR TAPER HERMETICO RED PLASTICO SANREMO 440ML,Bazar Importación,Menaje Plástico
-974251,BR TAPER HERMETICO RED PLASTICO SANREMO 680ML,Bazar Importación,Menaje Plástico
-974253,CONTENEDOR REDONDO 1.3L FACIL,Bazar Importación,Menaje Plástico
-974254,CONTENEDOR CUADRADO 120/6E FACIL,Bazar Importación,Menaje Plástico
+974250,Taper Hermetico Redondo De Plastico San Remo 440 ml,Bazar Importación,Menaje Plástico
+974251,Taper Hermetico Redondo De Plastico Sanremo 680 ml,Bazar Importación,Menaje Plástico
+974253,Contenedor Redondo Facil 1.3 L,Bazar Importación,Menaje Plástico
+974254,Contenedor Cuadrado Facil,Bazar Importación,Menaje Plástico
 974255,BR TAPER HERMETICO CUAD PLASTICO SANREMO 360ML,Bazar Importación,Menaje Plástico
-974256,BR TAPER HERMETICO CUAD PLASTICO SANREMO 530ML,Bazar Importación,Menaje Plástico
-974257,CONTENEDOR CUADRADO 125/6E FACIL,Bazar Importación,Menaje Plástico
+974256,Taper Hermetico Cuadrado De Plastico Sanremo 530 ml,Bazar Importación,Menaje Plástico
+974257,Contenedor Cuadrado Facil,Bazar Importación,Menaje Plástico
 974280,Flotador Aro Fantasia Adulto,Bazar,Temporada Verano
 976413,Lapiz Bic HBN2,Bazar,Librería
 976416,Boligrafo Bic Verde Cristal,Bazar,Librería
@@ -32863,8 +32871,8 @@ id_producto,producto,categoria,subcategoria
 990548,Pyrex Cuadrado con Tapa,Bazar,Menaje Vidrio/Cristal
 990664,Lapices de Colores Faber Castell Acuarelable 12 Colores,Bazar,Librería
 990665,Lapices de Colores Faber Castell Acuarelable 24 Colores,Bazar,Librería
-990682,BOTELLA DEPORTIVA SAN REMO 750ML 757/30,Bazar Importación,Menaje Plástico
-990685,BOTELLA DEPOR/500ML SAN REMO 756/30E,Bazar Importación,Menaje Plástico
+990682,Botella Deportiva San Remo 750 ml,Bazar Importación,Menaje Plástico
+990685,Botella Deportiva San Remo 500 ml,Bazar Importación,Menaje Plástico
 990880,CRAYONES DELGADO ARTESCO X 12UND.,Bazar,Librería
 990881,CRAYONS GRUESOS ARTESCO X 12UND.,Bazar,Librería
 990889,Lapices de Colores Artesco Corto 12 Colores,Bazar,Librería
