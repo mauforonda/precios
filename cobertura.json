@@ -8,8 +8,8 @@
       "ciudad": "la_paz",
       "ciudad_nombre": "La Paz",
       "desde": "2024-07-28",
-      "hasta": "2026-12-21",
-      "dias_con_datos": 867,
+      "hasta": "2026-12-22",
+      "dias_con_datos": 868,
       "dias_sin_datos": 10,
       "rangos_sin_datos": [
         "2025-06-04 a 2025-06-10",
@@ -17,33 +17,33 @@
         "2026-01-11",
         "2026-03-12"
       ],
-      "productos_historicos": 23544,
-      "productos_ultimo_dia": 14093,
+      "productos_historicos": 23553,
+      "productos_ultimo_dia": 14154,
       "productos_por_dia_min": 10714,
       "productos_por_dia_max": 14162,
-      "filas": 10472573,
+      "filas": 10486727,
       "filas_repetidas": 9,
       "filas_precio_cero": 0,
       "categorias_ultimo_dia": [
         {
           "categoria": "Abarrotes",
-          "productos": 5006
+          "productos": 5017
         },
         {
           "categoria": "Cuidado Personal",
-          "productos": 2457
+          "productos": 2458
         },
         {
           "categoria": "Bebidas",
-          "productos": 1528
+          "productos": 1529
         },
         {
           "categoria": "Cuidado del Hogar",
-          "productos": 1287
+          "productos": 1288
         },
         {
           "categoria": "Bazar Importación",
-          "productos": 836
+          "productos": 842
         },
         {
           "categoria": "Bazar",
@@ -51,27 +51,27 @@
         },
         {
           "categoria": "Lácteos y Derivados",
-          "productos": 548
+          "productos": 561
         },
         {
           "categoria": "Congelados",
-          "productos": 474
+          "productos": 495
         },
         {
           "categoria": "Cuidado del Bebé",
-          "productos": 335
+          "productos": 336
         },
         {
           "categoria": "Fiambres",
-          "productos": 212
+          "productos": 214
         },
         {
           "categoria": "Panadería",
-          "productos": 194
+          "productos": 195
         },
         {
           "categoria": "Pastelería y Masas Típicas",
-          "productos": 139
+          "productos": 141
         },
         {
           "categoria": "Frutas y Verduras",
@@ -100,6 +100,10 @@
         {
           "categoria": "IMPORTACIONES TEXTIL",
           "productos": 2
+        },
+        {
+          "categoria": "Farmacia Otc",
+          "productos": 1
         }
       ]
     },
@@ -109,8 +113,8 @@
       "ciudad": "cochabamba",
       "ciudad_nombre": "Cochabamba",
       "desde": "2024-07-28",
-      "hasta": "2026-12-21",
-      "dias_con_datos": 867,
+      "hasta": "2026-12-22",
+      "dias_con_datos": 868,
       "dias_sin_datos": 10,
       "rangos_sin_datos": [
         "2025-06-04 a 2025-06-10",
@@ -118,61 +122,61 @@
         "2026-01-11",
         "2026-03-12"
       ],
-      "productos_historicos": 23283,
-      "productos_ultimo_dia": 13541,
+      "productos_historicos": 23299,
+      "productos_ultimo_dia": 13522,
       "productos_por_dia_min": 10333,
       "productos_por_dia_max": 13712,
-      "filas": 10357439,
+      "filas": 10370961,
       "filas_repetidas": 55,
       "filas_precio_cero": 0,
       "categorias_ultimo_dia": [
         {
           "categoria": "Abarrotes",
-          "productos": 4619
+          "productos": 4626
         },
         {
           "categoria": "Cuidado Personal",
-          "productos": 2455
+          "productos": 2439
         },
         {
           "categoria": "Bebidas",
-          "productos": 1354
+          "productos": 1343
         },
         {
           "categoria": "Cuidado del Hogar",
-          "productos": 1285
+          "productos": 1280
         },
         {
           "categoria": "Bazar Importación",
-          "productos": 873
+          "productos": 874
         },
         {
           "categoria": "Bazar",
-          "productos": 786
+          "productos": 787
         },
         {
           "categoria": "Lácteos y Derivados",
-          "productos": 488
+          "productos": 485
         },
         {
           "categoria": "Congelados",
-          "productos": 458
+          "productos": 454
         },
         {
           "categoria": "Cuidado del Bebé",
-          "productos": 315
+          "productos": 314
         },
         {
           "categoria": "Fiambres",
-          "productos": 220
+          "productos": 218
         },
         {
           "categoria": "Panadería",
-          "productos": 171
+          "productos": 178
         },
         {
           "categoria": "Pastelería y Masas Típicas",
-          "productos": 158
+          "productos": 167
         },
         {
           "categoria": "Juguetería Importación",
@@ -180,11 +184,11 @@
         },
         {
           "categoria": "Carnes",
-          "productos": 89
+          "productos": 88
         },
         {
           "categoria": "Juguetería",
-          "productos": 85
+          "productos": 84
         },
         {
           "categoria": "Frutas y Verduras",
@@ -203,7 +207,7 @@
           "productos": 5
         },
         {
-          "categoria": "Cuidados Otc",
+          "categoria": "Farmacia Otc",
           "productos": 1
         }
       ]
@@ -214,8 +218,8 @@
       "ciudad": "santa_cruz",
       "ciudad_nombre": "Santa Cruz",
       "desde": "2024-07-28",
-      "hasta": "2026-12-21",
-      "dias_con_datos": 867,
+      "hasta": "2026-12-22",
+      "dias_con_datos": 868,
       "dias_sin_datos": 10,
       "rangos_sin_datos": [
         "2025-06-04 a 2025-06-10",
@@ -223,33 +227,33 @@
         "2026-01-11",
         "2026-03-12"
       ],
-      "productos_historicos": 23165,
-      "productos_ultimo_dia": 13682,
+      "productos_historicos": 23171,
+      "productos_ultimo_dia": 13730,
       "productos_por_dia_min": 10362,
       "productos_por_dia_max": 13767,
-      "filas": 10274773,
+      "filas": 10288503,
       "filas_repetidas": 36,
       "filas_precio_cero": 0,
       "categorias_ultimo_dia": [
         {
           "categoria": "Abarrotes",
-          "productos": 4045
+          "productos": 4069
         },
         {
           "categoria": "Cuidado Personal",
-          "productos": 2097
+          "productos": 2095
         },
         {
           "categoria": "Cuidado del Hogar",
-          "productos": 1673
+          "productos": 1671
         },
         {
           "categoria": "Bebidas",
-          "productos": 1473
+          "productos": 1471
         },
         {
           "categoria": "Bazar Importación",
-          "productos": 1083
+          "productos": 1081
         },
         {
           "categoria": "Bazar",
@@ -257,23 +261,23 @@
         },
         {
           "categoria": "Congelados",
-          "productos": 499
+          "productos": 516
         },
         {
           "categoria": "Lácteos y Derivados",
-          "productos": 487
+          "productos": 504
         },
         {
           "categoria": "Cuidado del Bebé",
-          "productos": 351
+          "productos": 353
         },
         {
           "categoria": "Fiambres",
-          "productos": 240
+          "productos": 239
         },
         {
           "categoria": "Panadería",
-          "productos": 213
+          "productos": 210
         },
         {
           "categoria": "Frutas y Verduras",
@@ -285,7 +289,7 @@
         },
         {
           "categoria": "Juguetería",
-          "productos": 96
+          "productos": 95
         },
         {
           "categoria": "Juguetería Importación",
@@ -293,7 +297,7 @@
         },
         {
           "categoria": "Cuidados Otc",
-          "productos": 68
+          "productos": 67
         },
         {
           "categoria": "Carnes",
@@ -301,7 +305,7 @@
         },
         {
           "categoria": "Granos y Hortalizas",
-          "productos": 31
+          "productos": 32
         },
         {
           "categoria": "TEXTILES Y ZAPATOS",
@@ -309,7 +313,7 @@
         },
         {
           "categoria": "Farmacia Otc",
-          "productos": 7
+          "productos": 8
         },
         {
           "categoria": "Farmacia Éticos",
