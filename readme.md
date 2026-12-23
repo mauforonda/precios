@@ -1,5 +1,7 @@
 # Precios de productos en tiendas de Bolivia
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25583114.svg)](https://doi.org/10.5281/zenodo.25583114)
+
 ## Qué es
 
 Precios diarios de productos en tiendas en línea de Bolivia. Cada día, un script consulta el catálogo público de cada tienda y guarda el precio de cada producto. El resultado es una serie de precios a nivel de producto, con frecuencia diaria y sin rezago de publicación. Sirve como insumo para monitorear y hacer nowcasting de inflación.
@@ -181,10 +183,10 @@ Para agregar una tienda:
 - **Datos y documentación**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (véase [`LICENSE`](LICENSE)).
 - **Código**: [MIT](LICENSE).
 
-Al cierre de cada trimestre (`YYYY-Q1` a `YYYY-Q4`) se publica una versión congelada empaquetada en formato Parquet (un archivo por tienda, junto a sus catálogos y `datapackage.json`) en [GitHub Releases](https://github.com/mauforonda/precios/releases) y en Zenodo con un DOI permanente. Cada versión contiene la serie histórica completa acumulada hasta el cierre de ese trimestre.
+Al cierre de cada trimestre (`YYYY-Q1` a `YYYY-Q4`) se publica una versión congelada empaquetada en formato Parquet (un archivo por tienda, junto a sus catálogos y `datapackage.json`) en [GitHub Releases](https://github.com/mauforonda/precios/releases) y en [Zenodo](https://doi.org/10.5281/zenodo.25583114) con un DOI permanente. Cada versión contiene la serie histórica completa acumulada hasta el cierre de ese trimestre.
 
-Para citar esta base de datos en un estudio académico, utilice el **DOI de la versión específica** empleada (disponible en Zenodo) en lugar de un commit suelto. Los metadatos de citación también están en [`CITATION.cff`](CITATION.cff).
+El DOI general del proyecto (que siempre apunta a la última versión) es [`10.5281/zenodo.25583114`](https://doi.org/10.5281/zenodo.25583114). Para citar esta base de datos en un estudio académico, utilice el **DOI de la versión específica** empleada (disponible en la ficha de Zenodo) en lugar de un commit suelto. Los metadatos de citación también están en [`CITATION.cff`](CITATION.cff).
 
 Ejemplo (APA):
 
-> Foronda, M. (2026). *Precios de productos en tiendas de Bolivia* (Versión 2026-Q3) [Base de datos]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Foronda, M. (2026). *Precios de productos en tiendas de Bolivia* [Base de datos]. Zenodo. https://doi.org/10.5281/zenodo.25583114
