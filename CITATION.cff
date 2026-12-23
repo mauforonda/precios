@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: dataset
+title: "Precios de productos en tiendas de Bolivia"
+message: "Si utiliza esta base de datos, cite la versión congelada publicada en Zenodo."
+authors:
+  - family-names: Foronda
+    given-names: Mauricio
+repository-code: "https://github.com/mauforonda/precios"
+url: "https://mauforonda.github.io/precios/"
+license: CC-BY-4.0
+keywords:
+  - Bolivia
+  - precios
+  - inflación
+  - supermercados
+  - nowcasting
+  - IPC
+  - prices
+  - inflation

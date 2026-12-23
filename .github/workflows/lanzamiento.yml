@@ -1,0 +1,130 @@
+name: Lanzamiento trimestral
+
+on:
+  schedule:
+    # Día 1 de enero, abril, julio y octubre a las 08:00 UTC (04:00 hora de La Paz),
+    # después de que terminen las actualizaciones diarias de madrugada (00:00-02:00 La Paz).
+    - cron: '0 8 1 1,4,7,10 *'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Versión a publicar (ej. 2026-Q3 o 2026-Q4). Vacío = trimestre recién cerrado.'
+        required: false
+        type: string
+      publicar_zenodo:
+        description: 'Publicar en Zenodo (requiere secret ZENODO_TOKEN)'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lanzamiento
+  cancel-in-progress: false
+
+jobs:
+  lanzar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias de lanzamiento
+        run: pip install duckdb requests
+
+      - name: Determinar versión y fecha de corte
+        id: meta
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import os
+          import re
+
+          CIERRE_TRIMESTRE = {
+              1: "03-31",
+              2: "06-30",
+              3: "09-30",
+              4: "12-31",
+          }
+
+          version = (os.environ.get("INPUT_VERSION") or "").strip()
+          if not version:
+              hoy = datetime.datetime.now(datetime.timezone.utc)
+              q = (hoy.month - 1) // 3
+              if q == 0:
+                  anio, q = hoy.year - 1, 4
+              else:
+                  anio = hoy.year
+              version = f"{anio}-Q{q}"
+
+          m = re.fullmatch(r"(\d{4})-Q([1-4])", version)
+          if not m:
+              raise SystemExit(f"Formato de versión inválido (esperado YYYY-Q[1-4]): {version!r}")
+
+          anio, q = int(m.group(1)), int(m.group(2))
+          fecha_corte = f"{anio}-{CIERRE_TRIMESTRE[q]}"
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"version={version}\n")
+              f.write(f"fecha_corte={fecha_corte}\n")
+          print(f"Versión: {version} (corte al {fecha_corte})")
+          PY
+
+      - name: Verificar si el release ya existe
+        id: existe
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          if gh release view "$VERSION" >/dev/null 2>&1; then
+            echo "El release $VERSION ya existe; se omite."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Empaquetar datos en Parquet
+        if: steps.existe.outputs.skip != 'true'
+        run: |
+          python update/lanzamiento.py empaquetar \
+            --version "${{ steps.meta.outputs.version }}" \
+            --hasta "${{ steps.meta.outputs.fecha_corte }}" \
+            --salida dist
+
+      - name: Publicar en Zenodo
+        if: steps.existe.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.publicar_zenodo == true)
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_CONCEPT_ID: ${{ vars.ZENODO_CONCEPT_ID }}
+        run: |
+          python update/lanzamiento.py publicar-zenodo \
+            --version "${{ steps.meta.outputs.version }}" \
+            --fecha "${{ steps.meta.outputs.fecha_corte }}" \
+            --entrada dist
+
+      - name: Crear GitHub Release con archivos Parquet
+        if: steps.existe.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          gh release create "$VERSION" \
+            --title "Precios de productos en tiendas de Bolivia ($VERSION)" \
+            --notes-file dist/release_notes.md \
+            --target "$GITHUB_SHA" \
+            dist/*.parquet \
+            dist/*_productos.csv \
+            dist/*_sucursales.csv \
+            dist/*_datapackage.json \
+            dist/cobertura.json \
+            dist/SHA256SUMS.txt

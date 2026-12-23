@@ -175,3 +175,16 @@ Para agregar una tienda:
 ### Visor
 
 [Explora](https://mauforonda.github.io/precios/) variaciones de precios en las tiendas activas. El código está en [view/](view/readme.md).
+
+## Licencia y cómo citar
+
+- **Datos y documentación**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (véase [`LICENSE`](LICENSE)).
+- **Código**: [MIT](LICENSE).
+
+Al cierre de cada trimestre (`YYYY-Q1` a `YYYY-Q4`) se publica una versión congelada empaquetada en formato Parquet (un archivo por tienda, junto a sus catálogos y `datapackage.json`) en [GitHub Releases](https://github.com/mauforonda/precios/releases) y en Zenodo con un DOI permanente. Cada versión contiene la serie histórica completa acumulada hasta el cierre de ese trimestre.
+
+Para citar esta base de datos en un estudio académico, utilice el **DOI de la versión específica** empleada (disponible en Zenodo) en lugar de un commit suelto. Los metadatos de citación también están en [`CITATION.cff`](CITATION.cff).
+
+Ejemplo (APA):
+
+> Foronda, M. (2026). *Precios de productos en tiendas de Bolivia* (Versión 2026-Q3) [Base de datos]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
