@@ -365,45 +365,45 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-15",
-      "hasta": "2026-12-22",
-      "dias_con_datos": 556,
+      "hasta": "2026-12-23",
+      "dias_con_datos": 557,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
-      "productos_historicos": 23929,
-      "productos_ultimo_dia": 10257,
+      "productos_historicos": 23954,
+      "productos_ultimo_dia": 10242,
       "productos_por_dia_min": 9625,
       "productos_por_dia_max": 12689,
-      "filas": 6213373,
+      "filas": 6223615,
       "filas_repetidas": 245,
-      "filas_precio_cero": 4366,
+      "filas_precio_cero": 4373,
       "categorias_ultimo_dia": [
         {
           "categoria": "Herramientas",
-          "productos": 2222
+          "productos": 2230
         },
         {
           "categoria": "Hogar",
-          "productos": 1572
+          "productos": 1569
         },
         {
           "categoria": "Juguetería",
-          "productos": 1132
+          "productos": 1107
         },
         {
           "categoria": "Dormitorio y Baño",
-          "productos": 542
+          "productos": 538
         },
         {
           "categoria": "Oficina",
-          "productos": 509
-        },
-        {
-          "categoria": "Electrohogar",
-          "productos": 491
+          "productos": 508
         },
         {
           "categoria": "tecnología",
-          "productos": 490
+          "productos": 498
+        },
+        {
+          "categoria": "Electrohogar",
+          "productos": 481
         },
         {
           "categoria": "Jardineria",
@@ -411,43 +411,43 @@
         },
         {
           "categoria": "navidad",
-          "productos": 419
+          "productos": 410
         },
         {
           "categoria": "Muebles",
-          "productos": 375
+          "productos": 374
         },
         {
           "categoria": "Decoración",
-          "productos": 359
+          "productos": 357
         },
         {
           "categoria": "Alimentos y Bebidas",
-          "productos": 284
+          "productos": 310
         },
         {
           "categoria": "Viaje y regalos",
-          "productos": 269
+          "productos": 268
         },
         {
           "categoria": "Iluminación",
-          "productos": 239
+          "productos": 240
         },
         {
           "categoria": "Camping",
-          "productos": 232
+          "productos": 229
         },
         {
           "categoria": "Limpieza & Bioseguridad",
-          "productos": 216
+          "productos": 217
         },
         {
           "categoria": "Mascotas",
-          "productos": 173
+          "productos": 172
         },
         {
           "categoria": "Deportes y Ocio",
-          "productos": 130
+          "productos": 129
         },
         {
           "categoria": "Exteriores",
@@ -455,7 +455,7 @@
         },
         {
           "categoria": "Bebés",
-          "productos": 51
+          "productos": 53
         },
         {
           "categoria": "Pinturas",
