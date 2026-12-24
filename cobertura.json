@@ -94,11 +94,11 @@
           "productos": 22
         },
         {
-          "categoria": "Farmacia Otc",
+          "categoria": "TEXTILES Y ZAPATOS",
           "productos": 3
         },
         {
-          "categoria": "TEXTILES Y ZAPATOS",
+          "categoria": "Farmacia Otc",
           "productos": 3
         },
         {
@@ -179,11 +179,11 @@
           "productos": 173
         },
         {
-          "categoria": "Juguetería Importación",
+          "categoria": "Carnes",
           "productos": 89
         },
         {
-          "categoria": "Carnes",
+          "categoria": "Juguetería Importación",
           "productos": 89
         },
         {
@@ -365,45 +365,45 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-15",
-      "hasta": "2026-12-23",
-      "dias_con_datos": 557,
+      "hasta": "2026-12-24",
+      "dias_con_datos": 558,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
-      "productos_historicos": 23954,
-      "productos_ultimo_dia": 10242,
+      "productos_historicos": 23956,
+      "productos_ultimo_dia": 10198,
       "productos_por_dia_min": 9625,
       "productos_por_dia_max": 12689,
-      "filas": 6223615,
+      "filas": 6233813,
       "filas_repetidas": 245,
-      "filas_precio_cero": 4373,
+      "filas_precio_cero": 4380,
       "categorias_ultimo_dia": [
         {
           "categoria": "Herramientas",
-          "productos": 2230
+          "productos": 2233
         },
         {
           "categoria": "Hogar",
-          "productos": 1569
+          "productos": 1570
         },
         {
           "categoria": "Juguetería",
-          "productos": 1107
+          "productos": 1079
         },
         {
           "categoria": "Dormitorio y Baño",
-          "productos": 538
+          "productos": 534
         },
         {
           "categoria": "Oficina",
-          "productos": 508
-        },
-        {
-          "categoria": "tecnología",
-          "productos": 498
+          "productos": 504
         },
         {
           "categoria": "Electrohogar",
-          "productos": 481
+          "productos": 497
+        },
+        {
+          "categoria": "tecnología",
+          "productos": 496
         },
         {
           "categoria": "Jardineria",
@@ -411,11 +411,11 @@
         },
         {
           "categoria": "navidad",
-          "productos": 410
+          "productos": 399
         },
         {
           "categoria": "Muebles",
-          "productos": 374
+          "productos": 371
         },
         {
           "categoria": "Decoración",
@@ -427,15 +427,15 @@
         },
         {
           "categoria": "Viaje y regalos",
-          "productos": 268
+          "productos": 261
         },
         {
           "categoria": "Iluminación",
-          "productos": 240
+          "productos": 241
         },
         {
           "categoria": "Camping",
-          "productos": 229
+          "productos": 227
         },
         {
           "categoria": "Limpieza & Bioseguridad",
@@ -447,11 +447,11 @@
         },
         {
           "categoria": "Deportes y Ocio",
-          "productos": 129
+          "productos": 127
         },
         {
           "categoria": "Exteriores",
-          "productos": 88
+          "productos": 87
         },
         {
           "categoria": "Bebés",
@@ -459,7 +459,7 @@
         },
         {
           "categoria": "Pinturas",
-          "productos": 38
+          "productos": 37
         }
       ]
     },
