@@ -62,7 +62,7 @@ def getPagina(sesion, hash, categoryId, offset, pageSize):
         "workspace": "master",
         "maxAge": "short",
         "appsEtag": "remove",
-        "domain": "store","c351315ecde7f473587b710ac8b97f147ac0ac0cd3060c27c695843a72fd3903"
+        "domain": "store",
         "locale": "es-BO",
         "operationName": "productSearchV3",
         "variables": "{}",
@@ -70,8 +70,6 @@ def getPagina(sesion, hash, categoryId, offset, pageSize):
     }
 
     RETRIES = 5
-
-    response = requests.get(url, params=params)
 
     for attempt in range(RETRIES):
         response = sesion.get(url, params=params, timeout=TIMEOUT)
@@ -108,10 +106,24 @@ def getCategoria(sesion, hash, categoryId, pageSize=50):
 def getProductos():
     def getHash(sesion):
         url = "https://www.multicenter.com/0/?order=OrderByNameASC&page=1"
-        regex = r'@runtimeMeta\(\{\\"hash\\":\\"([a-f0-9]{64})\\"\}\)\",\"typename\":\"ProductSearch\"'
-        response = sesion.get(url)
-        hash = re.search(regex, response.text).group(1)
-        return hash
+        response = sesion.get(url, timeout=TIMEOUT)
+        response.raise_for_status()
+
+        version = re.search(r"vtex\.store-resources@(\d+\.\d+\.\d+)", response.text)
+        if not version:
+            raise ValueError("No se encontró la versión de vtex.store-resources")
+
+        js_url = (
+            "https://www.multicenter.com/_v/public/assets/v1/published/"
+            f"vtex.store-resources@{version.group(1)}/public/react/QueryProductSearchV3.min.js"
+        )
+        js_response = sesion.get(js_url, timeout=TIMEOUT)
+        js_response.raise_for_status()
+
+        match = re.search(r'value:"([a-f0-9]{64})"', js_response.text)
+        if not match:
+            raise ValueError("No se encontró el hash en QueryProductSearchV3.min.js")
+        return match.group(1)
 
     def getCategorias(sesion):
         url = "https://www.multicenter.com/api/catalog_system/pub/category/tree/1"
