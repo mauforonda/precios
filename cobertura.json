@@ -1,5 +1,5 @@
 {
-  "datos_al": "2026-12-24",
+  "datos_al": "2026-12-25",
   "moneda": "BOB",
   "series": [
     {
@@ -179,11 +179,11 @@
           "productos": 173
         },
         {
-          "categoria": "Carnes",
+          "categoria": "Juguetería Importación",
           "productos": 89
         },
         {
-          "categoria": "Juguetería Importación",
+          "categoria": "Carnes",
           "productos": 89
         },
         {
@@ -327,15 +327,15 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2026-12-24",
-      "dias_con_datos": 560,
+      "hasta": "2026-12-25",
+      "dias_con_datos": 561,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 1128,
       "productos_ultimo_dia": 879,
       "productos_por_dia_min": 493,
       "productos_por_dia_max": 879,
-      "filas": 415472,
+      "filas": 416351,
       "filas_repetidas": 0,
       "filas_precio_cero": 169,
       "categorias_ultimo_dia": []
@@ -346,17 +346,17 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2026-12-24",
-      "dias_con_datos": 560,
+      "hasta": "2026-12-25",
+      "dias_con_datos": 561,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
-      "productos_historicos": 24402,
-      "productos_ultimo_dia": 16754,
+      "productos_historicos": 24405,
+      "productos_ultimo_dia": 16752,
       "productos_por_dia_min": 12459,
       "productos_por_dia_max": 16972,
-      "filas": 8728819,
+      "filas": 8745571,
       "filas_repetidas": 1638,
-      "filas_precio_cero": 1057,
+      "filas_precio_cero": 1060,
       "categorias_ultimo_dia": []
     },
     {
