@@ -7580,6 +7580,7 @@ id_producto,producto,categoria,subcategoria
 204266,LIMPIADOR MULTIUSO TUFF STUFF ESPUMA 623,Cuidado del Hogar,Limpieza de Living y Ropero
 204268,PACK LADYSOFT 2 DELG + 1 NORMAL,Cuidado Personal,Cuidado Familiar
 204270,PACK NOVA PRACTICA  X2,Cuidado del Hogar,Limpieza de Cocina
+204278,PACK EXCELLENCE 8.11+ GLYCO 200 ML.,Cuidado Personal,Cuidado del Cabello
 204279,Chocolate Para Ti Naranja 140 gr,Abarrotes,Chocolates y Caramelos
 204282,PACK COLOR INT + GORRO 50 CASTANO CLARO,Cuidado Personal,Cuidado del Cabello
 204283,PACK COLOR INT + GORRO 60 RUBIO OSCURO,Cuidado Personal,Cuidado del Cabello
@@ -18685,9 +18686,9 @@ id_producto,producto,categoria,subcategoria
 609242,Pimienta Negra Savoryn Molida 45 gr,Abarrotes,Condimentos y Legumbres
 609277,Elfo Navideño Piernas Roja y Blanca,Bazar Importación,Temporada Navidad
 609278,Vincha de Elfo Navideño,Bazar Importación,Temporada Navidad
-609279,Vestido de Elfo Navideño,Bazar Importación,Temporada Navidad
-609280,Campera de Elfo Navideño Grinch,Bazar Importación,Temporada Navidad
-609281,Chompa de Elfo Navideño,Bazar Importación,Temporada Navidad
+609279,Vestido de Elfo Navideño,Bazar Importación,OTROS
+609280,Campera de Elfo Navideño Grinch,Bazar Importación,OTROS
+609281,Chompa de Elfo Navideño,Bazar Importación,OTROS
 609317,Elfo Navideño,Bazar Importación,Temporada Navidad
 609318,Elfo Navideño Rojo,Bazar Importación,Temporada Navidad
 609319,Elfo Navideño Grinch,Bazar Importación,Temporada Navidad
@@ -18737,12 +18738,12 @@ id_producto,producto,categoria,subcategoria
 611751,Pan Molde Leo Nothmann Molde,Panadería,Panadería Externa
 611794,Pan Vollkornbrot Leono Thmann,Panadería,Panadería Externa
 611808,Pan Doble Fibra Leo Nothmann,Panadería,Panadería Externa
-612118,Elfo Navideño con Gorro,Bazar Importación,Temporada Navidad
-612120,Elfo Navideño Medias a Cuadro 40 cm,Bazar Importación,Temporada Navidad
-612121,HK MU¤ECO ELFO DE 40 CM,Bazar Importación,Temporada Navidad
-612122,Elfo Navideño Medias a Rayas,Bazar Importación,Temporada Navidad
-612123,HK MU¤ECO ELFA DE H40 CM CON HOJAS DE TR‚BOL,Bazar Importación,Temporada Navidad
-612425,Vincha Navideña Elfo Verde,Bazar Importación,Temporada Navidad
+612118,Elfo Navideño con Gorro,Bazar Importación,OTROS
+612120,Elfo Navideño Medias a Cuadro 40 cm,Bazar Importación,OTROS
+612121,HK MU¤ECO ELFO DE 40 CM,Bazar Importación,OTROS
+612122,Elfo Navideño Medias a Rayas,Bazar Importación,OTROS
+612123,HK MU¤ECO ELFA DE H40 CM CON HOJAS DE TR‚BOL,Bazar Importación,OTROS
+612425,Vincha Navideña Elfo Verde,Bazar Importación,OTROS
 613320,Crema Nivea Visage Dia Intensa 50 ml,Cuidado Personal,Cuidado de la Piel
 613410,Gel Nivea Suave al Agua 150 ml,Cuidado Personal,Cuidado de la Piel
 613436,Leche Nivea Visage Normal 200 ml,Cuidado Personal,Cuidado de la Piel
@@ -19163,8 +19164,8 @@ id_producto,producto,categoria,subcategoria
 620156,CH TAZA CERAMICA,Bazar Importación,Menaje Porcelana/Cerámica
 620163,CH TAZA CERAMICA,Bazar Importación,Menaje Porcelana/Cerámica
 620225,CH TAZA CERAMICA,Bazar Importación,Menaje Porcelana/Cerámica
-620344,Cinta Navideña Verde 52x9 m,Bazar Importación,Temporada Navidad
-620345,Cinta Navideña Azul 52x9 m,Bazar Importación,Temporada Navidad
+620344,Cinta Navideña Verde 52x9 m,Bazar Importación,OTROS
+620345,Cinta Navideña Azul 52x9 m,Bazar Importación,OTROS
 620610,Refresco Sprim Melon 25 gr,Bebidas,Refrescos en Polvo
 621425,Cereal Oreo 311 gr,Abarrotes,Productos Americanos
 621761,Brocoli kg,Frutas y Verduras,Verduras
@@ -21386,6 +21387,7 @@ id_producto,producto,categoria,subcategoria
 660540,JABON ARTHE COCO ARGAN 85 GR,Cuidado Personal,Cuidado de la Piel
 660541,TEATRICAL COREANO 100 GR.,Cuidado Personal,Cuidado de la Piel
 660546,VASELINA + VITAMINA E - COCOA 185 G,Cuidado del Bebé,Cuidado del Bebé
+660547,SHAVING FOAM - SENSITIVE 200 ML,Cuidado Personal,Cuidado de la Piel
 660548,Cafe Copacabana Exportado Tostado 250 gr,Abarrotes,Café y Sucedáneos
 660549,SHAVING FOAM - COOL 200 ML,Cuidado Personal,Cuidado de la Piel
 660550,SHAVING FOAM - OLIVE OIL 200 ML,Cuidado Personal,Cuidado de la Piel
@@ -27704,27 +27706,27 @@ id_producto,producto,categoria,subcategoria
 809729,TR SALERO SET X2 RITA 67CC,Bazar Importación,Cocina General
 809730,TR ACEITERO TAPA VERDE NATURAL 750CC,Bazar Importación,Cocina General
 809732,Tomatodo Renga de Vidrio 500 cc,Bazar Importación,Menaje Vidrio/Cristal
-809748,Adorno Navideño Papá Noel Y Muñeco De Nieve 13x22 cm,Bazar Importación,Temporada Navidad
-809750,"Adorno Navideño Papá Noel, Reno Y Muñeco De Nieve",Bazar Importación,Temporada Navidad
-809751,Muñeco Navideño Elfo Piernas Largas 60 cm,Bazar Importación,Temporada Navidad
-809752,Muñeco Elfo 23 cm,Bazar Importación,Temporada Navidad
-809756,Muñeco Navideño Sin Piernas Papá Noel Y Muñeco De Nieve 30 cm,Bazar Importación,Temporada Navidad
+809748,Adorno Navideño Papá Noel Y Muñeco De Nieve 13x22 cm,Bazar Importación,OTROS
+809750,"Adorno Navideño Papá Noel, Reno Y Muñeco De Nieve",Bazar Importación,OTROS
+809751,Muñeco Navideño Elfo Piernas Largas 60 cm,Bazar Importación,OTROS
+809752,Muñeco Elfo 23 cm,Bazar Importación,OTROS
+809756,Muñeco Navideño Sin Piernas Papá Noel Y Muñeco De Nieve 30 cm,Bazar Importación,OTROS
 809759,Muñeco Navideño Jengibre Sentado 28x35 cm,Bazar Importación,Temporada Navidad
-809760,Adorno Navideño Muñeco Jengibre Para Puerta 14x27 cm,Bazar Importación,Temporada Navidad
-809767,Muñeco Navideño Retractil Reno 45x75 cm,Bazar Importación,Temporada Navidad
-809786,Adorno Navideño Papá Noel Y Muñeco De Nieve 9x2.6x2x15 cm,Bazar Importación,Temporada Navidad
+809760,Adorno Navideño Muñeco Jengibre Para Puerta 14x27 cm,Bazar Importación,OTROS
+809767,Muñeco Navideño Retractil Reno 45x75 cm,Bazar Importación,OTROS
+809786,Adorno Navideño Papá Noel Y Muñeco De Nieve 9x2.6x2x15 cm,Bazar Importación,OTROS
 809787,Adorno Navideño Papá Noel Y Muñeco De Nieve 16x7x12 cm,Bazar Importación,Temporada Navidad
-809788,"Adorno Navideño Arbol Con Casa, Papá Noel Y Muñeco De Nieve",Bazar Importación,Temporada Navidad
-809790,Adorno Vela Navideña Con Papá Noel Y Muñeco De Nieve,Bazar Importación,Temporada Navidad
-809791,Adorno Chimenea Navideña Con Papá Noel Y Muñeco De Nieve,Bazar Importación,Temporada Navidad
-809794,Adorno Bota Navideña Con Papá Noel Y Muñeco De Nieve 9 cm,Bazar Importación,Temporada Navidad
+809788,"Adorno Navideño Arbol Con Casa, Papá Noel Y Muñeco De Nieve",Bazar Importación,OTROS
+809790,Adorno Vela Navideña Con Papá Noel Y Muñeco De Nieve,Bazar Importación,OTROS
+809791,Adorno Chimenea Navideña Con Papá Noel Y Muñeco De Nieve,Bazar Importación,OTROS
+809794,Adorno Bota Navideña Con Papá Noel Y Muñeco De Nieve 9 cm,Bazar Importación,OTROS
 809796,Adorno Arbolito Navideño Con Papá Noel Y Muñeco De Nieve,Bazar Importación,Temporada Navidad
-809797,CH 5028 ADORNO CASA NAVIDENA ROJA CON PAPA NOEL 6X5X9CM,Bazar Importación,Temporada Navidad
-809799,Adorno Navideño Papá Noel Y Muñeco De Nieve,Bazar Importación,Temporada Navidad
+809797,CH 5028 ADORNO CASA NAVIDENA ROJA CON PAPA NOEL 6X5X9CM,Bazar Importación,OTROS
+809799,Adorno Navideño Papá Noel Y Muñeco De Nieve,Bazar Importación,OTROS
 809800,Adorno Navideño Papá Noel Y Muñeco De Nieve En Moto,Bazar Importación,Temporada Navidad
-809801,Adorno Navideño Muñeco De Nieve Y Papá Noel Con Sombrero,Bazar Importación,Temporada Navidad
-809803,Adorno Navideño 18x6x17 cm,Bazar Importación,Temporada Navidad
-809804,Adorno Navideño Muñeco De Nieve Y Papá Noel 11x11x16 cm,Bazar Importación,Temporada Navidad
+809801,Adorno Navideño Muñeco De Nieve Y Papá Noel Con Sombrero,Bazar Importación,OTROS
+809803,Adorno Navideño 18x6x17 cm,Bazar Importación,OTROS
+809804,Adorno Navideño Muñeco De Nieve Y Papá Noel 11x11x16 cm,Bazar Importación,OTROS
 809808,CH 22 39 PELUCHE LEON 25CM,Juguetería Importación,Juguetería Didáctica/Temporada
 809814,Sarten Antiadherente Azul 28 cm,Bazar Importación,Cocina General
 809815,Sarten Antiadherente Gris 28 cm,Bazar Importación,Cocina General
@@ -27822,27 +27824,27 @@ id_producto,producto,categoria,subcategoria
 810255,Hermetico Plastico Sanremo 1.5 L,Bazar Importación,Menaje Plástico
 810258,Botella Gole Gut De Plastico Sanremo 500 ml,Bazar Importación,Menaje Plástico
 810262,CH 219 8 SALERO Y PIMENTERO MUNECO DE NIEVE,Bazar Importación,Temporada Navidad
-810265,Lechera Papá Noel 450 ml,Bazar Importación,Temporada Navidad
+810265,Lechera Papá Noel 450 ml,Bazar Importación,OTROS
 810266,CH 216 1 BANDEJA NAVIDENA MUNECO DE NIEVE 24X17CM,Bazar Importación,Temporada Navidad
-810270,CH J4 9 LUCES NAVIDENAS PARA EXTERIOR BLNCO ROSADO CALIDO 5M,Bazar Importación,Temporada Navidad
-810271,CH J4 20 LUCES NAVIDENAS X 240 FOCOS BLANCO ROSADO CON PANEL,Bazar Importación,Temporada Navidad
-810272,CH J4 24 LUCES NAVIDENAS X100 FOCOS BLANCO ROSADO 12M,Bazar Importación,Temporada Navidad
-810284,Muñeco De Nieve 48 cm,Bazar Importación,Temporada Navidad
-810285,Muñeco Navideño Papá Noel 48 cm,Bazar Importación,Temporada Navidad
+810270,CH J4 9 LUCES NAVIDENAS PARA EXTERIOR BLNCO ROSADO CALIDO 5M,Bazar Importación,OTROS
+810271,CH J4 20 LUCES NAVIDENAS X 240 FOCOS BLANCO ROSADO CON PANEL,Bazar Importación,OTROS
+810272,CH J4 24 LUCES NAVIDENAS X100 FOCOS BLANCO ROSADO 12M,Bazar Importación,OTROS
+810284,Muñeco De Nieve 48 cm,Bazar Importación,OTROS
+810285,Muñeco Navideño Papá Noel 48 cm,Bazar Importación,OTROS
 810289,CH 209A MUNECO NAVIDENO PAPA NOEL RETRACTIL 100CM,Bazar Importación,Temporada Navidad
 810290,Muñeco Navideño Reno Sentado 45 cm,Bazar Importación,Temporada Navidad
 810291,Muñeco Navideño Reno Retractil 70 cm,Bazar Importación,Temporada Navidad
-810292,Muñeco Navideño Reno 70 cm,Bazar Importación,Temporada Navidad
-810294,Muñeco Navideño Reno En Cuatro Patas 60 cm,Bazar Importación,Temporada Navidad
-810296,Muñeco Navideño Duende Piernas Largas 70 cm,Bazar Importación,Temporada Navidad
-810297,Muñeco Navideño Duende Sentado 48 cm,Bazar Importación,Temporada Navidad
-810299,Bota Navideña Reno Papá Noel Y Muñeco De Nieve 65 cm,Bazar Importación,Temporada Navidad
-810307,CH S2 24 BOLAS NAVIDENAS ROJO Y BLANCO SET X20PZAS,Bazar Importación,Temporada Navidad
-810311,CH S2 29 BOLAS NAVIDE¥AS Y PI¥AS PLATEADAS SET X12PZAS 6CM,Bazar Importación,Temporada Navidad
-810312,CH S2 32 CINTA NAVIDENA CON BORDE DORADO DISENO SURTIDO 2 7M,Bazar Importación,Temporada Navidad
-810313,Bolas Navideñas Y Piñas Color Rojo Rosado Set Por 15 un,Bazar Importación,Temporada Navidad
-810319,Bolas Navideñas Transparentes Con Muñeco De Nieve Set Por 6 un,Bazar Importación,Temporada Navidad
-810335,Adorno Navideño Reno 18 cm,Bazar Importación,Temporada Navidad
+810292,Muñeco Navideño Reno 70 cm,Bazar Importación,OTROS
+810294,Muñeco Navideño Reno En Cuatro Patas 60 cm,Bazar Importación,OTROS
+810296,Muñeco Navideño Duende Piernas Largas 70 cm,Bazar Importación,OTROS
+810297,Muñeco Navideño Duende Sentado 48 cm,Bazar Importación,OTROS
+810299,Bota Navideña Reno Papá Noel Y Muñeco De Nieve 65 cm,Bazar Importación,OTROS
+810307,CH S2 24 BOLAS NAVIDENAS ROJO Y BLANCO SET X20PZAS,Bazar Importación,OTROS
+810311,CH S2 29 BOLAS NAVIDE¥AS Y PI¥AS PLATEADAS SET X12PZAS 6CM,Bazar Importación,OTROS
+810312,CH S2 32 CINTA NAVIDENA CON BORDE DORADO DISENO SURTIDO 2 7M,Bazar Importación,OTROS
+810313,Bolas Navideñas Y Piñas Color Rojo Rosado Set Por 15 un,Bazar Importación,OTROS
+810319,Bolas Navideñas Transparentes Con Muñeco De Nieve Set Por 6 un,Bazar Importación,OTROS
+810335,Adorno Navideño Reno 18 cm,Bazar Importación,OTROS
 810336,CH 29 2 TABLA DE CORTAR SET X4 PZAS 23X34X0 7CM,Bazar Importación,Churrasquería
 810338,CH 29 4 TABLA DE CORTAR SET X4 PZAS 38X30CM,Bazar Importación,Churrasquería
 810339,CH 29 5 TABLA DE CORTAR SET X6 PZAS 28X19CM,Bazar Importación,Churrasquería
@@ -28401,7 +28403,7 @@ id_producto,producto,categoria,subcategoria
 821472,Copa de Champagne Aragon Liso,Bazar,Menaje Vidrio/Cristal
 821474,Vasoo Liso Po Popular 6recuentre 2860 P,Bazar,Menaje Vidrio/Cristal
 821504,CH T050 JUEGO DE TAZA Y TAZON CON DISENO DE ANIMALES NAVIDEN,Bazar Importación,Menaje Porcelana/Cerámica
-821515,CH S65 TAZA CON DISENO NAVIDENO DE PUNTOS Y RAYAS 650ML,Bazar Importación,Temporada Navidad
+821515,CH S65 TAZA CON DISENO NAVIDENO DE PUNTOS Y RAYAS 650ML,Bazar Importación,OTROS
 821530,Quitamanchas Vanish Poder Oxi Action 450 gr,Cuidado del Hogar,Limpieza de la Ropa
 821536,CH S01 TAZA CON DISENO DE RAYAS EN TONOS PASTEL 350ML,Bazar Importación,Menaje Porcelana/Cerámica
 821565,Jabon Barra Cavallaro Coco 500 gr,Cuidado del Hogar,Limpieza de la Ropa
@@ -28541,7 +28543,7 @@ id_producto,producto,categoria,subcategoria
 831255,ARCHER LIMPIA PARABRISAS 1LT,Bazar,Automotriz
 831256,ARCHER ABRILLANTADOR DE LLANTAS 550ML,Bazar,Automotriz
 831285,Refresco Nectar Kris Damasco 120 gr,Bebidas,Refrescos en Polvo
-831345,Adorno Para AArbol Estrella Navideña 11 cm,Bazar Importación,Temporada Navidad
+831345,Adorno Para AArbol Estrella Navideña 11 cm,Bazar Importación,OTROS
 831346,Adorno Para AArbol Estrella Navideña 17 cm,Bazar Importación,Temporada Navidad
 831347,Bolas Navideñas Set de 6 Piezas 4 cm,Bazar Importación,Temporada Navidad
 831480,Shampoo Central Sur 500 ml,Bazar,Automotriz
@@ -28680,7 +28682,7 @@ id_producto,producto,categoria,subcategoria
 835758,TOMAHAWK STEAK 1KG A V,Carnes,Carne de Res
 835759,Picaña al Vacio kg,Carnes,Carne de Res
 835763,Bolas Navideñas Set 6 un 6 cm,Bazar Importación,Temporada Navidad
-835764,Bolas Navideñas Set Por 6 un,Bazar Importación,Temporada Navidad
+835764,Bolas Navideñas Set Por 6 un,Bazar Importación,OTROS
 835765,CH N20 3 CENTRO DE MESA PORTA VELA X4 21X21CM,Bazar Importación,Temporada Navidad
 835766,CH N20 19 BOLAS NAVIDENAS SET X12 5CM,Bazar Importación,Temporada Navidad
 835767,Carne Para Sopa kg,Carnes,Carne de Res
@@ -28823,7 +28825,7 @@ id_producto,producto,categoria,subcategoria
 839646,CH 14 13 PRENSA FRANCESA TAPA Y ASA PLATEADO 600ML,Bazar Importación,Cocina General
 839737,Porta Vela de Vidrio,Bazar,Living y Dormitorio
 839744,CH 19 2 BOWL COLOR ENTERO SURTIDO CAPACIDAD 500ML,Bazar Importación,Menaje Porcelana/Cerámica
-839746,CH L1 7 TAZA ARBOL NAVIDENO COLOR SURTIDO 500ML,Bazar Importación,Temporada Navidad
+839746,CH L1 7 TAZA ARBOL NAVIDENO COLOR SURTIDO 500ML,Bazar Importación,OTROS
 839752,Juguete Pistola con Accesorios,Juguetería,Juguetería Niño/Bebé
 839756,Juguete Set Bomberos,Juguetería,Juguetería Niño/Bebé
 839758,Juguete Set de Cocina,Juguetería,Juguetería Niña/Bebé
@@ -28836,20 +28838,20 @@ id_producto,producto,categoria,subcategoria
 839819,CH 29 6 TAZA GRANDE JASPEADA 700ML COLOR SURTIDO,Bazar Importación,Menaje Porcelana/Cerámica
 839824,VASO TERMICO DESECAHBLE DART 300ML,Bazar,Cotillón
 839859,CH 29 18 TAZA CON RAYAS VERTICALES 500ML,Bazar Importación,Menaje Porcelana/Cerámica
-839867,CH N8 3 VELA NAVIDENA FLORES C TAPA 4X6CM DISENOS VARIADOS,Bazar Importación,Temporada Navidad
-839869,CH N8 5 VELA NAVIDENA ENVASE DE VIDRIO DISENOS VARIADOS 5X3,Bazar Importación,Temporada Navidad
-839882,CH 8 13 VELA NAVIDENA ENVASE DE VIDRIO 5X6CM,Bazar Importación,Temporada Navidad
+839867,CH N8 3 VELA NAVIDENA FLORES C TAPA 4X6CM DISENOS VARIADOS,Bazar Importación,OTROS
+839869,CH N8 5 VELA NAVIDENA ENVASE DE VIDRIO DISENOS VARIADOS 5X3,Bazar Importación,OTROS
+839882,CH 8 13 VELA NAVIDENA ENVASE DE VIDRIO 5X6CM,Bazar Importación,OTROS
 839893,CH 77R SET X4 VELAS LARGAS C ROJO 26X9X2CM,Bazar Importación,Temporada Navidad
 839895,Palitos Sticks Hueso de Carne 70 gr,Bazar,Mascotas General
 839896,Alimento Sticks Palitos Hueso Natural 70 gr,Bazar,Mascotas General
-839897,CH 77G SET X4 VELAS LARGAS COLOR VERDE 26X9X2CM,Bazar Importación,Temporada Navidad
+839897,CH 77G SET X4 VELAS LARGAS COLOR VERDE 26X9X2CM,Bazar Importación,OTROS
 839902,Palitos Sticks Hueso de Pollo 70 gr,Bazar,Mascotas General
-839909,CH 8 78 VELA ARBOL NAVIDENO VERDE Y ROJO 10X5X5CM,Bazar Importación,Temporada Navidad
-839914,CH 8 79 VELA ARBOL NAVIDENO C VERDE Y ROJO 9X5X5CM,Bazar Importación,Temporada Navidad
-839942,CH 8 83 VELA ARBOLES NAVIDENOSROJO Y VERDE 10 5X7 5X7CM,Bazar Importación,Temporada Navidad
-839943,CH 8 80 VELA ARBOL NAVIDENO COLOR VERDE Y ROJO 15X7X7CM,Bazar Importación,Temporada Navidad
-839944,CH 8 81 VELA PINA NAVIDENA BICOLOR 10X8X8CM,Bazar Importación,Temporada Navidad
-839951,CH 8 84 VELA ESFERA NAVIDENA VERDE Y ROJO 8X6 5X6 5CM,Bazar Importación,Temporada Navidad
+839909,CH 8 78 VELA ARBOL NAVIDENO VERDE Y ROJO 10X5X5CM,Bazar Importación,OTROS
+839914,CH 8 79 VELA ARBOL NAVIDENO C VERDE Y ROJO 9X5X5CM,Bazar Importación,OTROS
+839942,CH 8 83 VELA ARBOLES NAVIDENOSROJO Y VERDE 10 5X7 5X7CM,Bazar Importación,OTROS
+839943,CH 8 80 VELA ARBOL NAVIDENO COLOR VERDE Y ROJO 15X7X7CM,Bazar Importación,OTROS
+839944,CH 8 81 VELA PINA NAVIDENA BICOLOR 10X8X8CM,Bazar Importación,OTROS
+839951,CH 8 84 VELA ESFERA NAVIDENA VERDE Y ROJO 8X6 5X6 5CM,Bazar Importación,OTROS
 839958,Arena Para Gato Super Mix 3 kg,Bazar,Mascotas General
 840006,Mermelada Gigante Fresa 1 kg,Abarrotes,"Mermel, Mieles"
 840090,CH N20 15 BOLAS NAVIDENAS NARANJAS SET X 10 6CM,Bazar Importación,Temporada Navidad
@@ -28862,14 +28864,14 @@ id_producto,producto,categoria,subcategoria
 840100,Atun Real Grated en Agua 185 gr,Abarrotes,Comidas en Conserva
 840115,Atun Real Grated en Aceite 185 gr,Abarrotes,Comidas en Conserva
 840126,CH N20 21 BOLAS NAVIDENAS EN TUBO SET X 8 7CM,Bazar Importación,Temporada Navidad
-840127,Bolas Navideñas Set Por 6 un,Bazar Importación,Temporada Navidad
+840127,Bolas Navideñas Set Por 6 un,Bazar Importación,OTROS
 840146,CH J22 9 MUNECO DE NIEVE PIERNAS LARGAS 43X16CM,Bazar Importación,Temporada Navidad
 840147,CH J22 10 PAPA NOEL PIERNAS LARGAS 43X16CM,Bazar Importación,Temporada Navidad
 840148,CH J22 21 MUNECOS NAVIDENOS 30X10CM,Bazar Importación,Temporada Navidad
 840150,CH J22 6 PAPA NOEL SENTADO 40X24 CM,Bazar Importación,Temporada Navidad
 840151,CH J22 5 MUNECO DE NIEVE SENTADO 40X29CM,Bazar Importación,Temporada Navidad
 840153,CH J22 17 GNOMO PIERNAS SUELTAS 40X17CM,Bazar Importación,Temporada Navidad
-840165,Adorno Gnomo Con Gorro Largo 30x10 cm,Bazar Importación,Temporada Navidad
+840165,Adorno Gnomo Con Gorro Largo 30x10 cm,Bazar Importación,OTROS
 840167,CH J22 16 GNOMO NAVIDENO SENTADO 27X16CM,Bazar Importación,Temporada Navidad
 840172,Gnomo Navideño Parado 43x20 cm,Bazar Importación,Temporada Navidad
 840184,CH N20 1 BOLAS NAVIDENAS SET X 20 6CM,Bazar Importación,Temporada Navidad
@@ -28883,7 +28885,7 @@ id_producto,producto,categoria,subcategoria
 840232,CH N22 23 BOLAS NAVIDENAS SET X6 LILA,Bazar Importación,Temporada Navidad
 840233,Bolas Navideñas Lila Set 6 un,Bazar Importación,Temporada Navidad
 840234,CH N22 25 BOLAS NAVIDENAS SETX6 LILA,Bazar Importación,Temporada Navidad
-840235,CH N22 27 BOLAS NAVIDENAS SET X12,Bazar Importación,Temporada Navidad
+840235,CH N22 27 BOLAS NAVIDENAS SET X12,Bazar Importación,OTROS
 840236,CH N22 30 ADORNO NAVIDENO SET X6,Bazar Importación,Temporada Navidad
 840338,PAN 0881 SET D ZUNCHOS 75PZAS,Bazar Importación,Ferretería
 840381,PAN 7994 CUERDA SOGA 4 8X15M P TENDER,Bazar Importación,Living y Dormitorio
@@ -28943,7 +28945,7 @@ id_producto,producto,categoria,subcategoria
 841252,Gomita Mogul Fruti Moras 150 gr,Abarrotes,Golosinas - Varias
 841267,Gomita Mogul Dientes 150 gr,Abarrotes,Golosinas - Varias
 841289,Sombrero Halloween Espantos,Bazar Importación,Temporada Halloween
-841305,CH J42 20 ADORNO NAVIDENO FARO C LUZ,Bazar Importación,Temporada Navidad
+841305,CH J42 20 ADORNO NAVIDENO FARO C LUZ,Bazar Importación,OTROS
 841314,CH J80 3 BOLSA PARA VINO COLOR NEGRO CON DORADO CHEERS,Bazar Importación,Temporada Navidad
 841318,CH J80 6 BOLSA DE NAVIDAD DISENO SURTIDO 26X32X10CM,Bazar Importación,Temporada Navidad
 841319,CH J80 7 BOLSA DE NAVIDAD DISENO SURTIDO   ROJO 30X39X12,Bazar Importación,Temporada Navidad
@@ -29150,7 +29152,7 @@ id_producto,producto,categoria,subcategoria
 846219,CH Y64 3 ADORNO NAVIDENO RACIMO DE UVAS COLOR DORADO 3 6CM,Bazar Importación,Temporada Navidad
 846220,CH Y64 4 ADORNO NAVIDENO RACIMO DE UVAS COLOR MORADO 3 6CM,Bazar Importación,Temporada Navidad
 846223,Bolas Navideñas Bronce Set 12 un,Bazar Importación,Temporada Navidad
-846224,Adorno Bolas De Navidad Con Estrellas Set Por 18 un,Bazar Importación,Temporada Navidad
+846224,Adorno Bolas De Navidad Con Estrellas Set Por 18 un,Bazar Importación,OTROS
 846225,CH Y64 8 ADORNO BOLAS DE NAVIDAD SETX18 PZAS BRONCE,Bazar Importación,Temporada Navidad
 846226,CH Y64 9 ADORNO BOLAS DE NAVIDAD SET X6 BRONCE PUNTOS 6CM,Bazar Importación,Temporada Navidad
 846227,CH Y64 10 ADORNO BOLAS DE NAVIDAD SET X 6 BRONCE RAYAS 6CM,Bazar Importación,Temporada Navidad
@@ -29188,7 +29190,7 @@ id_producto,producto,categoria,subcategoria
 846270,CH Y47 12 ADORNO NAVIDENO PARA PUERTA FELIZ NAVIDAD 30CM,Bazar Importación,Temporada Navidad
 846271,CH Y47 13 ADORNO NAVIDENO PARA PUERTA FELIZ NAVIDAD MUNECO,Bazar Importación,Temporada Navidad
 846272,CH Y47 14 ADORNO NAVIDENO PARA PUERTA FELIZ NAVIDAD 30CM,Bazar Importación,Temporada Navidad
-846273,Adorno Navideño Papá Noel Sentado 24x47 cm,Bazar Importación,Temporada Navidad
+846273,Adorno Navideño Papá Noel Sentado 24x47 cm,Bazar Importación,OTROS
 846274,CH Y47 16 ADORNO NAVIDENO MUNECO DE NIEVE SENTADO 24X47CM,Bazar Importación,Temporada Navidad
 846275,CH Y47 17 ADORNO NAVIDENO RENO SENTADO 24X47CM,Bazar Importación,Temporada Navidad
 846276,CH Y47 18 CANASTA NAVIDENA PAPA NOEL MUNECO DE NIEVE RENO 20,Bazar Importación,Temporada Navidad
@@ -29203,7 +29205,7 @@ id_producto,producto,categoria,subcategoria
 846289,CH Y65 5 ADORNO NAVIDENO BASE MADERA Y MONO 23X12CM,Bazar Importación,Temporada Navidad
 846290,CH Y65 6 CINTA NAVIDENA COLOR SURTIDO 2 7MTS,Bazar Importación,Temporada Navidad
 846291,CH Y65 7 GORRO NAVIDENO ROJO 29X36CM,Bazar Importación,Temporada Navidad
-846293,CH Y58 3 ADORNO NAVIDENO PAPA NOEL Y MUNECO DE NIEVE C LUZ,Bazar Importación,Temporada Navidad
+846293,CH Y58 3 ADORNO NAVIDENO PAPA NOEL Y MUNECO DE NIEVE C LUZ,Bazar Importación,OTROS
 846294,CH Y58 5 ADORNO NAVIDENO CON FAROL Y LUZ A PILAS 13X9X17CM,Bazar Importación,Temporada Navidad
 846295,CH Y58 6 ADORNO PAPA NOEL GORRO CON CAMPANILLA A PILAS 17X9X,Bazar Importación,Temporada Navidad
 846296,CH Y58 7 ADORNO PAPA NOEL MUNECO DE NIEVE EN BOLA DE NIEVE,Bazar Importación,Temporada Navidad
@@ -29253,7 +29255,7 @@ id_producto,producto,categoria,subcategoria
 846411,Adorno Navideño bota muneco de nieve c bufanda 12x2,Bazar Importación,Temporada Navidad
 846412,Pie De AArbol Navideño Con Figuras Blancas 60cm,Bazar Importación,Temporada Navidad
 846413,Adorno Navideño bolsa de Navidad merry christmas 28,Bazar Importación,Temporada Navidad
-846414,Adorno Navideño bolsa de Navidad con figuras blanca,Bazar Importación,Temporada Navidad
+846414,Adorno Navideño bolsa de Navidad con figuras blanca,Bazar Importación,OTROS
 846416,Adorno Navideño botas de Navidad muneco de nieve,Bazar Importación,Temporada Navidad
 846417,CH Y58 4 ADORNO NAVIDENO PAPA NOEL MUNECO DE NIEVE C LUZ,Bazar Importación,Temporada Navidad
 846418,CH Y58 13 LECHERA NAVIDENA PAPA NOEL 800ML,Bazar Importación,Temporada Navidad
@@ -29310,7 +29312,7 @@ id_producto,producto,categoria,subcategoria
 846610,CH Y63 43 MUNECO NAVIDENO GNOMO CON LUZ A PILAS NEGRO 36CM,Bazar Importación,Temporada Navidad
 846611,CH SH010 MUNECO NAVIDENO GNOMO PLOMO Y ROJO 30CM,Bazar Importación,Temporada Navidad
 846612,CH SH037 ADORNO NAVIDENO BOTA CON GNOMO 50CM,Bazar Importación,Temporada Navidad
-846614,Adorno Navideño Bota Con Papá Noel Y Muñeco De Nieve 50 cm,Bazar Importación,Temporada Navidad
+846614,Adorno Navideño Bota Con Papá Noel Y Muñeco De Nieve 50 cm,Bazar Importación,OTROS
 846620,CH G15 1 PLANTA ARTIFICIAL HOJAS ACUATICAS DECORATIVAS EN  M,Bazar Importación,Regalos/Adornos
 846623,CH G 15 4 PLANTA ARTIFICIAL HOJA DECORATIVA EN MACETA 45X9,Bazar Importación,Regalos/Adornos
 846626,CH 6295 PORTARETRATO BISELADO COLOR CREMA 10X15CM,Bazar Importación,Living y Dormitorio
@@ -29506,7 +29508,7 @@ id_producto,producto,categoria,subcategoria
 848237,Juego Lanzador De Carros Hot Wheels,Juguetería,Juguetería Marcas
 848252,CH 7 92 VARILLA UNICORNIO LUMINOSO SURTIDO 6X22CM,Bazar Importación,Cotillón
 848316,CH 7 93 VARILLA HALLOWEEN LUMINOSO 7X19CM,Bazar Importación,OTROS
-848353,Vincha Verde Navideña 14 cm,Bazar Importación,Temporada Navidad
+848353,Vincha Verde Navideña 14 cm,Bazar Importación,OTROS
 848354,Barra Luminosa Glow Stick Surtido 35 x 2 cm,Bazar Importación,Cotillón
 848355,Adorno Con Luz Halloween Calavera 12 x 5 cm,Bazar Importación,OTROS
 848356,CH 7 97 ADORNO CON LUZ HALLOWEEN TELARANA 8 5X8 5CM,Bazar Importación,OTROS
@@ -29595,7 +29597,7 @@ id_producto,producto,categoria,subcategoria
 849347,Vaso Halloween Surtido 9 x 13 cm,Bazar Importación,OTROS
 849364,CH 7 145 ARANA PELUDA A PILAS HALLOWEEN 70X23CM,Bazar Importación,Temporada Halloween
 849390,Jabon Liquido Ballerina Crema Humectacion 350 ml,Cuidado Personal,Cuidado de la Piel
-849397,Juguete Hueso Navideño Para Mascota 16x9 cm,Bazar Importación,Temporada Navidad
+849397,Juguete Hueso Navideño Para Mascota 16x9 cm,Bazar Importación,OTROS
 849404,Mascara De Terror Halloween 25 x 21 cm,Bazar Importación,OTROS
 849414,Jabon Liquido Ballerina Hipoalergenico 350 ml,Cuidado Personal,Cuidado de la Piel
 849417,CH 7 178 MASCARA DE TERROR HALLOWEEN 25X21CM,Bazar Importación,OTROS
@@ -29758,7 +29760,7 @@ id_producto,producto,categoria,subcategoria
 852724,Luces De Navidad X 200 Focos Blanco 5 M,Bazar Importación,Temporada Navidad
 852725,Luces De Navidad x 100 Focos Multicolor 10 m,Bazar Importación,Temporada Navidad
 852726,Luces De Navidad x 200 Focos Amarillo 20 m,Bazar Importación,Temporada Navidad
-852727,Luces De Navidad x 200 Foco Multicolor 5 m,Bazar Importación,Temporada Navidad
+852727,Luces De Navidad x 200 Foco Multicolor 5 m,Bazar Importación,OTROS
 852728,Luces De Navidad x 200 Focos Blanco 5 m,Bazar Importación,Temporada Navidad
 852729,Luces De Navidad x 100 Focos Multicolor 12 m,Bazar Importación,Temporada Navidad
 852731,Luces de Navidad x 100 focos multicolor 12 m,Bazar Importación,Temporada Navidad
@@ -29774,7 +29776,7 @@ id_producto,producto,categoria,subcategoria
 852770,CH J15 1B ADORNO NAVIDENO MUNECO DE NIEVE CON GORRO Y BUFAND,Bazar Importación,Temporada Navidad
 852771,CH J15 1C ADORNO NAVIDENO RENO CON GORRO Y BUFANDA,Bazar Importación,Temporada Navidad
 852772,CH J15 1A ADORNO NAVIDENO PAPA NOEL PARADO 48CM,Bazar Importación,Temporada Navidad
-852773,Adorno Navideño Papá Noel Con Canasta 20x35 cm,Bazar Importación,Temporada Navidad
+852773,Adorno Navideño Papá Noel Con Canasta 20x35 cm,Bazar Importación,OTROS
 852774,CH J15 2B ADORNO NAVIDENO MUNECO DE NIEVE CON CANASTA,Bazar Importación,Temporada Navidad
 852775,CH J15 2C ADORNO NAVIDENO RENO CON CANASTA 20X35CM,Bazar Importación,Temporada Navidad
 852776,Adorno Navideño Reno Sentado 24 x 47 cm,Bazar Importación,Temporada Navidad
@@ -30302,7 +30304,7 @@ id_producto,producto,categoria,subcategoria
 857164,Bolas Navideñas Rojas 6 un,Bazar Importación,Temporada Navidad
 857165,Adorno Navideños Surtido 20 un,Bazar Importación,Temporada Navidad
 857166,CH S2 26 BOLAS NAVIDENAS Y PINAS DORADO SET X20PZAS,Bazar Importación,Temporada Navidad
-857167,CH S2 28 ADORNO SURTIDO PARA ARBOL NAVIDENO C ROJO SET X20PZ,Bazar Importación,Temporada Navidad
+857167,CH S2 28 ADORNO SURTIDO PARA ARBOL NAVIDENO C ROJO SET X20PZ,Bazar Importación,OTROS
 857168,Bolas Navideñas Piñas Plateada 12 un,Bazar Importación,Temporada Navidad
 857169,Cinta Navideñas Bonde Doraco 7 mts,Bazar Importación,Temporada Navidad
 857170,Bolas Navideñas Piñas Rojo 15 un,Bazar Importación,Temporada Navidad
@@ -30344,7 +30346,7 @@ id_producto,producto,categoria,subcategoria
 857210,CH J5 20 ADORNO GNOMO NAVIDENO COLOR ROJO 11X11X17CM,Bazar Importación,Temporada Navidad
 857211,CH J5 28 ARORNO MUNECO DE NIEVE SOMBRERO A CUADROS 19X7X25CM,Bazar Importación,Temporada Navidad
 857213,CH J5 29 ADORNO PAPA NOEL GORRO A CUADROS 16X5X26CM,Bazar Importación,Temporada Navidad
-857214,Adorno Navideño Patines Color Rojo 12x17x17 cm,Bazar Importación,Temporada Navidad
+857214,Adorno Navideño Patines Color Rojo 12x17x17 cm,Bazar Importación,OTROS
 857215,Muñeca de Nieve Verde 46 cm,Bazar Importación,Temporada Navidad
 857216,Muñeco de Nieve Verde 46 cm,Bazar Importación,Temporada Navidad
 857217,Muñeco de Reno Verde 20 cm,Bazar Importación,Temporada Navidad
@@ -30435,8 +30437,8 @@ id_producto,producto,categoria,subcategoria
 857469,CH J4 3 LUCES DE NAVIDAD X192 FOCOS CABLE VERDE BLANCO ROSA,Bazar Importación,Temporada Navidad
 857471,Luces Navideñas x300 Focos Cable Blanco Multicolor,Bazar Importación,Temporada Navidad
 857472,Luces Navideñas x100 Cable Verde Blanco,Bazar Importación,Temporada Navidad
-857473,CH J4 6 LUCES DE NAVIDAD X100 FOCOS BLANCO ROSADO CALIDO,Bazar Importación,Temporada Navidad
-857474,CH J4 7 LUCES DE NAVIDAD X200 FOCOS CABLE VERDE BLANCO ROSAD,Bazar Importación,Temporada Navidad
+857473,CH J4 6 LUCES DE NAVIDAD X100 FOCOS BLANCO ROSADO CALIDO,Bazar Importación,OTROS
+857474,CH J4 7 LUCES DE NAVIDAD X200 FOCOS CABLE VERDE BLANCO ROSAD,Bazar Importación,OTROS
 857475,CH J4 8 LUCES DE NAVIDAD X 200 FOCOS EN FORMA DE ESFERAS #10,Bazar Importación,Temporada Navidad
 857476,CH J4 9 LUCES DE NAVIDAD LED PARA EXTERIOR 5M,Bazar Importación,Temporada Navidad
 857477,Luces Navideñas x192 Focos Cable Blanco,Bazar Importación,Temporada Navidad
@@ -30444,14 +30446,14 @@ id_producto,producto,categoria,subcategoria
 857479,Adorno Muñeco de Nieve con Luces,Bazar Importación,Temporada Navidad
 857480,Adorno Arbol Navideño con Luces,Bazar Importación,Temporada Navidad
 857481,CH J4 14 LUCES DE NAVIDAD X100 FOCOS LUZ MULTICOLOR Y BLANCO,Bazar Importación,Temporada Navidad
-857482,CH J4 15 LUCES DE NAVIDAD X300 FOCOS BLANCO MULTICOLOR Y CAL,Bazar Importación,Temporada Navidad
+857482,CH J4 15 LUCES DE NAVIDAD X300 FOCOS BLANCO MULTICOLOR Y CAL,Bazar Importación,OTROS
 857484,Luces Navideñas Carga Solar Blanco Calido,Bazar Importación,Temporada Navidad
 857486,Adorno Papa Noel Cartel Luces 24 cm,Bazar Importación,Temporada Navidad
 857487,CH J4 19 LUCES DE NAVIDAD X200 FOCOS BLANCO ROSADO CALIDO,Bazar Importación,Temporada Navidad
 857488,CH J4 20 LUCES DE NAVIDAD X240 FOCOS BLANCO MULTICOLOR CALID,Bazar Importación,Temporada Navidad
 857489,Luces Navideñas X100 Focos,Bazar Importación,Temporada Navidad
-857491,CH J4 22 LUCES DE NAVIDAD X100 FOCOS BLANCO MULTICOLOR CALID,Bazar Importación,Temporada Navidad
-857492,CH J4 23 LUCES DE NAVIDAD X100 FOCOS BLANCO MULTICOLOE CALID,Bazar Importación,Temporada Navidad
+857491,CH J4 22 LUCES DE NAVIDAD X100 FOCOS BLANCO MULTICOLOR CALID,Bazar Importación,OTROS
+857492,CH J4 23 LUCES DE NAVIDAD X100 FOCOS BLANCO MULTICOLOE CALID,Bazar Importación,OTROS
 857493,Luces Navideñas x100 Focos Blanco Multicolor,Bazar Importación,Temporada Navidad
 857494,CH J4 25 LUCES DE NAVIDAD CASCADA X210 FOCOS  BLANCO ROSADO,Bazar Importación,Temporada Navidad
 857496,CH J8 1 ARBOL DE NAVIDAD COLOR VERDE 180CM,Bazar Importación,Temporada Navidad
@@ -30462,11 +30464,11 @@ id_producto,producto,categoria,subcategoria
 857501,CH S1 3 MUNECO RENO CON CHALINA ROJA SACO PLOMO 48CM,Bazar Importación,Temporada Navidad
 857502,CH S1 4 MUNECO DE NIEVE C CHALINA A RAYAS ROJO Y BLANCO 40CM,Bazar Importación,Temporada Navidad
 857503,CH S1 5 MUNECO PAPA NOEL BLANCO CON ROJO 40CM,Bazar Importación,Temporada Navidad
-857504,Muñeco Reno Con Chalina Roja Y Saco Plomo 40 cm,Bazar Importación,Temporada Navidad
+857504,Muñeco Reno Con Chalina Roja Y Saco Plomo 40 cm,Bazar Importación,OTROS
 857505,CH S1 11 ADORNO PAPA NOEL BIENVENIDO 56X28CM,Bazar Importación,Temporada Navidad
 857506,CH S1 21 ADORNO BOTA NAVIDENA MUNECO DE NIEVE 35X22CM,Bazar Importación,Temporada Navidad
-857507,Adorno Bota Navideña Papá Noel 35x22 cm,Bazar Importación,Temporada Navidad
-857508,Adorno Bota Navideña Reno 35x22 cm,Bazar Importación,Temporada Navidad
+857507,Adorno Bota Navideña Papá Noel 35x22 cm,Bazar Importación,OTROS
+857508,Adorno Bota Navideña Reno 35x22 cm,Bazar Importación,OTROS
 857510,Adorno Bota Navideña Muñeco De Nieve 35x22 cm,Bazar Importación,Temporada Navidad
 857511,CH S1 25 ADORNO BOTA NAVIDENA PAPA NOEL C ROJO CON COPOS 35X,Bazar Importación,Temporada Navidad
 857512,CH S1 26 ADORNO BOTA NAVIDENA RENO OJO C COPOS 35X22CM,Bazar Importación,Temporada Navidad
@@ -30551,8 +30553,8 @@ id_producto,producto,categoria,subcategoria
 857670,CH S5 10 MUNECO DE NIEVE PAPA NOEL RENO C ZAPATOS,Bazar Importación,Temporada Navidad
 857671,Corona Navideña con Moño Gnomo,Bazar Importación,Temporada Navidad
 857672,Corona Navideña con Moño Gnomo a Rayas,Bazar Importación,Temporada Navidad
-857673,Adorno Navideño Con Moño Rojo Y Papá Noel 42x5x36 cm,Bazar Importación,Temporada Navidad
-857674,CH S5 14 ADORNO NAVIDENO CON MONO ROJO Y MUNECO DE NIEVE,Bazar Importación,Temporada Navidad
+857673,Adorno Navideño Con Moño Rojo Y Papá Noel 42x5x36 cm,Bazar Importación,OTROS
+857674,CH S5 14 ADORNO NAVIDENO CON MONO ROJO Y MUNECO DE NIEVE,Bazar Importación,OTROS
 857682,CH S5 24 MUNECO DE NIEVE PAPA NOEL RENO C ZAPATOS NEGROS,Bazar Importación,Temporada Navidad
 857684,CH S5 25 PAPA NOEL CHOMPA ROJA 70X9X24,Bazar Importación,Temporada Navidad
 857685,"Reno, Muñeco De Nieve Y Papá Noel Con Zapatos Negros",Bazar Importación,Temporada Navidad
@@ -30575,7 +30577,7 @@ id_producto,producto,categoria,subcategoria
 857961,Manzana Rosada 1 kg,Frutas y Verduras,Frutas
 857976,Palta un,Frutas y Verduras,Verduras
 857979,CP MANI SALADO 1 KG,Granos y Hortalizas,A GRANEL E INSUFLADOS
-857980,Porta Tarjetas Navideño Papá Noel Y Muñeco De Nieve,Bazar Importación,Temporada Navidad
+857980,Porta Tarjetas Navideño Papá Noel Y Muñeco De Nieve,Bazar Importación,OTROS
 857985,TE WINDSOR CANELA CLAVO OLOR 100SOB,Abarrotes,Café y Sucedáneos
 857987,CH S5 54 DULCERO NAVIDENO ROJO PAPA NOEL MUNECO DE NIEVE,Bazar Importación,Temporada Navidad
 857989,CH S5 56 ADORNO NAVIDENO ESCALERA ROJA CON PAPA NOEL Y MUNEC,Bazar Importación,Temporada Navidad
@@ -30586,7 +30588,7 @@ id_producto,producto,categoria,subcategoria
 857997,CH S8 3 MUEECO JENGIBRE CON PANTALON VERDE 38CM,Bazar Importación,Temporada Navidad
 857998,CH S8 4 ADORNO NAVIDENO FAMILIA MUNECOS JENGIBRE,Bazar Importación,Temporada Navidad
 857999,CH S8 5 ADORNO NAVIDENO FAMILIA MUNECOS JENGIBRE 28CM,Bazar Importación,Temporada Navidad
-858001,Muñeco Jengibre Con Chaleco Y Muñeca Con Vestido Pierna Larga,Bazar Importación,Temporada Navidad
+858001,Muñeco Jengibre Con Chaleco Y Muñeca Con Vestido Pierna Larga,Bazar Importación,OTROS
 858003,CH S9 2 GNOMO BLANCO Y PLATEADO CON ZAPATOS PLATEADOS,Bazar Importación,Temporada Navidad
 858005,CH S9 4 GNOMO COLOR BLANCO CON BRAZOS A RAYAS GRIS 52CM,Bazar Importación,Temporada Navidad
 858006,CH S9 5 GNOMO CON GORRO DISENO DE COPOS DE NIEVE DORADO 36CM,Bazar Importación,Temporada Navidad
@@ -30872,7 +30874,7 @@ id_producto,producto,categoria,subcategoria
 861737,Taza Con Asa Y Diseño Rojo Fondo Blanco Surtido 480 ml,Bazar Importación,Menaje Porcelana/Cerámica
 861740,Taza Navideña Surtida 550 ml,Bazar Importación,Temporada Navidad
 861744,Lapices Ecolapices Faber Castell Madera Negra Soft 100 Colores,Bazar,Librería
-861748,CH L1 12 TAZA NAVIDENA ASA ARBOL 450ML SURTIDO,Bazar Importación,Temporada Navidad
+861748,CH L1 12 TAZA NAVIDENA ASA ARBOL 450ML SURTIDO,Bazar Importación,OTROS
 861799,JAN ADORNO GLOBO HALLOWEN  14,Bazar,OTROS
 861800,JAN GLOBO NUMERO 8,Bazar,Temporada Halloween
 861801,JAN VINCHAS SOMBRERO HALLOWEN 14,Bazar,OTROS
@@ -30897,7 +30899,7 @@ id_producto,producto,categoria,subcategoria
 861935,Esponjero de Plastico,Bazar,Librería
 861954,Caramelo Gumball Dispensador Hot 40 gr,Abarrotes,Productos Americanos
 861957,Taza Navideña Con Asa De Arbol Surtida 450 ml,Bazar Importación,Temporada Navidad
-861977,Taza Reno Color Surtido 480 ml,Bazar Importación,Temporada Navidad
+861977,Taza Reno Color Surtido 480 ml,Bazar Importación,OTROS
 861993,TAPETE HIGUIENICO PROCAO 80X60,Bazar,Mascotas General
 862026,Mostaza French Sweet Honey 12 oz,Abarrotes,Aderezos
 862221,PAPEL ALUMINIO MELLO 7.5MT X45CMM,Bazar,Articulos de Cocina
@@ -30925,7 +30927,7 @@ id_producto,producto,categoria,subcategoria
 862880,Extensiones Carnaval,Bazar,Temporada Carnaval
 862881,Mechas Carnavaleras Surtidas,Bazar,Temporada Carnaval
 862883,Antifas Gamusado,Bazar,Temporada Carnaval
-862923,Adorno Navideño Casa Jengibre Recargable USB 10x10x1 cm,Bazar Importación,Temporada Navidad
+862923,Adorno Navideño Casa Jengibre Recargable USB 10x10x1 cm,Bazar Importación,OTROS
 862937,Vino Trapiche Roble Malbec 750 ml,Bebidas,Vinos y Champagne
 862946,Regleta Huavi 5 R-37 Power Socket,Bazar,Ferretería
 862957,Vino Don Nicanor Cabernet Sauvignon 750 ml,Bebidas,Vinos y Champagne
@@ -30956,13 +30958,13 @@ id_producto,producto,categoria,subcategoria
 863430,Te Frutte Tranquilito 20 Sobres,Abarrotes,Café y Sucedáneos
 863445,Te Frutte Duermete 20 Sobres,Abarrotes,Café y Sucedáneos
 863450,Te Frutte No Stress 20 Sobres,Abarrotes,Café y Sucedáneos
-863464,Adorno Cascanueces Con Luces Recargable USB 14x10x4 cm,Bazar Importación,Temporada Navidad
+863464,Adorno Cascanueces Con Luces Recargable USB 14x10x4 cm,Bazar Importación,OTROS
 863474,CAJA PLASTICO DISENO NINOS,Bazar,Menaje Plástico
 863492,PILAS ALCALINAS EVEREADY AAAX6,Bazar,Ferretería
 863502,FRI TOMA TODO PLASTICO 80,Bazar,Menaje Plástico
 863541,Paninera Taurus Crispy Co Electro,Bazar,Electrodoméstico/Línea Blanca-Hogar
 863542,HERVIDOR PRACTIKA NAPOLES BLACK 2.5LT,Bazar,Electrodoméstico/Línea Blanca-Hogar
-863545,Adorno Cascanueces Con Luces Recargables USB 14x10 cm,Bazar Importación,Temporada Navidad
+863545,Adorno Cascanueces Con Luces Recargables USB 14x10 cm,Bazar Importación,OTROS
 863585,YOL PELUCHES JUGADOR 80,Juguetería,Juguetería Didáctica/Temporada
 863613,Cortador de Cabello Mallory Smart Power,Bazar,Electrodoméstico Cuidado Personal
 863638,Chicle Fini Huevos de Dinosaurio 80 gr,Abarrotes,Golosinas - Varias
@@ -31172,12 +31174,12 @@ id_producto,producto,categoria,subcategoria
 867324,JAN VASO DE WHISQUERO LISO  26,Bazar,Menaje Vidrio/Cristal
 867358,Insecticida Sapolio Cucaracha  Hormiga 360 ml,Cuidado del Hogar,Insecticidas
 867363,Insecticida Sapolio Mosca Mosquito 360 ml,Cuidado del Hogar,Insecticidas
-867373,CH N1 2 LUCES DE COLORES X100 FOCOS 9M CABLE NEGRO,Bazar Importación,Temporada Navidad
+867373,CH N1 2 LUCES DE COLORES X100 FOCOS 9M CABLE NEGRO,Bazar Importación,OTROS
 867378,Insecticida Sapolio Mata Pulgas 360 ml,Cuidado del Hogar,Insecticidas
 867381,BANDEJA FOAM C/3DIVICI.C/TAPA X6UND,Bazar,Cotillón
-867385,CH N1 3 LUCES DE COLORES X 300 FOCOS 10M CABLE NEGRO,Bazar Importación,Temporada Navidad
-867386,CH N1 4 LUCES DE COLORES X100 FOCOS 5M CABLE NEGRO,Bazar Importación,Temporada Navidad
-867389,CH N1 7 LUCES DE COLORES X100 FOCOS 9M CABLE NEGRO,Bazar Importación,Temporada Navidad
+867385,CH N1 3 LUCES DE COLORES X 300 FOCOS 10M CABLE NEGRO,Bazar Importación,OTROS
+867386,CH N1 4 LUCES DE COLORES X100 FOCOS 5M CABLE NEGRO,Bazar Importación,OTROS
+867389,CH N1 7 LUCES DE COLORES X100 FOCOS 9M CABLE NEGRO,Bazar Importación,OTROS
 867400,BLISTER ECOLAPICES AMARILLO FLUOR X2 FABER CASTELL,Bazar,Librería
 867405,LAPIZ COLOR KIDS BIC X12PZ 8535,Bazar,Librería
 867408,LAPIZ COLOR KIDS BIC X18PZ 8536,Bazar,Librería
@@ -31359,7 +31361,7 @@ id_producto,producto,categoria,subcategoria
 869237,Ambientador Todo Brillo Manzana Canela 50 ml,Bazar,Living y Dormitorio
 869239,Ambientador Todo Brillo Lavanda 50 ml,Bazar,Living y Dormitorio
 869241,Ambientador Todo Brillo Vainilla 50 ml,Bazar,Living y Dormitorio
-869304,JAN  PORTA BOTELLA NAVIDAD  23,Bazar,Temporada Navidad
+869304,JAN  PORTA BOTELLA NAVIDAD  23,Bazar,OTROS
 869305,Bolsa De Vino Navidad,Bazar,Temporada Navidad
 869306,JAN BOLSA DE VINO NAVIDAD 12,Bazar,Temporada Navidad
 869307,JAN BOLSA  REGALO NAVIDAD 8,Bazar,Temporada Navidad
@@ -31428,99 +31430,99 @@ id_producto,producto,categoria,subcategoria
 871249,CONSERVADORA 32LT TERMOLAR AZUL SUV,Bazar,Camping General
 871251,CONSERVADORA 32LT TERMOLAR ROJA SUV,Bazar,Camping General
 871439,Letrero Cumpleañero,Bazar,Cotillón
-871443,CH L5 24 FRASCO MUNECO JENGIBRE 24CM,Bazar Importación,Temporada Navidad
+871443,CH L5 24 FRASCO MUNECO JENGIBRE 24CM,Bazar Importación,OTROS
 871445,Banderines de Papel,Bazar,Cotillón
 871446,INFLADOR DE GLOBOS PLASTICO,Bazar,Cotillón
 871447,Letrero Cumpleañero Infantil,Bazar,Cotillón
 871448,Globos con Plumas Surtidas,Bazar,Cotillón
 871449,LAMPARA DE PAPEL GRANDE,Bazar,Living y Dormitorio
-871454,CH L5 28 DUENDECILLA NAVIDENA PIERNAS LARGAS 52CM,Bazar Importación,Temporada Navidad
-871462,Duendecilla Navideña Piernas Largas Firmes 54 cm,Bazar Importación,Temporada Navidad
-871466,Muñeco De Nieve Sentado Beige Dorado 30 cm,Bazar Importación,Temporada Navidad
-871467,Bota Navideña Muñeco De Nieve 35x22 cm,Bazar Importación,Temporada Navidad
-871472,Bota Navideña Reno 35x22 cm,Bazar Importación,Temporada Navidad
-871482,Bota Navideña Reno Con Bufanda Verde 42x20 cm,Bazar Importación,Temporada Navidad
+871454,CH L5 28 DUENDECILLA NAVIDENA PIERNAS LARGAS 52CM,Bazar Importación,OTROS
+871462,Duendecilla Navideña Piernas Largas Firmes 54 cm,Bazar Importación,OTROS
+871466,Muñeco De Nieve Sentado Beige Dorado 30 cm,Bazar Importación,OTROS
+871467,Bota Navideña Muñeco De Nieve 35x22 cm,Bazar Importación,OTROS
+871472,Bota Navideña Reno 35x22 cm,Bazar Importación,OTROS
+871482,Bota Navideña Reno Con Bufanda Verde 42x20 cm,Bazar Importación,OTROS
 871483,CH L5 15 MUNECO DE NIEVE 39CM CON GUANTES GORRO Y BUFANDA,Bazar Importación,Temporada Navidad
-871484,CH L5 16 MUNECO DE NIEVE 27CM CON GUANTES GORRO Y BUFANDA,Bazar Importación,Temporada Navidad
-871486,CH L5 30 RENO NAVIDENO RETRACTIL PANTALON CON TIRANTES 60CM,Bazar Importación,Temporada Navidad
-871487,CH L5 31 MUNECO DE NUEVE RETRACTIL C SOMBRERO Y BUFANDA,Bazar Importación,Temporada Navidad
-871488,CH L5 32 MUNECO PAPA NOEL 50CM CON GORRO ALARGADO,Bazar Importación,Temporada Navidad
-871511,CH L5 33 MUNECO RENO NAVIDENO SENTADO 31CM CON GORRO ALARGAD,Bazar Importación,Temporada Navidad
-871512,CH L5 35 MUNECO PAPA NOEL 31CM SENTADO CON GOORO ALARGADO,Bazar Importación,Temporada Navidad
-871513,CH L3 1 CAMPANA DORADA CON ADORNO DE ARBOL NAVIDENO 15X21CM,Bazar Importación,Temporada Navidad
+871484,CH L5 16 MUNECO DE NIEVE 27CM CON GUANTES GORRO Y BUFANDA,Bazar Importación,OTROS
+871486,CH L5 30 RENO NAVIDENO RETRACTIL PANTALON CON TIRANTES 60CM,Bazar Importación,OTROS
+871487,CH L5 31 MUNECO DE NUEVE RETRACTIL C SOMBRERO Y BUFANDA,Bazar Importación,OTROS
+871488,CH L5 32 MUNECO PAPA NOEL 50CM CON GORRO ALARGADO,Bazar Importación,OTROS
+871511,CH L5 33 MUNECO RENO NAVIDENO SENTADO 31CM CON GORRO ALARGAD,Bazar Importación,OTROS
+871512,CH L5 35 MUNECO PAPA NOEL 31CM SENTADO CON GOORO ALARGADO,Bazar Importación,OTROS
+871513,CH L3 1 CAMPANA DORADA CON ADORNO DE ARBOL NAVIDENO 15X21CM,Bazar Importación,OTROS
 871514,CH L3 2 CAMPANA DORADA CON ADORNO DE COPO DE NIEVE,Bazar Importación,Temporada Navidad
-871526,CH L3 3 CAMPANA DORADA CON ADORNO DE ESTRELLAS PEQUENAS,Bazar Importación,Temporada Navidad
+871526,CH L3 3 CAMPANA DORADA CON ADORNO DE ESTRELLAS PEQUENAS,Bazar Importación,OTROS
 871527,CH L3 14 BOLAS NAVIDENAS 10CM SET X4PZAS ROJO Y BLANCO,Bazar Importación,Temporada Navidad
 871578,CH L3 15 BOLAS NAVIDENAS 10CM SET X4PZAS ROJO Y BLANCO,Bazar Importación,Temporada Navidad
-871631,CH L3 16 ADORNO NAVIDENO MONO 17X26CM ROJO VERDE C COPOS,Bazar Importación,Temporada Navidad
-871633,CH L3 18 ADORNO NAVIDENO MONO 17X26CM BLANCO CON DISENO,Bazar Importación,Temporada Navidad
-871651,CH L3 24 ESTRELLA NAVIDENA CON MONO 17CM BLANCO DORADO,Bazar Importación,Temporada Navidad
-871652,Esfera Navideña Blanco Con Dorado 8 cm,Bazar Importación,Temporada Navidad
-871653,Adorno Navideño Colgante En Forma De Sol Blanco 10 cm,Bazar Importación,Temporada Navidad
-871657,Adorno Navideño Colgante Carruaje 12 cm,Bazar Importación,Temporada Navidad
-871667,CH L3 29 ADORNO NAVIDENO COLGANTE 14CM,Bazar Importación,Temporada Navidad
-871673,Adorno Navideño Reno Colgante Dorado Con Blanco 13 cm,Bazar Importación,Temporada Navidad
+871631,CH L3 16 ADORNO NAVIDENO MONO 17X26CM ROJO VERDE C COPOS,Bazar Importación,OTROS
+871633,CH L3 18 ADORNO NAVIDENO MONO 17X26CM BLANCO CON DISENO,Bazar Importación,OTROS
+871651,CH L3 24 ESTRELLA NAVIDENA CON MONO 17CM BLANCO DORADO,Bazar Importación,OTROS
+871652,Esfera Navideña Blanco Con Dorado 8 cm,Bazar Importación,OTROS
+871653,Adorno Navideño Colgante En Forma De Sol Blanco 10 cm,Bazar Importación,OTROS
+871657,Adorno Navideño Colgante Carruaje 12 cm,Bazar Importación,OTROS
+871667,CH L3 29 ADORNO NAVIDENO COLGANTE 14CM,Bazar Importación,OTROS
+871673,Adorno Navideño Reno Colgante Dorado Con Blanco 13 cm,Bazar Importación,OTROS
 871676,LAPICES COLOR ANIMALES X24 CARTON,Bazar,Librería
-871687,CH L3 32 ADORNO NAVIDENO COLGANTE 12CM COPO DE NIEVE BLANCO,Bazar Importación,Temporada Navidad
-871688,CH L3 33 ESTRELLA NAVIDENA COLGANTE 11CM  BLANCO CON DORADO,Bazar Importación,Temporada Navidad
-871689,CH L3 39 CORONA NAVIDENA 18CM CON ADORNOS DORADOS,Bazar Importación,Temporada Navidad
-871727,CH L3 40 CORONA NAVIDENA 18CM CON PEQUENOS ADORNOS ROJO DORA,Bazar Importación,Temporada Navidad
-871729,Letrero Navideño Colgante Merry Christmas 14 cm,Bazar Importación,Temporada Navidad
-871747,CH L3 43 ADORNO COLGANTE PAPA NOEL 8X22CM,Bazar Importación,Temporada Navidad
-871750,Adorno Navideño Blanco Estrella Con Muñeco De Nieve,Bazar Importación,Temporada Navidad
+871687,CH L3 32 ADORNO NAVIDENO COLGANTE 12CM COPO DE NIEVE BLANCO,Bazar Importación,OTROS
+871688,CH L3 33 ESTRELLA NAVIDENA COLGANTE 11CM  BLANCO CON DORADO,Bazar Importación,OTROS
+871689,CH L3 39 CORONA NAVIDENA 18CM CON ADORNOS DORADOS,Bazar Importación,OTROS
+871727,CH L3 40 CORONA NAVIDENA 18CM CON PEQUENOS ADORNOS ROJO DORA,Bazar Importación,OTROS
+871729,Letrero Navideño Colgante Merry Christmas 14 cm,Bazar Importación,OTROS
+871747,CH L3 43 ADORNO COLGANTE PAPA NOEL 8X22CM,Bazar Importación,OTROS
+871750,Adorno Navideño Blanco Estrella Con Muñeco De Nieve,Bazar Importación,OTROS
 871804,CH L3 47 ESTRELLA NAVIDENA MEDIANA 18X24CM DORADO P ARBOL,Bazar Importación,Temporada Navidad
-871817,CH L3 48 ADORNO NAVIDENO 18CM COLGANTE CIRCULAR,Bazar Importación,Temporada Navidad
-871825,CH L3 52 ADORNO NAVIDENO CASCABEL 8CM,Bazar Importación,Temporada Navidad
+871817,CH L3 48 ADORNO NAVIDENO 18CM COLGANTE CIRCULAR,Bazar Importación,OTROS
+871825,CH L3 52 ADORNO NAVIDENO CASCABEL 8CM,Bazar Importación,OTROS
 871832,Cuchillo Universal Para Cocina N7,Bazar,Articulos de Cocina
-871838,Adorno Navideño Papá Noel Colgante 26x33 cm,Bazar Importación,Temporada Navidad
-871841,Adorno Navideño Papá Noel Y Muñeco De Nieve 25x11 cm,Bazar Importación,Temporada Navidad
+871838,Adorno Navideño Papá Noel Colgante 26x33 cm,Bazar Importación,OTROS
+871841,Adorno Navideño Papá Noel Y Muñeco De Nieve 25x11 cm,Bazar Importación,OTROS
 871847,Cuchillo Universal Para Cocina N8,Bazar,Articulos de Cocina
-871854,Adorno Navideño Joy Con Papá Noel En Escalera,Bazar Importación,Temporada Navidad
-871874,Adorno Navideño Bastón Dulce Rojo Y Blanco 30 cm,Bazar Importación,Temporada Navidad
+871854,Adorno Navideño Joy Con Papá Noel En Escalera,Bazar Importación,OTROS
+871874,Adorno Navideño Bastón Dulce Rojo Y Blanco 30 cm,Bazar Importación,OTROS
 871878,Juguete Set Aeropuerto,Juguetería,Juguetería Niño/Bebé
 871880,Pelota Plastica Hipermaxi,Juguetería Importación,Juguetería Niño/Bebé
 871885,Juego Bloques Didacticos,Juguetería,Juguetería Didáctica/Temporada
-871917,CH L3 59 ADORNO BOTA NAVIDENA 9 5X10CM A RAYAS ROJO BLANCO,Bazar Importación,Temporada Navidad
-871918,CH L3 60 ADONO PINAS NAVIDENAS 4CM SET X20PZAS C ESCARCHA,Bazar Importación,Temporada Navidad
-871919,CH L3 61 ADORNO PINAS NAVIDENAS 6CM SET X4 PZAS C ESCARCHA R,Bazar Importación,Temporada Navidad
-871934,CH L3 62 ADORNO COPO DE NIEVE DORARO VERDE 36CM COLGANTE,Bazar Importación,Temporada Navidad
+871917,CH L3 59 ADORNO BOTA NAVIDENA 9 5X10CM A RAYAS ROJO BLANCO,Bazar Importación,OTROS
+871918,CH L3 60 ADONO PINAS NAVIDENAS 4CM SET X20PZAS C ESCARCHA,Bazar Importación,OTROS
+871919,CH L3 61 ADORNO PINAS NAVIDENAS 6CM SET X4 PZAS C ESCARCHA R,Bazar Importación,OTROS
+871934,CH L3 62 ADORNO COPO DE NIEVE DORARO VERDE 36CM COLGANTE,Bazar Importación,OTROS
 871948,FRI CARTERAS DE NINA BS 18,Bazar,Bolsos/Carteras/Maletas
-871958,Adorno Navideño Papá Noel Rojo Con Cascabeles Colgante 18 cm,Bazar Importación,Temporada Navidad
-871959,CH L3 67 COLGANTE NAVIDENO 25CM MUNECO DE NIEVE BLANCO CON C,Bazar Importación,Temporada Navidad
+871958,Adorno Navideño Papá Noel Rojo Con Cascabeles Colgante 18 cm,Bazar Importación,OTROS
+871959,CH L3 67 COLGANTE NAVIDENO 25CM MUNECO DE NIEVE BLANCO CON C,Bazar Importación,OTROS
 871963,JAN LINTERNA  DE CAMPING 130,Bazar,Ferretería
 871982,Regla Twist Flex Maped 30 cm,Bazar,Librería
 871983,Globo Inflable Numeros,Bazar,Cotillón
 871992,Shampoo Mascota Vera Srecuentre 1 V,Bazar,Mascotas General
 871993,Shampoo Auto Su Super 2recuentre  P/S,Bazar,Automotriz
-872021,Adorno Navideño Colgante Con Moño Y Campana Roja 13 cm,Bazar Importación,Temporada Navidad
+872021,Adorno Navideño Colgante Con Moño Y Campana Roja 13 cm,Bazar Importación,OTROS
 872022,CH L3 69 ADORNO CAMPANA NAVIDENA ROJA 8CM,Bazar Importación,Temporada Navidad
 872026,PAPEL ALUMINIO ALPFILM 45X7.5CM,Bazar,Articulos de Cocina
-872032,CH L3 70 ADORNO CAMPANA NAVIDENA BLANCA 8CM,Bazar Importación,Temporada Navidad
-872041,CH L3 73 PORTAVASOS NAVIDENOS X12 PZAS CIRCULARES 9 5CM,Bazar Importación,Temporada Navidad
-872049,CH L3 74 PORTAVASOS NAVIDENOS SET X12 PZAS CUADRADO 9 5X9 5,Bazar Importación,Temporada Navidad
-872051,CH L3 75 ADORNOS NAVIDENOS SET X15PZAS SURTIDO,Bazar Importación,Temporada Navidad
-872052,CH L3 76 BOLAS NAVIDENAS SET X20PZAS ROSADO 3CM,Bazar Importación,Temporada Navidad
-872054,CH L3 77 BOLAS NAVIDENAS SET X20PZAS ROSADO 4CM,Bazar Importación,Temporada Navidad
-872055,CH L3 78 ADORNOS NAVIEDENOS SET X16PZAS DORADO SURTIDO,Bazar Importación,Temporada Navidad
-872077,CH L3 79 BOLAS NAVIDENAS SET X20PZAS ROSADO 5CM,Bazar Importación,Temporada Navidad
-872117,CH L3 80 ADORNOS NAVIDENOS SET X20PZAS CORADO CHAMPANA 5CM,Bazar Importación,Temporada Navidad
-872152,CH L3 81 ADORNOS NAVIDENOS SET X16PZAS NARANJA DORADO 6CM,Bazar Importación,Temporada Navidad
+872032,CH L3 70 ADORNO CAMPANA NAVIDENA BLANCA 8CM,Bazar Importación,OTROS
+872041,CH L3 73 PORTAVASOS NAVIDENOS X12 PZAS CIRCULARES 9 5CM,Bazar Importación,OTROS
+872049,CH L3 74 PORTAVASOS NAVIDENOS SET X12 PZAS CUADRADO 9 5X9 5,Bazar Importación,OTROS
+872051,CH L3 75 ADORNOS NAVIDENOS SET X15PZAS SURTIDO,Bazar Importación,OTROS
+872052,CH L3 76 BOLAS NAVIDENAS SET X20PZAS ROSADO 3CM,Bazar Importación,OTROS
+872054,CH L3 77 BOLAS NAVIDENAS SET X20PZAS ROSADO 4CM,Bazar Importación,OTROS
+872055,CH L3 78 ADORNOS NAVIEDENOS SET X16PZAS DORADO SURTIDO,Bazar Importación,OTROS
+872077,CH L3 79 BOLAS NAVIDENAS SET X20PZAS ROSADO 5CM,Bazar Importación,OTROS
+872117,CH L3 80 ADORNOS NAVIDENOS SET X20PZAS CORADO CHAMPANA 5CM,Bazar Importación,OTROS
+872152,CH L3 81 ADORNOS NAVIDENOS SET X16PZAS NARANJA DORADO 6CM,Bazar Importación,OTROS
 872172,Tostadora Philips,Bazar,Electrodoméstico/Línea Blanca-Hogar
-872205,CH L3 83 BOLAS NAVIDENAS SET X12PZAS SURTIDO DORADO CHAMPAGN,Bazar Importación,Temporada Navidad
+872205,CH L3 83 BOLAS NAVIDENAS SET X12PZAS SURTIDO DORADO CHAMPAGN,Bazar Importación,OTROS
 872209,COPA VINO BRUNELLO 1X12 20713100,Bazar,Menaje Vidrio/Cristal
 872210,Copa de Champagne Barone,Bazar,Menaje Vidrio/Cristal
-872221,CH L3 85 ADORNOS NAVIDENOS SET X12PZAS SURTIDO ROJO 5CM,Bazar Importación,Temporada Navidad
+872221,CH L3 85 ADORNOS NAVIDENOS SET X12PZAS SURTIDO ROJO 5CM,Bazar Importación,OTROS
 872259,Sombrero Año Nuevo,Bazar,Temporadas Restantes
-872277,CH L3 87 BOLAS NAVIDENAS SET X20PZAS ROJO 3CM,Bazar Importación,Temporada Navidad
-872297,CH L3 88 ADORNOS NAVIDENOS SET X15PZAS SURTIDO ROJO,Bazar Importación,Temporada Navidad
-872311,CH L3 89 BOLAS NAVIDE¥AS SET X3 VERDES EN CAJA,Bazar Importación,Temporada Navidad
-872327,CH L3 91 BOLAS NAVIDENAS SET X3 PLATEADAS EN CAJA,Bazar Importación,Temporada Navidad
-872349,CH L3 92 BOLAS NAVIDENAS SET X3 ROJAS EN CAJA,Bazar Importación,Temporada Navidad
-872364,CH L3 96 BOLAS NAVIDENAS SET X12 PZAS VERDES Y ROJOS,Bazar Importación,Temporada Navidad
-872367,CH L3 98 BOLAS NAVIDENAS SET X16PZAS 6CM,Bazar Importación,Temporada Navidad
-872377,CH L3 107 ESFERA COLGANTE 8CM CON CASA NIEVE EN EL INTERIOR,Bazar Importación,Temporada Navidad
-872378,CH L3 108 ESFERA NAVIDENA COLGANTE 8CM PINO CON BAYAS NIEVE,Bazar Importación,Temporada Navidad
-872379,CH L3 109 ESFERA NAVIDENA COLGANTE 8CM MUNECO DE NIEVE CON A,Bazar Importación,Temporada Navidad
+872277,CH L3 87 BOLAS NAVIDENAS SET X20PZAS ROJO 3CM,Bazar Importación,OTROS
+872297,CH L3 88 ADORNOS NAVIDENOS SET X15PZAS SURTIDO ROJO,Bazar Importación,OTROS
+872311,CH L3 89 BOLAS NAVIDE¥AS SET X3 VERDES EN CAJA,Bazar Importación,OTROS
+872327,CH L3 91 BOLAS NAVIDENAS SET X3 PLATEADAS EN CAJA,Bazar Importación,OTROS
+872349,CH L3 92 BOLAS NAVIDENAS SET X3 ROJAS EN CAJA,Bazar Importación,OTROS
+872364,CH L3 96 BOLAS NAVIDENAS SET X12 PZAS VERDES Y ROJOS,Bazar Importación,OTROS
+872367,CH L3 98 BOLAS NAVIDENAS SET X16PZAS 6CM,Bazar Importación,OTROS
+872377,CH L3 107 ESFERA COLGANTE 8CM CON CASA NIEVE EN EL INTERIOR,Bazar Importación,OTROS
+872378,CH L3 108 ESFERA NAVIDENA COLGANTE 8CM PINO CON BAYAS NIEVE,Bazar Importación,OTROS
+872379,CH L3 109 ESFERA NAVIDENA COLGANTE 8CM MUNECO DE NIEVE CON A,Bazar Importación,OTROS
 872390,LAPICES COLOR ARTESCO 16UND 16316607,Bazar,Librería
 872441,Lapices de Colores Faber Castell 48 Colores,Bazar,Librería
 872443,Lapices de Colores Faber Castell 60 Colores,Bazar,Librería
@@ -31540,24 +31542,24 @@ id_producto,producto,categoria,subcategoria
 872525,CH 1 16 TAZA NAVIDENA ALARGADA 420ML COLOR SURTIDO,Bazar Importación,Temporada Navidad
 872529,"Toallas Humedas Huggies Limpieza Efectiva 48 un
 ",Cuidado del Bebé,Cuidado del Bebé
-872534,Papel Regalo Navideño Con Diseños Surtidos 70x100 cm,Bazar Importación,Temporada Navidad
-872564,Calendario Navideño De Adviento 6x10x3 cm,Bazar Importación,Temporada Navidad
+872534,Papel Regalo Navideño Con Diseños Surtidos 70x100 cm,Bazar Importación,OTROS
+872564,Calendario Navideño De Adviento 6x10x3 cm,Bazar Importación,OTROS
 872621,CH L7 173 ADORNOS NAVIDENOS SET X12 DISENOS SURTIDOS 14X14X1,Bazar Importación,Temporada Navidad
 872623,CH L7 174 ADORNOS NAVIDENOS SET X12 DISENOS SURTIDOS GRIS,Bazar Importación,Temporada Navidad
-872624,Letrero Navideño Welcome Con Oso 9.5x20x2.8 cm,Bazar Importación,Temporada Navidad
-872628,CH L7 207 BOLSAS DE REGALO PEQUENO 14 5X15 6CM DISENOS NAVID,Bazar Importación,Temporada Navidad
-872631,CH L7 207 BOLSAS DE REGALO MEDIANO 23X18X10CM DISENOS NAVIDE,Bazar Importación,Temporada Navidad
+872624,Letrero Navideño Welcome Con Oso 9.5x20x2.8 cm,Bazar Importación,OTROS
+872628,CH L7 207 BOLSAS DE REGALO PEQUENO 14 5X15 6CM DISENOS NAVID,Bazar Importación,OTROS
+872631,CH L7 207 BOLSAS DE REGALO MEDIANO 23X18X10CM DISENOS NAVIDE,Bazar Importación,OTROS
 872637,CH L7 207 BOLSAS DE REGALO GRANDE 26X32X12CM DISENOS NAVIDEN,Bazar Importación,Temporada Navidad
 872650,CA JUEGO DE DARDO 85,Juguetería,Juguetería Didáctica/Temporada
-872651,CH L7 208 BOLSAS DE REGALO 36X12X10CM P BOTELLA NAVIDENO,Bazar Importación,Temporada Navidad
+872651,CH L7 208 BOLSAS DE REGALO 36X12X10CM P BOTELLA NAVIDENO,Bazar Importación,OTROS
 872655,Ambientador Dual Refresh Breeze Meadow,Bazar,Automotriz
 872662,Lustramueble Archer Gatillo 860 ml,Cuidado del Hogar,Limpieza de Living y Ropero
 872675,FRI CONSERVADORA MOR 34LT,Bazar,Camping General
 872693,JAN FUNDAS COJIN NAVIDAD 20,Bazar,Living y Dormitorio
 872701,Tapetes Absorvente Didi Para Mascotas 10 un,Bazar,Mascotas General
 872740,Bolsa de Regalo,Bazar,Regalos/Adornos
-872848,8728482 CINTAS NAVIDENAS 2 7MX5 8CM PATRONES CUADRADOS ROJO,Bazar Importación,Temporada Navidad
-872849,CH L4 3 CINTAS NAVIDENAS 2 7MX5 8CM DISENOS SURTIDOS,Bazar Importación,Temporada Navidad
+872848,8728482 CINTAS NAVIDENAS 2 7MX5 8CM PATRONES CUADRADOS ROJO,Bazar Importación,OTROS
+872849,CH L4 3 CINTAS NAVIDENAS 2 7MX5 8CM DISENOS SURTIDOS,Bazar Importación,OTROS
 872882,JAN ANTIFAS CRAQUELADO CARANAVAL 8,Bazar,Temporada Carnaval
 872889,Globos Carnavaleros con Cargador,Bazar,Temporada Carnaval
 872908,CH N63 7 LAMPARA DE MESA CAFE PANTALLA CONICA ESTRUCTURA ARQ,Bazar Importación,Living y Dormitorio
@@ -31666,39 +31668,39 @@ id_producto,producto,categoria,subcategoria
 876296,Juguete Camion 2,Juguetería,Juguetería Niño/Bebé
 876357,Jamon Sandwichero Hipermaxi kg,Fiambres,Fiambres Hipermaxi
 876369,Tijeras Vinifan Vaquita,Bazar,Librería
-876558,CH L5 7 RENO NAVIDENO 42CM CAFE CON BEIGE CON BUFANDA SOMBRE,Bazar Importación,Temporada Navidad
-876559,CH L5 9 RENO NAVIDENO 63CM TRAJE CAFE SOMBRERO ALARGADO Y BU,Bazar Importación,Temporada Navidad
-876561,CH L5 10 RENO NAVIDENO 63CM CON TRAJE  BEIGE Y SOMBRERO ALAR,Bazar Importación,Temporada Navidad
-876562,CH L5 11 OSO 50CM CHOMPA BUSO BOTAS SOMBRERO,Bazar Importación,Temporada Navidad
-876563,CH L5 12 OSA 48CM CHOMPA CHALECO FALDA A CUADROS BOTAS,Bazar Importación,Temporada Navidad
-876564,CH L5 17 PAPA NOEL RETRACTIL 110CM AZUL Y BLANCO,Bazar Importación,Temporada Navidad
+876558,CH L5 7 RENO NAVIDENO 42CM CAFE CON BEIGE CON BUFANDA SOMBRE,Bazar Importación,OTROS
+876559,CH L5 9 RENO NAVIDENO 63CM TRAJE CAFE SOMBRERO ALARGADO Y BU,Bazar Importación,OTROS
+876561,CH L5 10 RENO NAVIDENO 63CM CON TRAJE  BEIGE Y SOMBRERO ALAR,Bazar Importación,OTROS
+876562,CH L5 11 OSO 50CM CHOMPA BUSO BOTAS SOMBRERO,Bazar Importación,OTROS
+876563,CH L5 12 OSA 48CM CHOMPA CHALECO FALDA A CUADROS BOTAS,Bazar Importación,OTROS
+876564,CH L5 17 PAPA NOEL RETRACTIL 110CM AZUL Y BLANCO,Bazar Importación,OTROS
 876565,CH L5 18 MUNECO DE NIEVE 88CM CON BUFANDA GORRO Y ZAPATOS,Bazar Importación,Temporada Navidad
-876566,CH L5 19 MUNECO DE NIEVE  87CM GORRO EN PUNTA BLANCO Y AZUL,Bazar Importación,Temporada Navidad
+876566,CH L5 19 MUNECO DE NIEVE  87CM GORRO EN PUNTA BLANCO Y AZUL,Bazar Importación,OTROS
 876567,CH L5 20 MUNECO DE NIEVE 70CM CON BUFANDA GORRO Y ZAPATOS,Bazar Importación,Temporada Navidad
-876568,CH L5 26 ADORNO NAVIDENO PAPA NOEL Y MUNECO DE NIEVE C CANAS,Bazar Importación,Temporada Navidad
-876569,CH L5 27 ADORNO NAVIDENO PAPA NOEL C CANASTA 32X20CM,Bazar Importación,Temporada Navidad
+876568,CH L5 26 ADORNO NAVIDENO PAPA NOEL Y MUNECO DE NIEVE C CANAS,Bazar Importación,OTROS
+876569,CH L5 27 ADORNO NAVIDENO PAPA NOEL C CANASTA 32X20CM,Bazar Importación,OTROS
 876606,JAN FLOR DE NAVIDAD  15,Bazar,Temporada Navidad
-876607,JAN ADORNO PAPA NOEL CARA 14,Bazar,Temporada Navidad
+876607,JAN ADORNO PAPA NOEL CARA 14,Bazar,OTROS
 876625,JAN CINTA NAVIDAD 12,Bazar,Temporada Navidad
 876627,CH N3 5 BOLAS NAVIDENAS SET X30PZAS DISENO SURTIDO COLOR ROJ,Bazar Importación,Temporada Navidad
-876628,CH N3 5 BOLAS NAVIDENAS SET X30PZAS DISENO SURTIDO VERDE,Bazar Importación,Temporada Navidad
-876629,CH N3 7 ADORNO NAVIDENO BELLOTAS SET X4PZAS ROSADO 8CM,Bazar Importación,Temporada Navidad
-876630,CH N3 7 ADORNO NAVIDENO BELLOTAS SET X4PZAS VERDE 8CM,Bazar Importación,Temporada Navidad
-876652,Adorno Navideño Caramelo Rojo Y Blanco 8x2 cm,Bazar Importación,Temporada Navidad
+876628,CH N3 5 BOLAS NAVIDENAS SET X30PZAS DISENO SURTIDO VERDE,Bazar Importación,OTROS
+876629,CH N3 7 ADORNO NAVIDENO BELLOTAS SET X4PZAS ROSADO 8CM,Bazar Importación,OTROS
+876630,CH N3 7 ADORNO NAVIDENO BELLOTAS SET X4PZAS VERDE 8CM,Bazar Importación,OTROS
+876652,Adorno Navideño Caramelo Rojo Y Blanco 8x2 cm,Bazar Importación,OTROS
 876654,CARACOL DIDACTICO ARTI GOMA EVA,Bazar,Librería
 876670,EELS PORTA RETRATO DE BS 33,Bazar,Living y Dormitorio
-876694,CH X2 3 BOLAS NAVIDENAS SET X9PZAS COLOR NEGRO DISENO SURTID,Bazar Importación,Temporada Navidad
-876695,8766954 BOLAS NAVIDENAS SET X9PZAS COLOR BLANCO DISENO SURTI,Bazar Importación,Temporada Navidad
-876701,CH X2 7 BOLAS NAVIDENAS SET X42 PZAS SURTIDO ROJO DORADO,Bazar Importación,Temporada Navidad
+876694,CH X2 3 BOLAS NAVIDENAS SET X9PZAS COLOR NEGRO DISENO SURTID,Bazar Importación,OTROS
+876695,8766954 BOLAS NAVIDENAS SET X9PZAS COLOR BLANCO DISENO SURTI,Bazar Importación,OTROS
+876701,CH X2 7 BOLAS NAVIDENAS SET X42 PZAS SURTIDO ROJO DORADO,Bazar Importación,OTROS
 876702,Cuaderno Lider Espiral Carta 100 Hojas,Bazar,Librería
 876703,Cuaderno Espiral Lider 1/2 Oficio Araña 100 Hojas,Bazar,Librería
 876704,Cuaderno Espeiral Lider Araña 100 Hojas,Bazar,Librería
-876707,CH X2 8 ADORNOS NAVIDENOS SET X46 PZAS COLORES Y DISENOS SUR,Bazar Importación,Temporada Navidad
-876729,CH X2 11 BOLAS NAVIDENAS SET X16PZAS ROJO BLANCO SURTIDO,Bazar Importación,Temporada Navidad
-876732,CH X2 12 BOLAS NAVIDENAS SET X16PZAS BLANCO DORADO TRANSPARE,Bazar Importación,Temporada Navidad
-876734,CH X2 13 BOLAS NAVIDENAS SET X16PZAS VERDE ROJO BLANCO DISE,Bazar Importación,Temporada Navidad
-876735,CH X2 14 BOLAS NAVIDENAS SET X16PZAS DORADO Y BLANCO DISENOS,Bazar Importación,Temporada Navidad
-876736,CH X2 15 BOLAS NAVIDENAS SET X24 PZAS COLORES Y DISENOS SURT,Bazar Importación,Temporada Navidad
+876707,CH X2 8 ADORNOS NAVIDENOS SET X46 PZAS COLORES Y DISENOS SUR,Bazar Importación,OTROS
+876729,CH X2 11 BOLAS NAVIDENAS SET X16PZAS ROJO BLANCO SURTIDO,Bazar Importación,OTROS
+876732,CH X2 12 BOLAS NAVIDENAS SET X16PZAS BLANCO DORADO TRANSPARE,Bazar Importación,OTROS
+876734,CH X2 13 BOLAS NAVIDENAS SET X16PZAS VERDE ROJO BLANCO DISE,Bazar Importación,OTROS
+876735,CH X2 14 BOLAS NAVIDENAS SET X16PZAS DORADO Y BLANCO DISENOS,Bazar Importación,OTROS
+876736,CH X2 15 BOLAS NAVIDENAS SET X24 PZAS COLORES Y DISENOS SURT,Bazar Importación,OTROS
 876903,Muñecas Baby Cry,Juguetería,Juguetería Niña/Bebé
 876918,Lentes Año Nuevo Sombrero,Bazar,Temporadas Restantes
 876919,JAN VINCHAS METALICO 12,Bazar,Bijouteria/Cuidado Personal
@@ -31819,7 +31821,7 @@ id_producto,producto,categoria,subcategoria
 879560,Trapo de Cocina,Bazar,Articulos de Cocina
 879561,JAN NACIMIENTO CON LUCES  85,Bazar,Temporada Navidad
 879573,JAN PIC DECORATIVO NAVIDAD 14,Bazar,Temporada Navidad
-879576,JAN CHERRYS DECORATIVAS NAVIDAD 12,Bazar,Temporada Navidad
+879576,JAN CHERRYS DECORATIVAS NAVIDAD 12,Bazar,OTROS
 879577,JAN BOLSA REGALO NAVIDAD  18,Bazar,Temporada Navidad
 879583,JAN ADORNO NAVIDAD P/R PUERTA 10,Bazar,Temporada Navidad
 879586,JAN FLOR DE NAVIDAD 10,Bazar,Temporada Navidad
@@ -32129,9 +32131,9 @@ id_producto,producto,categoria,subcategoria
 892088,JAN ADORNO CANDEL.C/LUZ HALLOWEN 20,Bazar,OTROS
 892092,JAN ADORNO CARA PAPA NOEL 9,Bazar,Temporada Navidad
 892093,JAN ADORNO METALICO NAVIDAD 16,Bazar,Temporada Navidad
-892094,JAN GUANTES COCINA NAVIDAD 18,Bazar,Temporada Navidad
+892094,JAN GUANTES COCINA NAVIDAD 18,Bazar,OTROS
 892096,JAN VINCHAS NAVIDAD 15,Bazar,Temporada Navidad
-892099,JAN INDIVIDUAL .20,Bazar,Temporada Navidad
+892099,JAN INDIVIDUAL .20,Bazar,OTROS
 892168,Gorro Navidad,Bazar,Temporada Navidad
 892240,Caramelo Ice Breakers Fruit Sours 42 gr,Abarrotes,Productos Americanos
 892260,Chicle Trident Splash Frut Limon 17.1 gr,Abarrotes,Golosinas - Varias
@@ -32544,7 +32546,7 @@ id_producto,producto,categoria,subcategoria
 927587,Licuadora Arno Opimix + Vaso,Bazar,Electrodoméstico/Línea Blanca-Hogar
 927609,Frasco Hermetico Redondo De Plastico Sanremo BR 480 ml,Bazar Importación,Menaje Plástico
 928001,Juego de Cubiertos Tramontina New,Bazar,Articulos de Cocina
-928029,JAN MANTELES TELA NAVIDAD  68,Bazar,Temporada Navidad
+928029,JAN MANTELES TELA NAVIDAD  68,Bazar,OTROS
 928346,FRI ESTUCHES ESCOLAR 39,Bazar,Librería
 928584,Pilas Duracell Alcalina AAA 6 un,Bazar,Ferretería
 928711,Muñeca Modelo Surtido,Juguetería,Juguetería Niña/Bebé
