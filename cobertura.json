@@ -365,37 +365,37 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-15",
-      "hasta": "2026-12-28",
-      "dias_con_datos": 562,
+      "hasta": "2026-12-29",
+      "dias_con_datos": 563,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 24040,
-      "productos_ultimo_dia": 10403,
+      "productos_ultimo_dia": 10342,
       "productos_por_dia_min": 9625,
       "productos_por_dia_max": 12689,
-      "filas": 6275576,
+      "filas": 6285918,
       "filas_repetidas": 245,
-      "filas_precio_cero": 4408,
+      "filas_precio_cero": 4415,
       "categorias_ultimo_dia": [
         {
           "categoria": "Herramientas",
-          "productos": 2240
+          "productos": 2234
         },
         {
           "categoria": "Hogar",
-          "productos": 1596
+          "productos": 1595
         },
         {
           "categoria": "Juguetería",
-          "productos": 1130
+          "productos": 1119
         },
         {
           "categoria": "Dormitorio y Baño",
-          "productos": 528
+          "productos": 530
         },
         {
           "categoria": "Oficina",
-          "productos": 518
+          "productos": 519
         },
         {
           "categoria": "Electrohogar",
@@ -403,27 +403,27 @@
         },
         {
           "categoria": "tecnología",
-          "productos": 496
+          "productos": 494
         },
         {
           "categoria": "Jardineria",
-          "productos": 435
+          "productos": 433
         },
         {
           "categoria": "navidad",
-          "productos": 411
+          "productos": 409
         },
         {
           "categoria": "Decoración",
-          "productos": 389
+          "productos": 385
         },
         {
           "categoria": "Muebles",
-          "productos": 373
+          "productos": 365
         },
         {
           "categoria": "Alimentos y Bebidas",
-          "productos": 316
+          "productos": 293
         },
         {
           "categoria": "Viaje y regalos",
@@ -435,11 +435,11 @@
         },
         {
           "categoria": "Limpieza & Bioseguridad",
-          "productos": 229
+          "productos": 228
         },
         {
           "categoria": "Camping",
-          "productos": 227
+          "productos": 225
         },
         {
           "categoria": "Mascotas",
@@ -447,11 +447,11 @@
         },
         {
           "categoria": "Deportes y Ocio",
-          "productos": 131
+          "productos": 128
         },
         {
           "categoria": "Exteriores",
-          "productos": 88
+          "productos": 89
         },
         {
           "categoria": "Bebés",
