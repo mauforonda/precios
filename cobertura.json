@@ -1,5 +1,5 @@
 {
-  "datos_al": "2026-12-30",
+  "datos_al": "2026-12-31",
   "moneda": "BOB",
   "series": [
     {
@@ -327,15 +327,15 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2026-12-30",
-      "dias_con_datos": 566,
+      "hasta": "2026-12-31",
+      "dias_con_datos": 567,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 1128,
       "productos_ultimo_dia": 879,
       "productos_por_dia_min": 493,
       "productos_por_dia_max": 879,
-      "filas": 420746,
+      "filas": 421625,
       "filas_repetidas": 0,
       "filas_precio_cero": 169,
       "categorias_ultimo_dia": []
@@ -346,17 +346,17 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2026-12-30",
-      "dias_con_datos": 566,
+      "hasta": "2026-12-31",
+      "dias_con_datos": 567,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
-      "productos_historicos": 24421,
-      "productos_ultimo_dia": 16804,
+      "productos_historicos": 24453,
+      "productos_ultimo_dia": 16700,
       "productos_por_dia_min": 12459,
       "productos_por_dia_max": 16972,
-      "filas": 8829465,
+      "filas": 8846165,
       "filas_repetidas": 1638,
-      "filas_precio_cero": 1075,
+      "filas_precio_cero": 1078,
       "categorias_ultimo_dia": []
     },
     {
@@ -365,29 +365,29 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-15",
-      "hasta": "2026-12-30",
-      "dias_con_datos": 564,
+      "hasta": "2026-12-31",
+      "dias_con_datos": 565,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 24046,
-      "productos_ultimo_dia": 10325,
+      "productos_ultimo_dia": 10329,
       "productos_por_dia_min": 9625,
       "productos_por_dia_max": 12689,
-      "filas": 6296243,
+      "filas": 6306572,
       "filas_repetidas": 245,
-      "filas_precio_cero": 4422,
+      "filas_precio_cero": 4429,
       "categorias_ultimo_dia": [
         {
           "categoria": "Herramientas",
-          "productos": 2229
+          "productos": 2230
         },
         {
           "categoria": "Hogar",
-          "productos": 1591
+          "productos": 1596
         },
         {
           "categoria": "Juguetería",
-          "productos": 1114
+          "productos": 1115
         },
         {
           "categoria": "Dormitorio y Baño",
@@ -395,19 +395,19 @@
         },
         {
           "categoria": "Oficina",
-          "productos": 519
-        },
-        {
-          "categoria": "Electrohogar",
           "productos": 518
         },
         {
+          "categoria": "Electrohogar",
+          "productos": 516
+        },
+        {
           "categoria": "tecnología",
-          "productos": 493
+          "productos": 492
         },
         {
           "categoria": "Jardineria",
-          "productos": 429
+          "productos": 430
         },
         {
           "categoria": "navidad",
@@ -415,35 +415,35 @@
         },
         {
           "categoria": "Decoración",
-          "productos": 385
+          "productos": 384
         },
         {
           "categoria": "Muebles",
-          "productos": 366
+          "productos": 371
         },
         {
           "categoria": "Alimentos y Bebidas",
-          "productos": 294
+          "productos": 293
         },
         {
           "categoria": "Viaje y regalos",
-          "productos": 264
+          "productos": 263
         },
         {
           "categoria": "Iluminación",
-          "productos": 243
+          "productos": 242
         },
         {
           "categoria": "Limpieza & Bioseguridad",
-          "productos": 228
+          "productos": 229
         },
         {
           "categoria": "Camping",
-          "productos": 222
+          "productos": 223
         },
         {
           "categoria": "Mascotas",
-          "productos": 180
+          "productos": 178
         },
         {
           "categoria": "Deportes y Ocio",
@@ -455,7 +455,7 @@
         },
         {
           "categoria": "Bebés",
-          "productos": 59
+          "productos": 58
         },
         {
           "categoria": "Pinturas",

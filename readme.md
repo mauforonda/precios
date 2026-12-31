@@ -30,16 +30,16 @@ Qué no hay en los datos:
 ### Cobertura
 
 <!-- cobertura:inicio -->
-Datos al **2026-12-30**. Se genera con `update/cobertura.py` y también está en [cobertura.json](cobertura.json).
+Datos al **2026-12-31**. Se genera con `update/cobertura.py` y también está en [cobertura.json](cobertura.json).
 
 | Tienda | Ciudad | Desde | Hasta | Días con datos | Días sin datos | Productos en el último día | Productos en total |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
 | [Hipermaxi](data/hipermaxi/) | La Paz | 2024-07-28 | 2026-12-30 | 876 | 10 | 13,938 | 23,594 |
 | [Hipermaxi](data/hipermaxi/) | Cochabamba | 2024-07-28 | 2026-12-30 | 876 | 10 | 12,817 | 23,360 |
 | [Hipermaxi](data/hipermaxi/) | Santa Cruz | 2024-07-28 | 2026-12-30 | 876 | 10 | 13,356 | 23,234 |
-| [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-12-30 | 566 | 0 | 879 | 1,128 |
-| [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-12-30 | 566 | 0 | 16,804 | 24,421 |
-| [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-30 | 564 | 0 | 10,325 | 24,046 |
+| [Fidalga](data/fidalga/) | Nacional | 2025-06-13 | 2026-12-31 | 567 | 0 | 879 | 1,128 |
+| [Farmacorp](data/farmacorp/) | Nacional | 2025-06-13 | 2026-12-31 | 567 | 0 | 16,700 | 24,453 |
+| [Multicenter](data/multicenter/) | Nacional | 2025-06-15 | 2026-12-31 | 565 | 0 | 10,329 | 24,046 |
 | [IC Norte](data/icnorte/) | Nacional | 2025-06-15 | 2026-09-24 (sin actualizar) | 467 | 0 | 1,771 | 1,775 |
 | [Ketal](data/ketal/) | Nacional | 2021-11-15 | 2022-10-31 (cerrada) | 346 | 5 | n/d | 10,011 |
 
@@ -50,7 +50,7 @@ Días sin datos:
 Categorías principales entre los productos del último día:
 
 - Hipermaxi en La Paz: Abarrotes (5,003), Cuidado Personal (2,445), Bebidas (1,484), Cuidado del Hogar (1,278), Bazar Importación (721), Bazar (716)
-- Multicenter: Herramientas (2,229), Hogar (1,591), Juguetería (1,114), Dormitorio y Baño (528), Oficina (519), Electrohogar (518)
+- Multicenter: Herramientas (2,230), Hogar (1,596), Juguetería (1,115), Dormitorio y Baño (528), Oficina (518), Electrohogar (516)
 - IC Norte: CUIDADO PERSONAL (1,102), ABARROTES Y DESPENSA (920), LIMPIEZA Y DETERGENTES (434), Panadería y Repostería (172), CARNES, MARISCOS Y PESCADO (162), FRUTAS Y VERDURAS (162)
 - Fidalga y Farmacorp: sin categoría principal (ver más abajo).
 <!-- cobertura:fin -->
