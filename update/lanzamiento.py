@@ -74,12 +74,12 @@ def cmd_empaquetar(args: argparse.Namespace) -> None:
             f"""
             SELECT
                 '{ciudad}' AS ciudad,
-                fecha::DATE AS fecha,
+                try_cast(fecha AS TIMESTAMP)::DATE AS fecha,
                 id_producto,
                 precio,
                 oferta
-            FROM read_csv('{patron}', auto_detect=true)
-            WHERE fecha::DATE <= DATE '{hasta}'
+            FROM read_csv('{patron}', auto_detect=true, union_by_name=true, types={{'fecha': 'VARCHAR'}})
+            WHERE try_cast(fecha AS TIMESTAMP)::DATE <= DATE '{hasta}'
             """
         )
     sql_hiper = " UNION ALL ".join(partes_hiper) + " ORDER BY ciudad, fecha, id_producto"
@@ -92,11 +92,11 @@ def cmd_empaquetar(args: argparse.Namespace) -> None:
         patron = (RAIZ / "data" / tienda / "precios" / "*.csv").as_posix()
         sql = f"""
             SELECT
-                fecha::DATE AS fecha,
+                try_cast(fecha AS TIMESTAMP)::DATE AS fecha,
                 id_producto,
                 precio
-            FROM read_csv('{patron}', auto_detect=true)
-            WHERE fecha::DATE <= DATE '{hasta}'
+            FROM read_csv('{patron}', auto_detect=true, union_by_name=true, types={{'fecha': 'VARCHAR'}})
+            WHERE try_cast(fecha AS TIMESTAMP)::DATE <= DATE '{hasta}'
             ORDER BY fecha, id_producto
         """
         resumen_parquet.append(
@@ -107,12 +107,12 @@ def cmd_empaquetar(args: argparse.Namespace) -> None:
     patron_ketal = (RAIZ / "data" / "ketal" / "20*.csv").as_posix()
     sql_ketal = f"""
         SELECT
-            time::DATE AS time,
+            try_cast(time AS TIMESTAMP)::DATE AS time,
             id,
             price,
             quantity
-        FROM read_csv('{patron_ketal}', auto_detect=true)
-        WHERE time::DATE <= DATE '{hasta}'
+        FROM read_csv('{patron_ketal}', auto_detect=true, union_by_name=true, types={{'time': 'VARCHAR'}})
+        WHERE try_cast(time AS TIMESTAMP)::DATE <= DATE '{hasta}'
         ORDER BY time, id
     """
     resumen_parquet.append(

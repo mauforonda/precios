@@ -24,9 +24,11 @@ def saveProductos(dataDirectory, precios, preciosPath, definiciones, definicione
         (base / preciosPath).mkdir(exist_ok=True)
         fn = (base / preciosPath / hoy.strftime("%Y_%m.csv"))
         if fn.exists():
-            df = pd.read_csv(fn, parse_dates=["fecha"])
-            pd.concat([df, precios]).to_csv(fn, index=False)
+            df = pd.read_csv(fn)
+            tabla = pd.concat([df, precios], ignore_index=True)
         else:
-            precios.to_csv(fn, index=False)
+            tabla = precios.copy()
+        tabla["fecha"] = pd.to_datetime(tabla["fecha"], format="mixed").dt.strftime("%Y-%m-%d")
+        tabla.to_csv(fn, index=False)
     saveDefiniciones(definiciones)
     savePrecios(precios)
