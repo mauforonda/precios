@@ -1,5 +1,5 @@
 {
-  "datos_al": "2027-01-01",
+  "datos_al": "2027-01-02",
   "moneda": "BOB",
   "series": [
     {
@@ -319,15 +319,15 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2027-01-01",
-      "dias_con_datos": 568,
+      "hasta": "2027-01-02",
+      "dias_con_datos": 569,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 1128,
       "productos_ultimo_dia": 879,
       "productos_por_dia_min": 493,
       "productos_por_dia_max": 879,
-      "filas": 422504,
+      "filas": 423383,
       "filas_repetidas": 0,
       "filas_precio_cero": 169,
       "categorias_ultimo_dia": []
@@ -338,17 +338,17 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-13",
-      "hasta": "2027-01-01",
-      "dias_con_datos": 568,
+      "hasta": "2027-01-02",
+      "dias_con_datos": 569,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 24475,
-      "productos_ultimo_dia": 16830,
+      "productos_ultimo_dia": 16689,
       "productos_por_dia_min": 12459,
       "productos_por_dia_max": 16972,
-      "filas": 8862995,
+      "filas": 8879684,
       "filas_repetidas": 1638,
-      "filas_precio_cero": 1081,
+      "filas_precio_cero": 1084,
       "categorias_ultimo_dia": []
     },
     {
@@ -357,33 +357,33 @@
       "ciudad": "nacional",
       "ciudad_nombre": "Nacional",
       "desde": "2025-06-15",
-      "hasta": "2027-01-01",
-      "dias_con_datos": 566,
+      "hasta": "2027-01-02",
+      "dias_con_datos": 567,
       "dias_sin_datos": 0,
       "rangos_sin_datos": [],
       "productos_historicos": 24048,
-      "productos_ultimo_dia": 10316,
+      "productos_ultimo_dia": 10306,
       "productos_por_dia_min": 9625,
       "productos_por_dia_max": 12689,
-      "filas": 6316888,
+      "filas": 6327194,
       "filas_repetidas": 245,
-      "filas_precio_cero": 4436,
+      "filas_precio_cero": 4443,
       "categorias_ultimo_dia": [
         {
           "categoria": "Herramientas",
-          "productos": 2222
+          "productos": 2217
         },
         {
           "categoria": "Hogar",
-          "productos": 1596
+          "productos": 1593
         },
         {
           "categoria": "Juguetería",
-          "productos": 1114
+          "productos": 1115
         },
         {
           "categoria": "Dormitorio y Baño",
-          "productos": 527
+          "productos": 526
         },
         {
           "categoria": "Electrohogar",
@@ -391,11 +391,11 @@
         },
         {
           "categoria": "Oficina",
-          "productos": 515
+          "productos": 514
         },
         {
           "categoria": "tecnología",
-          "productos": 493
+          "productos": 492
         },
         {
           "categoria": "Jardineria",
@@ -403,7 +403,7 @@
         },
         {
           "categoria": "navidad",
-          "productos": 411
+          "productos": 412
         },
         {
           "categoria": "Decoración",
@@ -431,7 +431,7 @@
         },
         {
           "categoria": "Camping",
-          "productos": 218
+          "productos": 217
         },
         {
           "categoria": "Mascotas",
